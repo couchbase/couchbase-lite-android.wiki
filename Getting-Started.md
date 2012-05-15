@@ -14,13 +14,13 @@ As we do not have precompiled binary packages yet, the following assume that you
 6.  Open your projects main Activity
 7.  Add the following static initilization block:
 
-<code>
+`
     {
 
         TDURLStreamHandlerFactory.registerSelfIgnoreError();
 
     }
-</code>
+`
 
 
 8.  Add the following to start an instance of TDServer:
