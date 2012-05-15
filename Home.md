@@ -1,8 +1,7 @@
 ## Background
 
-[Why TouchDB? (link to TouchDB-iOS wiki)](https://github.com/couchbaselabs/TouchDB-iOS/wiki/Why-TouchDB%3F)
+[Why TouchDB?](https://github.com/couchbaselabs/TouchDB-iOS/wiki/Why-TouchDB%3F) (link to TouchDB-iOS wiki)
 
 ## Developing TouchDB
 
 ## Using TouchDB
-
