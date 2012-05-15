@@ -39,4 +39,4 @@ As we do not have precompiled binary packages yet, the following assume that you
     CouchDbInstance dbInstance = new StdCouchDbInstance(httpClient);
 </pre>
 
-10.  You can now interact with this CouchDbInstance just as you would any other CouchDB, the only difference being this one is backed by TouchDB on your device (and not using any sockets).
+10.  You can now interact with this CouchDbInstance just as you would any other CouchDB, the only difference being this one is backed by TouchDB on your device (and not using any sockets).  For the full capabilities of Ektorp see [http://ektorp.org/](http://ektorp.org/)
