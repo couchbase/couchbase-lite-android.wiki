@@ -17,6 +17,7 @@ As we do not have precompiled binary packages yet, the following assume that you
     {
         TDURLStreamHandlerFactory.registerSelfIgnoreError();
     }
+
 8.  Add the following to start an instance of TDServer:
 
     String filesDir = getFilesDir().getAbsolutePath();
@@ -25,8 +26,10 @@ As we do not have precompiled binary packages yet, the following assume that you
     } catch (IOException e) {
         Log.e(TAG, "Error starting TDServer", e);
     }
+
 9.  Add the following code to connect Ektorp to this TDServer instance:
 
     HttpClient httpClient = new TouchDBHttpClient(server);
     CouchDbInstance dbInstance = new StdCouchDbInstance(httpClient);
+
 10.  You can now interact with this CouchDbInstance just as you would any other CouchDB, the only difference being this one is backed by TouchDB on your device (and not using any sockets).
