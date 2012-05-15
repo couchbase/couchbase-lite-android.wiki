@@ -12,12 +12,10 @@ A:  TouchDB is designed to be modular, allowing the application developer to cho
 
 A:  Typically this happens when you're not using a 1.6 compiler.  Check your Java Compiler settings in Eclipse and choose a 1.6 compiler.
 
-#### Q: When I run my application I see messages like `[2012-05-15 15:27:32 - TouchDB-Android] Could not find TouchDB-
-Android.apk!`.  What are these about?
+#### Q: When I run my application I see messages like `[2012-05-15 15:27:32 - TouchDB-Android] Could not find TouchDB-Android.apk!`.  What are these about?
 
 A:  I'm not sure how to get rid of these, suggestions are welcome.
 
-#### Q: When I run my application I see messages like `java.lang.NoSuchMethodError:
-android.database.sqlite.SQLiteDatabase.insertWithOnConflict`.  How do I fix this?
+#### Q: When I run my application I see messages like `java.lang.NoSuchMethodError: android.database.sqlite.SQLiteDatabase.insertWithOnConflict`.  How do I fix this?
 
 A:  This happens when you run with an SDK < 2.2.  TouchDB-Android requires SDK 2.2 or newer.
