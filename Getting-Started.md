@@ -22,7 +22,7 @@ As we do not have precompiled binary packages yet, the following assume that you
 
 
 
-8.  Add the following to start an instance of TDServer:
+x.  Add the following to start an instance of TDServer:
     
     String filesDir = getFilesDir().getAbsolutePath();
     try {
