@@ -27,3 +27,7 @@ A:  When using the Ektorp adapter we need to install a URL handler for the touch
     {
         TDURLStreamHandlerFactory.registerSelfIgnoreError();
     }
+
+#### Q: Why do I see messages like `Dx warning: Ignoring InnerClasses attribute for an anonymous inner class (Acme.Serve.Main$1) that doesn't come with an associated EnclosingMethod attribute.`
+
+A: This has to do with the packaging of the HTTP Server library we're using in the Listener module.  I think we can fix this by repackaging it properly in the future.  For now it does not seem to cause any other problems and can be ignored.
