@@ -4,4 +4,6 @@
 
 ## Developing TouchDB
 
+[Building TouchDB Android](https://github.com/couchbaselabs/TouchDB-Android/wiki/Building-TouchDB-Android)
+
 ## Using TouchDB
