@@ -13,15 +13,12 @@ As we do not have precompiled binary packages yet, the following assume that you
 5.  Press OK again closing the project's properties.
 6.  Open your projects main Activity
 7.  Add the following static initilization block:
-
 ```java
     {
         TDURLStreamHandlerFactory.registerSelfIgnoreError();
     }
 ```
-
 8.  Add the following to start an instance of TDServer:
-
 ```java
     String filesDir = getFilesDir().getAbsolutePath();
     try {
@@ -30,9 +27,7 @@ As we do not have precompiled binary packages yet, the following assume that you
         Log.e(TAG, "Error starting TDServer", e);
     }
 ```
-
 9.  Add the following code to connect Ektorp to this TDServer instance:
-
 ```java
         HttpClient httpClient = new TouchDBHttpClient(server);
         CouchDbInstance dbInstance = new StdCouchDbInstance(httpClient);
