@@ -8,19 +8,19 @@ A:  TouchDB is designed to be modular, allowing the application developer to cho
 * **TouchDB-Android-Listener** - This module allows you to start an HTTP server port connected to TouchDB.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp/TouchApp style applications, and for running the original CouchDB test suite.
 * **TouchDB-Android-TestApp** - This module contains the unit tests and a test application which starts the listener on port 8888 and waits for requests.
 
-#### Q: When I build TouchDB-Android I get an error like `The method ... of type ... must override or implement a supertype method`.  How do I fix this?
+#### Q: Why do I see this message when I build TouchDB-Android `The method ... of type ... must override or implement a supertype method`
 
 A:  Typically this happens when you're not using a 1.6 compiler.  Check your Java Compiler settings in Eclipse and choose a 1.6 compiler.
 
-#### Q: When I run my application I see messages like `[2012-05-15 15:27:32 - TouchDB-Android] Could not find TouchDB-Android.apk!`.  What are these about?
+#### Q: Why do I see these messages when I run my application `[2012-05-15 15:27:32 - TouchDB-Android] Could not find TouchDB-Android.apk!`
 
 A:  I'm not sure how to get rid of these, suggestions are welcome.
 
-#### Q: When I run my application I see messages like `java.lang.NoSuchMethodError: android.database.sqlite.SQLiteDatabase.insertWithOnConflict`.  How do I fix this?
+#### Q: Why do I see this message when I run my application `java.lang.NoSuchMethodError: android.database.sqlite.SQLiteDatabase.insertWithOnConflict`
 
 A:  This happens when you run with an SDK < 2.2.  TouchDB-Android requires SDK 2.2 or newer.
 
-#### Q: When I run my application I see a message like `java.net.MalformedURLException: Unknown protocol: touchdb`.  What did I miss?
+#### Q: Why do I see a message like `java.net.MalformedURLException: Unknown protocol: touchdb`
 
 A:  When using the Ektorp adapter we need to install a URL handler for the touchdb protocol.  This needs to be done early in your application life-cycle prior to using TouchDB or accessing any other URLs.  Currently I recommend you place the following static initialization block in your application's main Activity:
 
