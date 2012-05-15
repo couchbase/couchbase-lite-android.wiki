@@ -16,7 +16,9 @@ As we do not have precompiled binary packages yet, the following assume that you
 
 <code>
     {
+
         TDURLStreamHandlerFactory.registerSelfIgnoreError();
+
     }
 </code>
 
