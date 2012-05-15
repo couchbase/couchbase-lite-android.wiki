@@ -1,4 +1,3 @@
-
 #### Q: What are all these different sub-projects for?
 
 A:  TouchDB is designed to be modular, allowing the application developer to choose the pieces they need and distribute the smallest application possible.
@@ -8,3 +7,17 @@ A:  TouchDB is designed to be modular, allowing the application developer to cho
 * **TouchDB-Android-JavaScript** - This is a module which allows for compilation/execution of view map/reduce functions written in the JavaScript language.  Native applications typically do not require this module as they will implement map/reduce functions in Java.  This module enables CouchApp/TouchApp style applications which depend on JavaScript.  Use of this module adds approximately 1MB to your application.
 * **TouchDB-Android-Listener** - This module allows you to start an HTTP server port connected to TouchDB.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp/TouchApp style applications, and for running the original CouchDB test suite.
 * **TouchDB-Android-TestApp** - This module contains the unit tests and a test application which starts the listener on port 8888 and waits for requests.
+
+#### Q: When I build TouchDB-Android I get an error like `The method ... of type ... must override or implement a supertype method`.  How do I fix this?
+
+A:  Typically this happens when you're not using a 1.6 compiler.  Check your Java Compiler settings in Eclipse and choose a 1.6 compiler.
+
+#### Q: When I run my application I see messages like `[2012-05-15 15:27:32 - TouchDB-Android] Could not find TouchDB-
+Android.apk!`.  What are these about?
+
+A:  I'm not sure how to get rid of these, suggestions are welcome.
+
+#### Q: When I run my application I see messages like `java.lang.NoSuchMethodError:
+android.database.sqlite.SQLiteDatabase.insertWithOnConflict`.  How do I fix this?
+
+A:  This happens when you run with an SDK < 2.2.  TouchDB-Android requires SDK 2.2 or newer.
