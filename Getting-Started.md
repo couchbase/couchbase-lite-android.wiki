@@ -12,10 +12,7 @@ As we do not have precompiled binary packages yet, the following assume that you
 4.  Press Add again, select **TouchDB-Android-Ektorp** from the list and press OK.
 5.  Press OK again closing the project's properties.
 6.  Open your projects main Activity
-7.  Add the following static initilization block
-
-
-
+7.  Add the following static initilization block:
     {
         TDURLStreamHandlerFactory.registerSelfIgnoreError();
     }
