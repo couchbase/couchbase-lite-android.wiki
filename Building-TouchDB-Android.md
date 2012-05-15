@@ -14,3 +14,11 @@
 1. cd TouchDB-Android
 2. ant debug
 3. Repeat this step for all sub-projects (TouchDB-Android, TouchDB-Android-Ektorp, TouchDB-Android-JavaScript, TouchDB-Android-Listener, TouchDB-Android-TestApp)
+
+## Common Problems
+
+I see messages like:
+
+`The method ... of type ... must override or implement a supertype method`
+
+Fix:  Check that your project is building with a 1.6 compiler.
