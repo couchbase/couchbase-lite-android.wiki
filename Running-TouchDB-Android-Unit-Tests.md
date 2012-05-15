@@ -7,10 +7,10 @@ First Follow the steps to [Build TouchDB Android](https://github.com/couchbasela
 
 ## Running the Unit Tests with Ant
 
-1. cd TouchDB-Android-TestApp
-2. ant debug
-3. ant installd
-4. adb shell am instrument -w com.couchbase.touchdb.testapp/com.neenbedankt.android.test.InstrumentationTestRunner
+1. `cd TouchDB-Android-TestApp`
+2. `ant debug`
+3. `ant installd`
+4. `adb shell am instrument -w com.couchbase.touchdb.testapp/com.neenbedankt.android.test.InstrumentationTestRunner`
 
 ## Common Problems
 
