@@ -14,4 +14,4 @@ First Follow the steps to [Build TouchDB Android](https://github.com/couchbasela
 
 ## Common Problems
 
-* To change the location of the CouchDB the tests try to replicate with modify com.couchbase.touchdb.testapp.tests.TestConstants. replicationURL
+* To change the location of the CouchDB the tests try to replicate with modify **com.couchbase.touchdb.testapp.tests.TestConstants.replicationURL**
