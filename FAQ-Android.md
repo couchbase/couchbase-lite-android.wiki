@@ -24,8 +24,6 @@ A:  This happens when you run with an SDK < 2.2.  TouchDB-Android requires SDK 2
 
 A:  When using the Ektorp adapter we need to install a URL handler for the touchdb protocol.  This needs to be done early in your application life-cycle prior to using TouchDB or accessing any other URLs.  Currently I recommend you place the following static initialization block in your application's main Activity:
 
-`
-{
-    TDURLStreamHandlerFactory.registerSelfIgnoreError();
-}
-`
+    {
+        TDURLStreamHandlerFactory.registerSelfIgnoreError();
+    }
