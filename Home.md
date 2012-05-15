@@ -13,3 +13,5 @@
 ## Using TouchDB
 
 [Getting Started](https://github.com/couchbaselabs/TouchDB-Android/wiki/Getting-Started)
+
+[TouchDB-Ektorp Views](https://github.com/couchbaselabs/TouchDB-Android/wiki/TouchDB-Ektorp-Views)
