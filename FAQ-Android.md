@@ -19,3 +19,13 @@ A:  I'm not sure how to get rid of these, suggestions are welcome.
 #### Q: When I run my application I see messages like `java.lang.NoSuchMethodError: android.database.sqlite.SQLiteDatabase.insertWithOnConflict`.  How do I fix this?
 
 A:  This happens when you run with an SDK < 2.2.  TouchDB-Android requires SDK 2.2 or newer.
+
+#### Q: When I run my application I see a message like `java.net.MalformedURLException: Unknown protocol: touchdb`.  What did I miss?
+
+A:  When using the Ektorp adapter we need to install a URL handler for the touchdb protocol.  This needs to be done early in your application life-cycle prior to using TouchDB or accessing any other URLs.  Currently I recommend you place the following static initialization block in your application's main Activity:
+
+`
+{
+    TDURLStreamHandlerFactory.registerSelfIgnoreError();
+}
+`
