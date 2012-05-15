@@ -11,3 +11,5 @@
 [Run TouchDB Android Unit Tests](https://github.com/couchbaselabs/TouchDB-Android/wiki/Running-TouchDB-Android-Unit-Tests)
 
 ## Using TouchDB
+
+[Getting Started](https://github.com/couchbaselabs/TouchDB-Android/wiki/Getting-Started)
