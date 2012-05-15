@@ -1,6 +1,8 @@
 ## Getting the Code
 
-* Use Git to clone the TouchDB repository to your local disk. For example: `git clone git@github.com:couchbaselabs/TouchDB-Android.git`
+* Use Git to clone the TouchDB repository to your local disk. For example: 
+
+`git clone git@github.com:couchbaselabs/TouchDB-Android.git`
 
 ## Building with Eclipse
 * Import the projects into your Eclipse workspace (File -> Import... -> Existing projects into Workspace)
