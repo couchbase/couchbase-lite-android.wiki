@@ -28,3 +28,42 @@ It may not be obvious at first how you can use TouchDB Views (implemented in Jav
 ```
 
 5.  If you follow these steps, custom CouchDbDocument subclasses and the repository support classes should also work.
+
+### CouchDbRepositorySupport Example
+
+Here are some steps to use the CouchDbRepositorySupport class described by David K Pham:
+
+1. Properly describe my model so Ektorp knows how to map rows to it.  Further explanation can be found here [http://www.ektorp.org/reference_documentation.html#d100e313](http://www.ektorp.org/reference_documentation.html#d100e313)
+2. Setup an all view for the model in the database early on in the application lifecycle before you try to retrieve all the documents for that model:
+```java
+TDView allView = db.getViewNamed("EmailAccount/all");
+		
+allView.setMapReduceBlocks(new TDViewMapBlock() {
+        @Override
+	public void map(Map<String, Object> document, TDViewMapEmitBlock emitter) {
+		String type = document.get("type");
+
+                if (type.equals("email_account") == true) {
+                        emitter.emit(null, document.get("_id"));	
+		}
+         }
+}, null, "1.0");
+```
+3. Create a CouchDbRepositorySupport class:
+```java
+public class EmailAccountRepository extends CouchDbRepositorySupport<EmailAccount> {
+        public EmailAccountRepository(CouchDbConnector couchDBConnector) {
+                super(EmailAccount.class, couchDBConnector);
+        }
+}
+```
+4. Now you can retrieve all the documents for that model:
+```
+EmailAccountRepository emailAccountRepository = new EmailAccountRepository(CouchDBManager.getCouchDBConnector());
+
+List<EmailAccount> emailAccounts = emailAccountRepository.getAll();
+```
+
+### @Views annotation
+
+Currently this is not supported.
