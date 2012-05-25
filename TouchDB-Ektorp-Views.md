@@ -64,6 +64,7 @@ EmailAccountRepository emailAccountRepository = new EmailAccountRepository(Couch
 List<EmailAccount> emailAccounts = emailAccountRepository.getAll();
 ```
 
+**Caution:** Any functionality of the CouchDbRepositorySupport class that relies on the design document factory to generate design documents at runtime is not supported.
 ### @Views annotation
 
 Currently this is not supported.
