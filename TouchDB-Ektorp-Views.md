@@ -19,7 +19,11 @@ It may not be obvious at first how you can use TouchDB Views (implemented in Jav
                 emitter.emit(null, document.get("_id"));
             }
         }
-    }, null, "1.0");
+    }, new TDViewReduceBlock() {
+            public Object reduce(List<Object> keys, List<Object> values, boolean rereduce) {
+                    return null;
+            }
+    }, "1.0");
 ```
 4.  Now you can query this view using the normal Ektorp API:
 ```java
