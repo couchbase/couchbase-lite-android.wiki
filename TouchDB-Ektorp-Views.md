@@ -27,7 +27,7 @@ It may not be obvious at first how you can use TouchDB Views (implemented in Jav
 ```
 4.  Now you can query this view using the normal Ektorp API:
 ```java
-    ViewQuery viewQuery = new ViewQuery().designDocId(dDocName).viewName(viewName);
+    ViewQuery viewQuery = new ViewQuery().designDocId("_design/" + dDocName).viewName(viewName);
     //viewQuery.descending(true); //use this to reverse the sorting order of the view
     ViewResult viewResult = couchDbConnector.queryView(viewQuery);
 ```
