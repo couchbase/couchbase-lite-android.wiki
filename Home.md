@@ -17,3 +17,5 @@
 [TouchDB-Ektorp Views](https://github.com/couchbaselabs/TouchDB-Android/wiki/TouchDB-Ektorp-Views)
 
 [Replication Without Credentials in the URL](https://github.com/couchbaselabs/TouchDB-Android/wiki/Replication-Without-Credentials-in-the-URL)
+
+[Using Filtered Replication](https://github.com/couchbaselabs/TouchDB-Android/wiki/Using-Filtered-Replication)
