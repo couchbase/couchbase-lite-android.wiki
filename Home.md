@@ -14,6 +14,8 @@
 
 [Getting Started](https://github.com/couchbaselabs/TouchDB-Android/wiki/Getting-Started)
 
+[My-First-TouchDB-Replication](https://github.com/couchbaselabs/TouchDB-Android/wiki/My-First-TouchDB-Replication)
+
 [TouchDB-Ektorp Views](https://github.com/couchbaselabs/TouchDB-Android/wiki/TouchDB-Ektorp-Views)
 
 [Replication Without Credentials in the URL](https://github.com/couchbaselabs/TouchDB-Android/wiki/Replication-Without-Credentials-in-the-URL)
