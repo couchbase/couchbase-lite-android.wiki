@@ -7,6 +7,7 @@ This guide will help you get started with TouchDB-Android and perform your first
 
 
 ```java
+      // start TouchDB
       TDServer server = null;
       String filesDir = getFilesDir().getAbsolutePath();
       try {
