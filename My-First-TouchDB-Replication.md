@@ -7,6 +7,14 @@ This guide will help you get started with TouchDB-Android and perform your first
 
 
 ```java
+      TDServer server = null;
+      String filesDir = getFilesDir().getAbsolutePath();
+      try {
+        server = new TDServer(filesDir);
+      } catch (IOException e) {
+        Log.e(TAG, "Error starting TDServer", e);
+      }
+
       // start TouchDB-Ektorp adapter
       HttpClient httpClient = new TouchDBHttpClient(tdserver);
       CouchDbInstance server = new StdCouchDbInstance(httpClient);
