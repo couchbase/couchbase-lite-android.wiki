@@ -1,6 +1,6 @@
 This guide will help you get started with TouchDB-Android and perform your first replication.
 
-1.  Add the TouchDB Projects to your Eclipse workspace (as described here [https://github.com/couchbaselabs/TouchDB-Android/wiki/Building-TouchDB-Android](https://github.com/couchbaselabs/TouchDB-Android/wiki/Building-TouchDB-Android)
+1.  Add the TouchDB Projects to your Eclipse workspace (as described here [https://github.com/couchbaselabs/TouchDB-Android/wiki/Building-TouchDB-Android](Building-TouchDB-Android)
 2.  Create a new Android Project (targeting Android SDK 2.2 or newer)
 3.  Add the Android Library references to TouchDB-Android and TouchDB-Android
 4.  Add the following code to the onCreate() method of the Application's main activity:
