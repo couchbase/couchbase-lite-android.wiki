@@ -22,7 +22,7 @@ This guide will help you get started with TouchDB-Android and perform your first
       // create a local database
       CouchDbConnector db = server.createConnector("testdb", true);
 
-      // push this database to the test replication server
+      // pull this database to the test replication server
       ReplicationCommand pushCommand = new ReplicationCommand.Builder()
           .source("https://example.iriscouch.com/example_db")
           .target("testdb")
