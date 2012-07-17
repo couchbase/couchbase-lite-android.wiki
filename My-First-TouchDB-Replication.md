@@ -16,11 +16,10 @@ This guide will help you get started with TouchDB-Android and perform your first
 
       // push this database to the test replication server
       ReplicationCommand pushCommand = new ReplicationCommand.Builder()
-          .source("https://mschoch.cloudant.com/ektorp_replication_test")
+          .source("https://example.iriscouch.com/example_db")
           .target("testdb")
-          .continuous(false)
+          .continuous(true)
           .build();
 
       ReplicationStatus status = server.replicate(pushCommand);
 ```
-
