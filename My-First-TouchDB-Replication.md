@@ -2,8 +2,16 @@ This guide will help you get started with TouchDB-Android and perform your first
 
 1.  Add the TouchDB Projects to your Eclipse workspace (as described here [Building-TouchDB-Android](https://github.com/couchbaselabs/TouchDB-Android/wiki/Building-TouchDB-Android))
 2.  Create a new Android Project (targeting Android SDK 2.2 or newer)
-3.  Add the Android Library references to TouchDB-Android and TouchDB-Android
-4.  Add the following code to the onCreate() method of the Application's main activity:
+3.  Add the Android Library references to TouchDB-Android and TouchDB-Android-Ektorp
+4.  Add the following static initializer block to the Application's main activity:
+
+```java
+  {
+      TDURLStreamHandlerFactory.registerSelfIgnoreError();
+  }
+```
+
+5.  Add the following code to the onCreate() method of the Application's main activity:
 
 
 ```java
@@ -18,10 +26,10 @@ This guide will help you get started with TouchDB-Android and perform your first
 
       // start TouchDB-Ektorp adapter
       HttpClient httpClient = new TouchDBHttpClient(tdserver);
-      CouchDbInstance server = new StdCouchDbInstance(httpClient);
+      CouchDbInstance dbInstance = new StdCouchDbInstance(httpClient);
 
       // create a local database
-      CouchDbConnector db = server.createConnector("testdb", true);
+      CouchDbConnector dbConnector = server.createConnector("testdb", true);
 
       // pull this database to the test replication server
       ReplicationCommand pushCommand = new ReplicationCommand.Builder()
@@ -30,5 +38,5 @@ This guide will help you get started with TouchDB-Android and perform your first
           .continuous(true)
           .build();
 
-      ReplicationStatus status = server.replicate(pushCommand);
+      ReplicationStatus status = dbInstance.replicate(pushCommand);
 ```
