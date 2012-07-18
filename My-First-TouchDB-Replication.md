@@ -10,7 +10,6 @@ This guide will help you get started with TouchDB-Android and perform your first
       TDURLStreamHandlerFactory.registerSelfIgnoreError();
   }
 ```
-
 5.  Add the following code to the onCreate() method of the Application's main activity:
 
 
