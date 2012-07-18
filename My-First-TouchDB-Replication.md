@@ -24,7 +24,7 @@ This guide will help you get started with TouchDB-Android and perform your first
       }
 
       // start TouchDB-Ektorp adapter
-      HttpClient httpClient = new TouchDBHttpClient(tdserver);
+      HttpClient httpClient = new TouchDBHttpClient(server);
       CouchDbInstance dbInstance = new StdCouchDbInstance(httpClient);
 
       // create a local database
