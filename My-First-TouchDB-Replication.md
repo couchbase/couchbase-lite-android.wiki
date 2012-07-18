@@ -31,11 +31,11 @@ This guide will help you get started with TouchDB-Android and perform your first
       CouchDbConnector dbConnector = dbInstance.createConnector("testdb", true);
 
       // pull this database to the test replication server
-      ReplicationCommand pushCommand = new ReplicationCommand.Builder()
+      ReplicationCommand pullCommand = new ReplicationCommand.Builder()
           .source("https://example.iriscouch.com/example_db")
           .target("testdb")
           .continuous(true)
           .build();
 
-      ReplicationStatus status = dbInstance.replicate(pushCommand);
+      ReplicationStatus status = dbInstance.replicate(pullCommand);
 ```
