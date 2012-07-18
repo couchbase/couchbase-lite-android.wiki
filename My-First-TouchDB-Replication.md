@@ -28,7 +28,7 @@ This guide will help you get started with TouchDB-Android and perform your first
       CouchDbInstance dbInstance = new StdCouchDbInstance(httpClient);
 
       // create a local database
-      CouchDbConnector dbConnector = server.createConnector("testdb", true);
+      CouchDbConnector dbConnector = dbInstance.createConnector("testdb", true);
 
       // pull this database to the test replication server
       ReplicationCommand pushCommand = new ReplicationCommand.Builder()
