@@ -48,7 +48,7 @@ allView.setMapReduceBlocks(new TDViewMapBlock() {
 	public void map(Map<String, Object> document, TDViewMapEmitBlock emitter) {
 		String type = document.get("type");
 
-                if (type.equals("email_account") == true) {
+                if ("email_account".equals(type)) {
                         emitter.emit(null, document.get("_id"));	
 		}
          }
