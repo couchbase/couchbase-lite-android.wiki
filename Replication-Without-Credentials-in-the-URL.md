@@ -76,3 +76,6 @@ Here is an example:
 
         ...
 ```
+
+Things to watch out for:
+* AuthScope cloudantScope = new AuthScope("mschoch.cloudant.com", 5984); Make sure the url specified here is not prefixed by "https://" while trying to work under SSL.
