@@ -35,3 +35,7 @@ A: This has to do with the packaging of the HTTP Server library we're using in t
 #### Q: I see code defining views at runtime.  Are views persisted in the database?
 
 A: Because TouchDB defines views using native code, they must be provided to TouchDB at runtime.  However, the results of the map function are stored and re-used.  When registering your view with TouchDB they are given a name and version number.  Views with the same name and version will reuse data already generated.  So, when changing the implementation of your views it is important to bump the version number.  See this for more information [using TouchDB Views in EKtorp](https://github.com/couchbaselabs/TouchDB-Android/wiki/TouchDB-Ektorp-Views).
+
+#### Q: When I launch, I'm seeing a splash screen that says "Starting Couchbase-Mobile", is that right?
+
+A:  No. You cloned the master branch from github. Clone the touchdb branch instead.
