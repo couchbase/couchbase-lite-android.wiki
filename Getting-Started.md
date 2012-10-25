@@ -2,6 +2,8 @@
 
 The best place to get started is by looking at the [TouchDB version of the GrocerySync application](https://github.com/couchbaselabs/AndroidGrocerySync/tree/touchdb)
 
+Keep in mind that if using the git: protocol reference to add the flag --branch=touchdb to the git clone command else you'll end up with the master branch that has the couchbase-mobile codebase in it.
+
 ## Using TouchDB in your own application
 
 As we do not have precompiled binary packages yet, the following assume that you have the TouchDB-Android projects imported into your workspace.
