@@ -36,6 +36,17 @@ It may not be obvious at first how you can use TouchDB Views (implemented in Jav
 
 ### CouchDbRepositorySupport Example
 
+Currently TOuchDB-Android supports limited functionality when using Ektorp Views, according to a [message posted by Marty Schoch](https://groups.google.com/d/msg/mobile-couchbase/AbwQhplCWVo/9FFrhhE_sMIJ):
+
+> CouchDbRepositorySupport - You can use a subset of this functionality. 
+> (I haven't used it, but we have some successful reports of it 
+> working)  The subset of functionality that does not work yet revolves 
+> around the designDocumentFacotry.  This is what Ektorp uses to 
+> automatically generate map/reduce views to access the data.  We'd like 
+> to add support for this in the future.  Here is a related issue we're 
+> tracking https://github.com/couchbaselabs/TouchDB-Android/issues/17 
+
+
 Here are some steps to use the CouchDbRepositorySupport class described by David K Pham:
 
 1. Properly describe my model so Ektorp knows how to map rows to it.  Further explanation can be found here [http://www.ektorp.org/reference_documentation.html#d100e313](http://www.ektorp.org/reference_documentation.html#d100e313)
