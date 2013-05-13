@@ -2,7 +2,7 @@
 
 [Why TouchDB?](https://github.com/couchbaselabs/TouchDB-iOS/wiki/Why-TouchDB%3F) (link to TouchDB-iOS wiki)
 
-[FAQ Android](https://github.com/couchbaselabs/TouchDB-Android/wiki/FAQ-Android)
+[[FAQ Android]]
 
 ## Developing TouchDB
 
