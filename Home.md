@@ -6,18 +6,18 @@
 
 ## Developing TouchDB
 
-[Building TouchDB Android](https://github.com/couchbaselabs/TouchDB-Android/wiki/Building-TouchDB-Android)
+[[Building TouchDB Android]]
 
-[Run TouchDB Android Unit Tests](https://github.com/couchbaselabs/TouchDB-Android/wiki/Running-TouchDB-Android-Unit-Tests)
+[[Running TouchDB Android Unit Tests]]
 
 ## Using TouchDB
 
-[Getting Started](https://github.com/couchbaselabs/TouchDB-Android/wiki/Getting-Started)
+[[Getting Started]]
 
-[My-First-TouchDB-Replication](https://github.com/couchbaselabs/TouchDB-Android/wiki/My-First-TouchDB-Replication)
+[[My First TouchDB Replication]]
 
-[TouchDB-Ektorp Views](https://github.com/couchbaselabs/TouchDB-Android/wiki/TouchDB-Ektorp-Views)
+[[TouchDB-Ektorp Views]]
 
-[Replication Without Credentials in the URL](https://github.com/couchbaselabs/TouchDB-Android/wiki/Replication-Without-Credentials-in-the-URL)
+[[Replication Without Credentials in the URL]]
 
-[Using Filtered Replication](https://github.com/couchbaselabs/TouchDB-Android/wiki/Using-Filtered-Replication)
+[[Using Filtered Replication]]
