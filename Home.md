@@ -8,15 +8,15 @@
 
 [[Building Couchbase Lite Android]]
 
-[[Running TouchDB Android Unit Tests]]
+[[Running Couchbase Lite Android Unit Tests]]
 
 ## Using Couchbase Lite
 
 [[Getting Started]]
 
-[[My First TouchDB Replication]]
+[[My First Couchbase Lite Replication]]
 
-[[TouchDB-Ektorp Views]]
+[[Couchbase Lite Ektorp Views]]
 
 [[Replication Without Credentials in the URL]]
 

@@ -1,15 +1,17 @@
 Here is a quick example of how you can define a filter function, and then use this filter function when performing a push replication.
 
+ This filter function will only return true for documents with an even value for the field "foo".
+
 ```java
         String filesDir = getContext().getFilesDir().getAbsolutePath();
-        TDServer tdserver = new TDServer(filesDir);
+        CBLServer tdserver = new CBLServer(filesDir);
 
         // install the filter
-        TDDatabase database = tdserver.getDatabaseNamed("ektorp_filter_test");
-        database.defineFilter("evenFoo", new TDFilterBlock() {
+        CBLDatabase database = tdserver.getDatabaseNamed("ektorp_filter_test");
+        database.defineFilter("evenFoo", new CBLFilterBlock() {
 
             @Override
-            public boolean filter(TDRevision revision) {
+            public boolean filter(CBLRevision revision) {
                 Integer foo = (Integer)revision.getProperties().get("foo");
                 if(foo != null && foo.intValue() % 2 == 0) {
                     return true;
@@ -18,7 +20,7 @@ Here is a quick example of how you can define a filter function, and then use th
             }
         });
 
-        HttpClient httpClient = new TouchDBHttpClient(tdserver);
+        HttpClient httpClient = new CBLiteHttpClient(tdserver);
         CouchDbInstance server = new StdCouchDbInstance(httpClient);
 
         // create a local database

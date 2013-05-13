@@ -1,8 +1,8 @@
-This guide will help you get started with TouchDB-Android and perform your first replication.
+This guide will help you get started with Couchbase-Lite-Android and perform your first replication.
 
-1.  Add the TouchDB Projects to your Eclipse workspace (as described here [Building-TouchDB-Android](https://github.com/couchbaselabs/TouchDB-Android/wiki/Building-TouchDB-Android))
+1.  Add the TouchDB Projects to your Eclipse workspace (as described here [[Building-Couchbase-Lite-Android]]
 2.  Create a new Android Project (targeting Android SDK 2.2 or newer)
-3.  Add the Android Library references to TouchDB-Android and TouchDB-Android-Ektorp
+3.  Add the Android Library references to Couchbase-Lite-Android and Couchbase-Lite-Android-Ektorp
 4.  Add the following static initializer block to the Application's main activity:
 
 ```java
@@ -14,17 +14,17 @@ This guide will help you get started with TouchDB-Android and perform your first
 
 
 ```java
-      // start TouchDB
-      TDServer server = null;
+      // start Couchbase Lite
+      CBLServer server = null;
       String filesDir = getFilesDir().getAbsolutePath();
       try {
-        server = new TDServer(filesDir);
+        server = new CBLServer(filesDir);
       } catch (IOException e) {
-        Log.e(TAG, "Error starting TDServer", e);
+        Log.e(TAG, "Error starting CBLServer", e);
       }
 
-      // start TouchDB-Ektorp adapter
-      HttpClient httpClient = new TouchDBHttpClient(server);
+      // start Ektorp adapter
+      HttpClient httpClient = new CBLiteDBHttpClient(server);
       CouchDbInstance dbInstance = new StdCouchDbInstance(httpClient);
 
       // create a local database

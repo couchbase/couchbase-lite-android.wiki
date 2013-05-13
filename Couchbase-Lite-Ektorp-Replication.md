@@ -1,4 +1,4 @@
-The following example shows how you can install a filter function with TouchDB-Android and then use the filter when performing a push replication with Ektorp.  This filter function will only return true for documents with an even value for the field "foo".
+The following example shows how you can install a filter function with Couchbase-Lite-Android and then use the filter when performing a push replication with Ektorp.  This filter function will only return true for documents with an even value for the field "foo".
 
 ```java
         String filesDir = getFilesDir().getAbsolutePath();
