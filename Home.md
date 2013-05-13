@@ -1,16 +1,16 @@
 ## Background
 
-[Why TouchDB?](https://github.com/couchbaselabs/TouchDB-iOS/wiki/Why-TouchDB%3F) (link to TouchDB-iOS wiki)
+[Why Couchbase Lite?](https://github.com/couchbase/couchbase-lite-ios/wiki/Why-Couchbase-Lite%3F) (link to Couchbase-Lite-iOS wiki)
 
 [[FAQ Android]]
 
-## Developing TouchDB
+## Developing Couchbase Lite
 
-[[Building TouchDB Android]]
+[[Building Couchbase Lite Android]]
 
 [[Running TouchDB Android Unit Tests]]
 
-## Using TouchDB
+## Using Couchbase Lite
 
 [[Getting Started]]
 
