@@ -4,6 +4,8 @@
 
 [[FAQ Android]]
 
+[[Moving from TouchDB to Couchbase Lite]]
+
 ## Developing Couchbase Lite
 
 [[Building Couchbase Lite Android]]
