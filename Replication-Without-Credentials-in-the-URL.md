@@ -1,18 +1,18 @@
-The following steps can be followed to have TouchDB-Android perform authenticated replications WITHOUT having to put the credentials into the URL.
+The following steps can be followed to have Couchbase-Lite-Android perform authenticated replications *without* having to put the credentials into the URL.
 
 1.  Implement your own HttpClientFactory which knows how to build HttpClient instances that can authenticate themselves.
-2.  Register this implementation with TDServer as the default HttpClientFactory
+2.  Register this implementation with CBLServer as the default HttpClientFactory
 3.  Start replication without credentials in the URL
 
 Here is an example:
 
 ```java
-        // start TouchDB
+        // start Couchbase Lite
         String filesDir = getContext().getFilesDir().getAbsolutePath();
-        TDServer tdserver = new TDServer(filesDir);
+        CBLServer cblserver = new CBLServer(filesDir);
 
         // register our own custom HttpClientFactory
-        tdserver.setDefaultHttpClientFactory(new HttpClientFactory() {
+        cblserver.setDefaultHttpClientFactory(new HttpClientFactory() {
 
             @Override
             public org.apache.http.client.HttpClient getHttpClient() {
@@ -58,8 +58,8 @@ Here is an example:
             }
         });
 
-        // start TouchDB-Ektorp adapter
-        HttpClient httpClient = new TouchDBHttpClient(tdserver);
+        // start Ektorp adapter
+        HttpClient httpClient = new CBLiteHttpClient(cblserver);
         CouchDbInstance server = new StdCouchDbInstance(httpClient);
 
         // create a local database

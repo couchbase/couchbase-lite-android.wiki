@@ -1,6 +1,6 @@
 This guide will help you get started with Couchbase-Lite-Android and perform your first replication.
 
-1.  Add the TouchDB Projects to your Eclipse workspace (as described here [[Building-Couchbase-Lite-Android]]
+1.  Add the Couchbase Lite Projects to your Eclipse workspace as described in [[Building Couchbase Lite Android]]
 2.  Create a new Android Project (targeting Android SDK 2.2 or newer)
 3.  Add the Android Library references to Couchbase-Lite-Android and Couchbase-Lite-Android-Ektorp
 4.  Add the following static initializer block to the Application's main activity:
