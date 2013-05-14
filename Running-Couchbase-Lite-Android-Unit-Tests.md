@@ -1,4 +1,4 @@
-First Follow the steps to [[Build Couchbase Lite Android]]
+First Follow the steps to [[Building Couchbase Lite Android]]
 
 ## Running the Unit Tests in Eclipse
 1. Navigate to Couchbase-Lite-Android-TestApp -> src -> com -> couchbase.cblite.testapp
@@ -7,10 +7,12 @@ First Follow the steps to [[Build Couchbase Lite Android]]
 
 ## Running the Unit Tests with Ant
 
-1. `cd Couchbase-Lite-Android-TestApp`
-2. `ant debug`
-3. `ant installd`
-4. `adb shell am instrument -w com.couchbase.cblite.testapp/com.neenbedankt.android.test.InstrumentationTestRunner`
+```
+$ cd Couchbase-Lite-Android-TestApp
+$ ant debug
+$ ant installd
+$ adb shell am instrument -w com.couchbase.cblite.testapp/com.neenbedankt.android.test.InstrumentationTestRunner
+```
 
 ## Common Problems
 
