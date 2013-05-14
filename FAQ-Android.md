@@ -34,7 +34,7 @@ A: This has to do with the packaging of the HTTP Server library we're using in t
 
 #### Q: I see code defining views at runtime.  Are views persisted in the database?
 
-A: Because Couchbase Lite defines views using native code, they must be provided to Couchbase Lite at runtime.  However, the results of the map function are stored and re-used.  When registering your view with Couchbase Lite they are given a name and version number.  Views with the same name and version will reuse data already generated.  So, when changing the implementation of your views it is important to bump the version number.  See [[TouchDB Ektorp Views]] for more information.
+A: Because Couchbase Lite defines views using native code, they must be provided to Couchbase Lite at runtime.  However, the results of the map function are stored and re-used.  When registering your view with Couchbase Lite they are given a name and version number.  Views with the same name and version will reuse data already generated.  So, when changing the implementation of your views it is important to bump the version number.  See [[Couchbase Lite Ektorp Views]] for more information.
 
 #### Q: I cloned the GrocerySync App from GitHub and got the project references updated. Am I supposed to see a splash screen that says "Starting Couchbase-Mobile"?
 
