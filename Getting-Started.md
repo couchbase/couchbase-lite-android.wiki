@@ -1,6 +1,6 @@
 ## Demo Application
 
-The best place to get started is by looking at the [TouchDB version of the GrocerySync application](https://github.com/couchbaselabs/AndroidGrocerySync/tree/touchdb).  **Note: this has not yet been renamed to Couchbase Lite packages/classes**
+The best place to get started is by looking at the [iOS version of the GrocerySync application](https://github.com/couchbaselabs/AndroidGrocerySync/tree/touchdb).  **Note: this has not yet been renamed to Couchbase Lite packages/classes**
 
 Keep in mind to use the --branch=touchdb flag on the git clone command or else you'll end up with the master branch that has the couchbase-mobile codebase in it.
 

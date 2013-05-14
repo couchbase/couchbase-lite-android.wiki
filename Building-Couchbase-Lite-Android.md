@@ -1,6 +1,6 @@
 ## Getting the Code
 
-* Use Git to clone the TouchDB repository to your local disk. For example: 
+* Use Git to clone the Couchbase Lite repository to your local disk. For example: 
 
 `git clone git://github.com/couchbase/couchbase-lite-android.git`
 
