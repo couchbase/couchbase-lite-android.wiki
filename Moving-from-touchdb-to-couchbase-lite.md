@@ -16,5 +16,3 @@ The plan is that all new development will happen in this repository, and the [To
 **URI prefix**: The uri prefix has been renamed from touchdb:// -> cblite://, however this should be opaque to the application anyway.
 
 **Github issues**: The current plan w/ regards to the github issues is to leave the current ones on the [TouchDB-Android](https://github.com/couchbaselabs/TouchDB-Android) github project, and any new issues should go into this project.
-
-05-14 23:03:57.216: W/dalvikvm(29129): VFY: unable to resolve static method 9286: Lorg/slf4j/LoggerFactory;.getLogger (Ljava/lang/Class;)Lorg/slf4j/Logger;
