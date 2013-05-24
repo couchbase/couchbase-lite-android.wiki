@@ -1,19 +1,49 @@
 ## Getting the Code
 
-* Use Git to clone the Couchbase Lite repository to your local disk. For example: 
+Use Git to clone the Couchbase Lite repository to your local disk: 
 
-`git clone git://github.com/couchbase/couchbase-lite-android.git`
+```
+$ git clone git://github.com/couchbase/couchbase-lite-android.git
+```
 
-## Building with Eclipse
-1. Import the projects into your Eclipse workspace (File -> Import... -> Existing projects into Workspace)
-2. Repeat this step for all sub-projects (Couchbase-Lite-Android, Couchbase-Lite-Android-Ektorp, Couchbase-Lite-Android-JavaScript, Couchbase-Lite-Android-Listener, Couchbase-Lite-Android-TestApp)
-3. Projects should build automatically (unless configured not to in your Eclipse settings)
-4. If any errors are reported in these projects, select Project -> Clean... then choose the projects to clean
+## Prerequisites
 
-## Building with Ant
-1. cd Couchbase-Lite-Android
-2. ant debug
-3. Repeat this step for all sub-projects (Couchbase-Lite-Android, Couchbase-Lite-Android-Ektorp, Couchbase-Lite-Android-JavaScript, Couchbase-Lite-Android-Listener, Couchbase-Lite-Android-TestApp)
+* [Download Android Studio](http://developer.android.com/sdk/installing/studio.html) 
+
+## Building code via Gradle
+
+```
+$ ./gradlew build
+```
+
+## Building from Android Studio
+
+Hit the "Run" button (note: this won't actually run anything, but it should build the code)
+
+## Running tests via Gradle
+
+The tests require one of the following to be installed and running:
+
+* CouchDB (recommended v1.3, but earlier versions will probably work)
+* Sync-Gateway
+
+### Configure local-test.properties to point to database
+
+First copy the test.properties -> local-test.properties, eg:
+
+```
+$ cd CBLite/src/instrumentTest/assets/
+$ cp test.properties local-test.properties 
+```
+
+Now customize local-test.properties to point to your database (URL and db name)
+
+### Run tests via Gradle
+
+```
+$ ./gradlew clean && ./gradlew connectedInstrumentTest
+```
+ 
 
 ## Common Problems
 
