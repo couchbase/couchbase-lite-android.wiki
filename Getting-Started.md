@@ -6,7 +6,7 @@ The best place to get started is by looking at the [Android version of the Groce
 
 - Create a new Android Studio project
 
-- Update the gradle dependency to be `classpath 'com.android.tools.build:gradle:0.4.2'`, since by default it might be an older version, and things will be broken.
+- Edit the build.gradle file to update the gradle dependency to be `classpath 'com.android.tools.build:gradle:0.4.2'`, since by default it might be an older version, and things will be broken.  If your build.gradle file is empty, you probably need to look in the subdirectory.
 
 - Add the repositories section to your build.gradle file so that it can resolve dependencies through Maven Central and the Couchbase Maven repo.
 
