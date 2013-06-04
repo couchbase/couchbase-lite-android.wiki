@@ -14,7 +14,7 @@ A:  Typically this happens when you're not using a 1.6 compiler.  Check your Jav
 
 #### Q: Why do I see these messages when I run my application `[2012-05-15 15:27:32 - Couchbase-Lite-Android] Could not find Couchbase-Lite-Android.apk!`
 
-A:  Remove the preset "Libary" from the projects  and run each of them. Ecplipse will prompt an error message saying there was not found an "Launcher activity" but it has synced the android application package. Do not forget to set the library as library afterwards again or you will get another error message when using the packages for example with the TestApp
+A:  Remove the preset "Is Libary" from the projects (Projects->Properties->Android->Library) and run each of them (Run As->Android Application). Eclipse might prompt an error message saying there was not found an "Launcher activity" but it has synced the android application package. Do not forget to set the library as "Is Library" afterwards again or you will get another error message when using the packages for example with the TestApp.
 
 #### Q: Why do I see this message when I run my application `java.lang.NoSuchMethodError: android.database.sqlite.SQLiteDatabase.insertWithOnConflict`
 
