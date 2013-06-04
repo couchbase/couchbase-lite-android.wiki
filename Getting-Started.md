@@ -1,38 +1,61 @@
 ## Demo Application
 
-The best place to get started is by looking at the [Android version of the GrocerySync application](https://github.com/couchbaselabs/AndroidGrocerySync/tree/touchdb).  **Note: this has not yet been renamed to Couchbase Lite packages/classes**
-
-Keep in mind to use the --branch=touchdb flag on the git clone command or else you'll end up with the master branch that has the couchbase-mobile codebase in it.
+The best place to get started is by looking at the [Android version of the GrocerySync application](https://github.com/couchbaselabs/GrocerySync-Android).  
 
 ## Using Couchbase Lite in your own application
 
-As we do not have precompiled binary packages yet, the following assume that you have the Couchbase-Lite-Android projects imported into your workspace.
+- Create a new Android Studio project
 
-1.  Create a new Android application using SDK 2.2 or newer (or select an existing project meeting this requirement)
-2.  Select the Android tab within your project's properties.
-3.  In the Library section, press Add, select **Couchbase-Lite-Android** from the list and press OK.
-4.  Press Add again, select **Couchbase-Lite-Android-Ektorp** from the list and press OK.
-5.  Press OK again closing the project's properties.
-6.  Open your projects main Activity
-7.  Add the following static initilization block:
-```java
-    {
-        TDURLStreamHandlerFactory.registerSelfIgnoreError();
+- Update the gradle dependency to be `classpath 'com.android.tools.build:gradle:0.4.2'`, since by default it might be an older version, and things will be broken.
+
+- Add the repositories section to your build.gradle file so that it can resolve dependencies through Maven Central and the Couchbase Maven repo.  (NOTE: macbuild.local will be replaced with a public URL, stay tuned).  If you have existing repositories, then merge these together.
+
+```
+repositories {
+    mavenCentral()
+    maven {
+        url "http://macbuild.local:8081/nexus/content/repositories/releases/"
     }
+}
 ```
-8.  Add the following to start an instance of TDServer:
-```java
-    CBLServer server = null;
-    String filesDir = getFilesDir().getAbsolutePath();
-    try {
-        server = new CBLServer(filesDir);
-    } catch (IOException e) {
-        Log.e(TAG, "Error starting CBLServer", e);
-    }
+
+- Use the following dependencies. If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
+
 ```
-9.  Add the following code to connect Ektorp to this TDServer instance:
-```java
-        HttpClient httpClient = new CBLiteDBHttpClient(server);
-        CouchDbInstance dbInstance = new StdCouchDbInstance(httpClient);
+dependencies {
+
+    compile 'com.android.support:support-v4:13.0.0'
+
+    compile 'com.couchbase.cblite:CBLite:0.7'
+    compile 'com.couchbase.cblite:CBLiteEktorp:0.7'
+
+}
 ```
-10.  You can now interact with this CouchDbInstance just as you would any other CouchDB, the only difference being this one is backed by Couchbase Lite on your device (and not using any sockets).  For the full capabilities of Ektorp see [the Ektorp website](http://ektorp.org/)
+
+- Unzip the [native-libs.zip](http://cl.ly/3C1k2x2J0W2I/download/native-libs.zip) so that there is a native-libs directory which is a sibling to the src and libs directories.  This is required because Android Studio does not yet have NDK support, and Couchbase Lite requires a few .so objects.
+
+- Add the following snippet to the end of your build.gradle file. This is another workaround needed due to the fact that Android Studio does not yet have NDK support.
+
+```
+task copyNativeLibs(type: Copy) {
+    from(new File(project(':GrocerySync-Android').getProjectDir(), 'native-libs')) { include '**/*.so' }
+    into new File(buildDir, 'native-libs')
+}
+
+tasks.withType(Compile) { compileTask -> compileTask.dependsOn copyNativeLibs }
+
+clean.dependsOn 'cleanCopyNativeLibs'
+
+tasks.withType(com.android.build.gradle.tasks.PackageApplication) { pkgTask ->
+    pkgTask.jniDir new File(buildDir, 'native-libs')
+}
+```
+
+- In the above snippet, you will need to replace `:GrocerySync-Android` with the name of your project.
+
+- Run `$./gradlew clean && ./gradlew build` to make sure the code builds
+
+- Restart Android Studio so that it knows about the new dependencies and things like autocomplete work.
+
+- That's it!  You are ready to start writing your first Couchbase-Lite app.  See [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android)
+
