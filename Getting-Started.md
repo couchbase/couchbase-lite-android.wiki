@@ -8,13 +8,13 @@ The best place to get started is by looking at the [Android version of the Groce
 
 - Update the gradle dependency to be `classpath 'com.android.tools.build:gradle:0.4.2'`, since by default it might be an older version, and things will be broken.
 
-- Add the repositories section to your build.gradle file so that it can resolve dependencies through Maven Central and the Couchbase Maven repo.  (NOTE: macbuild.local will be replaced with a public URL, stay tuned).  If you have existing repositories, then merge these together.
+- Add the repositories section to your build.gradle file so that it can resolve dependencies through Maven Central and the Couchbase Maven repo.
 
 ```
 repositories {
     mavenCentral()
     maven {
-        url "http://macbuild.local:8081/nexus/content/repositories/releases/"
+        url "http://maven.hq.couchbase.com:8081/nexus/content/repositories/releases/"
     }
 }
 ```
