@@ -21,16 +21,12 @@ repositories {
 
 - Use the following dependencies. If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
 
-```
+```groovy
 dependencies {
-
-    compile \'com.android.support:support-v4:13.0.0\'
-
+    compile 'com.android.support:support-v4:13.0.0'
     compile fileTree(dir: 'libs', include: 'td_collator_so.jar')  // hack to add .so objects (bit.ly/17pUlJ1)
-
     compile 'com.couchbase.cblite:CBLite:0.7'
     compile 'com.couchbase.cblite:CBLiteEktorp:0.7'
-
 }
 ```
 
