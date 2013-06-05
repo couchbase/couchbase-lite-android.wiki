@@ -2,11 +2,11 @@
 
 A:  Couchbase Lite is designed to be modular, allowing the application developer to choose the pieces they need and distribute the smallest application possible.
 
-* **Couchbase-Lite-Android** - This is the core of Couchbase Lite.  It is required for all Couchbase Lite applications.
-* **Couchbase-Lite-Android-Ektorp** - This is an adapter that allows you to use the Ektorp API to talk to Couchbase Lite.  This is the recommended way for building a native Android application.  *Most* native applications should be using this module.
-* **Couchbase-Lite-Android-JavaScript** - This is a module which allows for compilation/execution of view map/reduce functions written in the JavaScript language.  Native applications typically do not require this module as they will implement map/reduce functions in Java.  This module enables CouchApp style applications which depend on JavaScript.  Use of this module adds approximately 1MB to your application.
-* **Couchbase-Lite-Android-Listener** - This module allows you to start an HTTP server port connected to Couchbase Lite.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp style applications, and for running the original CouchDB test suite.
-* **Couchbase-Lite-Android-TestApp** - This module contains the unit tests and a test application which starts the listener on port 8888 and waits for requests.
+* **CBLite** - This is the core of Couchbase Lite.  It is required for all Couchbase Lite applications.
+* **CBLiteEktorp** - This is an adapter that allows you to use the Ektorp API to talk to Couchbase Lite.  This is the recommended way for building a native Android application.  *Most* native applications should be using this module.
+* **CBLiteJavaScript** - This is a module which allows for compilation/execution of view map/reduce functions written in the JavaScript language.  Native applications typically do not require this module as they will implement map/reduce functions in Java.  This module enables CouchApp style applications which depend on JavaScript.  Use of this module adds approximately 1MB to your application.
+* **CBLiteListener** - This module allows you to start an HTTP server port connected to Couchbase Lite.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp style applications, and for running the original CouchDB test suite.
+
 
 #### Q: Why do I see this message when I build Couchbase-Lite-Android `The method ... of type ... must override or implement a supertype method`
 
