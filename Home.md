@@ -6,10 +6,6 @@
 
 [[Moving from TouchDB to Couchbase Lite]]
 
-## Developing Couchbase Lite
-
-[[Running Couchbase Lite Android Unit Tests]]
-
 ## Using Couchbase Lite
 
 [[Getting Started]]
