@@ -8,8 +8,6 @@
 
 ## Developing Couchbase Lite
 
-[[Building Couchbase Lite Android]]
-
 [[Running Couchbase Lite Android Unit Tests]]
 
 ## Using Couchbase Lite
