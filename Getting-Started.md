@@ -10,7 +10,7 @@
 
 - Add the repositories section to your build.gradle file so that it can resolve dependencies through Maven Central and the Couchbase Maven repo.
 
-```
+```java
 repositories {
     mavenCentral()
     maven {
@@ -36,7 +36,7 @@ dependencies {
 
 - Add the following code snippet to your `onCreate` method:
 
-```
+```java
 String filesDir = getFilesDir().getAbsolutePath();
 try {
     CBLServer server = new CBLServer(filesDir);
