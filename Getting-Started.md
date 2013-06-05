@@ -1,6 +1,8 @@
-## Demo Application
+## Demo Applications
 
-The best place to get started is by looking at the [Android version of the GrocerySync application](https://github.com/couchbaselabs/GrocerySync-Android).  
+* [HelloCBLite.zip](http://cl.ly/1u2H0f2V2X1s/download/HelloCBLiteProject.zip) - this was created using the instructions below 
+
+* [GrocerySync-Android](https://github.com/couchbaselabs/GrocerySync-Android)
 
 ## Using Couchbase Lite in your own application
 
@@ -57,5 +59,22 @@ tasks.withType(com.android.build.gradle.tasks.PackageApplication) { pkgTask ->
 
 - Restart Android Studio so that it knows about the new dependencies and things like autocomplete work.
 
-- That's it!  You are ready to start writing your first Couchbase-Lite app.  See [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android)
+- Add the following code snippet to your `onCreate` method:
+
+```
+String filesDir = getFilesDir().getAbsolutePath();
+try {
+    CBLServer server = new CBLServer(filesDir);
+    server.getDatabaseNamed("hello-cblite");
+} catch (IOException e) {
+    Log.e("MainActivity", "Error starting TDServer", e);
+}
+Log.d("MainActivity", "Got this far, woohoo!");        
+```
+
+- Run the app via the Android Studio UI by hitting the "play" button.
+
+- You should see "Got this far, woohoo!" somewhere in the logcat, and the app should not crash.
+
+- That's it!  You are ready to start writing your first Couchbase-Lite app.  See [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android) for a more thorough example.
 
