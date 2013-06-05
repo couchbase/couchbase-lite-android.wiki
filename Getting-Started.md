@@ -24,7 +24,7 @@ repositories {
 ```
 dependencies {
 
-    compile 'com.android.support:support-v4:13.0.0'
+    compile \'com.android.support:support-v4:13.0.0\'
 
     compile fileTree(dir: 'libs', include: 'td_collator_so.jar')  // hack to add .so objects (bit.ly/17pUlJ1)
 
