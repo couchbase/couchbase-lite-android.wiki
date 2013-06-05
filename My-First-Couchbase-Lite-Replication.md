@@ -1,16 +1,14 @@
 This guide will help you get started with Couchbase-Lite-Android and perform your first replication.
 
-1.  Add the Couchbase Lite Projects to your Eclipse workspace as described in [[Building Couchbase Lite Android]]
-2.  Create a new Android Project (targeting Android SDK 2.2 or newer)
-3.  Add the Android Library references to Couchbase-Lite-Android and Couchbase-Lite-Android-Ektorp
-4.  Add the following static initializer block to the Application's main activity:
+1.  Follow the steps in [[Getting Started]]
+2.  Add the following static initializer block to the Application's main activity:
 
 ```java
   {
-      TDURLStreamHandlerFactory.registerSelfIgnoreError();
+      CBURLStreamHandlerFactory.registerSelfIgnoreError();
   }
 ```
-5.  Add the following code to the onCreate() method of the Application's main activity:
+3.  Add the following code to the onCreate() method of the Application's main activity:
 
 
 ```java
