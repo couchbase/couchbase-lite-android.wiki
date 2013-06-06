@@ -14,7 +14,7 @@
 repositories {
     mavenCentral()
     maven {
-        url "http://maven.hq.couchbase.com:8081/nexus/content/repositories/releases/"
+        url "http://maven.hq.couchbase.com/nexus/content/repositories/releases/"
     }
 }
 ```
