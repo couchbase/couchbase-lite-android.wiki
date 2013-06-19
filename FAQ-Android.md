@@ -7,6 +7,9 @@ A:  Couchbase Lite is designed to be modular, allowing the application developer
 * **CBLiteJavaScript** - This is a module which allows for compilation/execution of view map/reduce functions written in the JavaScript language.  Native applications typically do not require this module as they will implement map/reduce functions in Java.  This module enables CouchApp style applications which depend on JavaScript.  Use of this module adds approximately 1MB to your application.
 * **CBLiteListener** - This module allows you to start an HTTP server port connected to Couchbase Lite.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp style applications, and for running the original CouchDB test suite.
 
+#### Q: How can I add fields to my JSON documents without getting the error: `UnrecognizedPropertyException: Unrecognized field .., not marked as ignorable`
+
+A:  The Jackson JSON parser supports an annotation `@JsonIgnoreProperties(ignoreUnknown=true)` which will allow older coder to parse and ignore unknown fields in the JSON.
 
 #### Q: Why do I see this message when I build Couchbase-Lite-Android `The method ... of type ... must override or implement a supertype method`
 
