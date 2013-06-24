@@ -1,12 +1,11 @@
-## Demo Applications
-
-* [GrocerySync-Android](https://github.com/couchbaselabs/GrocerySync-Android)
 
 ## Using Couchbase Lite in your own application
 
-- Create a new Android Studio project
+- Open Android Studio, and in the "Welcome to Android Studio" screen, choose "New Project..".  Set the module name, package name, and project location to whatever makes sense for you.
 
-- Edit the build.gradle file to update the gradle dependency to be `classpath 'com.android.tools.build:gradle:0.4.2'`, since by default it might be an older version, and things will be broken.  If your build.gradle file is empty, you probably need to look in the subdirectory.
+- Find the `build.gradle` file: if you named your project module as MyProject, you should see a directory called MyProject and a non-empty `build.gradle` file.  If your build.gradle file is empty, you are looking at the wrong one.
+ 
+- Edit the build.gradle file to update the gradle dependency to be `classpath 'com.android.tools.build:gradle:0.4.2'` (by default, Android studio will generate a dependency to an older gradle version and this can cause problems)
 
 - Add the repositories section to your build.gradle file so that it can resolve dependencies through Maven Central and the Couchbase Maven repo.
 
@@ -51,4 +50,4 @@ Log.d("MainActivity", "Got this far, woohoo!");
 
 - You should see "Got this far, woohoo!" somewhere in the logcat, and the app should not crash.
 
-- That's it!  You are ready to start writing your first Couchbase-Lite app.  See [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android) for a more thorough example.
+- That's it!  You are ready to start writing your first Couchbase-Lite app.  See [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android) for an example application which my offer some guidance.
