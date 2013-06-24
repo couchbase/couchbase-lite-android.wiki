@@ -1,5 +1,6 @@
+The following are instructions on how to create an app from scratch which depends on Couchbase Lite.  If you just want to play with a demonstration app, you can download and run [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android).  
 
-## Using Couchbase Lite in your own application
+## Creating a new application which uses Couchbase Lite
 
 - Open Android Studio, and in the "Welcome to Android Studio" screen, choose "New Project..".  Set the module name, package name, and project location to whatever makes sense for you.
 
@@ -50,4 +51,4 @@ Log.d("MainActivity", "Got this far, woohoo!");
 
 - You should see "Got this far, woohoo!" somewhere in the logcat, and the app should not crash.
 
-- That's it!  You are ready to start writing your first Couchbase-Lite app.  See [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android) for an example application which my offer some guidance.
+- That's it!  You are ready to start writing your first Couchbase-Lite app.  See [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android) for an example application which may also help.
