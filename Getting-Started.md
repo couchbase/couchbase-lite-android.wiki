@@ -26,7 +26,7 @@ $ cd $YourProjectName/libs
 $ wget http://cl.ly/Pr1r/td_collator_so.jar
 ```
 
-- Use the following dependencies. If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
+- Use the following dependencies to the top-level of the `build.gradle file` (not under the buildscript section). If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
 
 ```groovy
 dependencies {
