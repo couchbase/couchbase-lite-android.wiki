@@ -19,7 +19,12 @@ repositories {
 }
 ```
 
-- Download [td_collator_so.jar](http://cl.ly/Pr1r/td_collator_so.jar) into your `libs` directory.
+- Download [td_collator_so.jar](http://cl.ly/Pr1r/td_collator_so.jar) into your `libs` directory.  Example: 
+
+```bash
+$ cd $YourProjectName/libs
+$ wget http://cl.ly/Pr1r/td_collator_so.jar
+```
 
 - Use the following dependencies. If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
 
