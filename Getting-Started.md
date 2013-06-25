@@ -6,7 +6,7 @@ The following are instructions on how to create an app from scratch which depend
 
 - Find the `build.gradle` file: if you named your project module as MyProject, you should see a directory called MyProject and a non-empty `build.gradle` file.  If your build.gradle file is empty, you are looking at the wrong one.
  
-- Edit the build.gradle file to update the gradle dependency to be `classpath 'com.android.tools.build:gradle:0.4.2'` (by default, Android studio will generate a dependency to an older gradle version and this can cause problems)
+- Edit the build.gradle file to update the gradle dependency to be `classpath 'com.android.tools.build:gradle:0.4.3'` (by default, Android studio will generate a dependency to an older gradle version and this can cause problems)
 
 - Add the repositories section to your build.gradle file so that it can resolve dependencies through Maven Central and the Couchbase Maven repo.
 
