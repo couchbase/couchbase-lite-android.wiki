@@ -55,6 +55,26 @@ repositories {
     `-- README.md
 ```
 
+* `cd` back into YourProject
+
+* Edit settings.gradle:
+
+```groovy
+include ':MyProject', ':CBLite', ':CBLiteEktorp'
+project(':CBLite').projectDir = new File(settingsDir, '../couchbase-lite-android/CouchbaseLiteProject/CBLite')
+project(':CBLiteEktorp').projectDir = new File(settingsDir, '../couchbase-lite-android/CouchbaseLiteProject/CBLiteEktorp')
+```
+
+* Open the MyProject/MyProject/build.gradle file and set your dependencies to:
+
+```groovy
+dependencies {
+    compile 'com.android.support:support-v4:13.0.0'
+    compile project(':CBLite')
+    compile project(':CBLiteEktorp')
+}
+```
+
 - Follow the steps in the [CouchChat README](https://github.com/couchbaselabs/CouchChatAndroid) on **Enable browsing/debugging Couchbase-Lite source code via Android Studio**
 
 - Follow the steps under **Common steps, continued** below
