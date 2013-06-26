@@ -1,6 +1,15 @@
 The following are instructions on how to create an app from scratch which depends on Couchbase Lite.  If you just want to play with a demonstration app, you can download and run [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android).  
 
-## Creating a new application which uses Couchbase Lite
+## Decide which way to include Couchbase Lite
+
+There are two ways to use Couchbase Lite in your project:
+
+* Maven artifacts
+* Direct code dependency
+
+Using Maven artifacts can be easier to get up and running quickly, however it is not as easy to debug or hack on Couchbase Lite, or pull the latest code from the master branch.  Both methods are described below.
+
+## Common steps 
 
 - Open Android Studio, and in the "Welcome to Android Studio" screen, choose "New Project..".  Set the module name, package name, and project location to whatever makes sense for you.
 
@@ -19,6 +28,41 @@ repositories {
 }
 ```
 
+## Creating a new application using direct code dependency
+
+*Note*: either follow these steps, or follow the steps under **Creating a new application using Maven artifacts**, but *do not do both*.
+
+* `cd MyProject` 
+
+* `cd ..` followed by `git clone https://github.com/couchbase/couchbase-lite-android.git` to get the Couchbase-Lite code in the place expected by CouchChat.  Your directory structure should look like this:
+
+```ascii
+.
+|-- MyProject
+|   |-- MyProject
+|   |   |-- build.gradle
+|   |   |-- libs
+|   |   `-- ...
+|   |-- README.md
+|   |-- build.gradle
+|   |-- gradle
+|   |-- gradlew
+|   `-- settings.gradle
+`-- couchbase-lite-android
+    |-- CouchbaseLiteProject
+    |   |-- CBLite
+    |   |-- ...
+    `-- README.md
+```
+
+- Follow the steps in the [CouchChat README](https://github.com/couchbaselabs/CouchChatAndroid) on **Enable browsing/debugging Couchbase-Lite source code via Android Studio**
+
+- Follow the steps under **Common steps, continued** below
+
+## Creating a new application using Maven artifacts
+
+*Note*: either follow these steps, or follow the steps under **Creating a new application using direct code dependency**, but *do not do both*.
+
 - Download [td_collator_so.jar](http://cl.ly/Pr1r/td_collator_so.jar) into your `libs` directory.  Example: 
 
 ```bash
@@ -36,6 +80,10 @@ dependencies {
     compile 'com.couchbase.cblite:CBLiteEktorp:0.7.2'
 }
 ```
+
+- Follow the steps under **Common steps, continued** below
+
+## Common steps, continued
 
 - Run `$./gradlew clean && ./gradlew build` to make sure the code builds
 
