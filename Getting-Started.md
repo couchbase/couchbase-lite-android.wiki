@@ -9,7 +9,7 @@ There are two ways to use Couchbase Lite in your project:
 
 Using Maven artifacts can be easier to get up and running quickly, however it is not as easy to debug or hack on Couchbase Lite, or pull the latest code from the master branch.  
 
-Both methods are described below. There is a [screencast](http://vimeo.com/69195741) available for the Direct code dependency approach.  (no audio narration yet)
+Both methods are described below. 
 
 ## Common steps 
 
