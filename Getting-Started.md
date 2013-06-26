@@ -77,7 +77,7 @@ dependencies {
 
 - Follow the steps under **Common steps, continued** below
 
-- Follow the steps in the [CouchChat README](https://github.com/couchbaselabs/CouchChatAndroid) on **Enable browsing/debugging Couchbase-Lite source code via Android Studio**
+- Follow the steps in the [[Enable browsing debugging Couchbase Lite source code via Android Studio]]
 
 ## Creating a new application using Maven artifacts
 
