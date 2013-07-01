@@ -10,6 +10,8 @@
 
 [[Getting Started]]
 
+[[Running the Test Suite]]
+
 [[My First Couchbase Lite Replication]]
 
 [[Couchbase Lite Ektorp Views]]
