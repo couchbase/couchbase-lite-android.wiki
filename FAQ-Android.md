@@ -7,6 +7,15 @@ A:  Couchbase Lite is designed to be modular, allowing the application developer
 * **CBLiteJavaScript** - This is a module which allows for compilation/execution of view map/reduce functions written in the JavaScript language.  Native applications typically do not require this module as they will implement map/reduce functions in Java.  This module enables CouchApp style applications which depend on JavaScript.  Use of this module adds approximately 1MB to your application.
 * **CBLiteListener** - This module allows you to start an HTTP server port connected to Couchbase Lite.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp style applications, and for running the original CouchDB test suite.
 
+#### Q:  I have an app that has several different activities.  Should I create a couchDbConnector for every activity, or one should create a single couchDbConnector for the whole app?
+
+A: Create the couchDbConnector once in the application, and have the different activities reference it via:
+
+```
+    couchDbConnector = ((MyApplication)getApplication()). couchDbConnector;
+```
+It's pretty much the exact same answer as what is described in this [stack overflow post](http://stackoverflow.com/questions/3900740/android-sqlite-database-shared-between-activities)
+
 #### Q: How can I add fields to my JSON documents without getting the error: `UnrecognizedPropertyException: Unrecognized field .., not marked as ignorable`
 
 A:  The Jackson JSON parser supports an annotation `@JsonIgnoreProperties(ignoreUnknown=true)` which will allow older coder to parse and ignore unknown fields in the JSON.
