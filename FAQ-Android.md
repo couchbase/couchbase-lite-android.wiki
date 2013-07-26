@@ -1,3 +1,17 @@
+
+#### Q: What is the difference between Couchbase Lite and TouchDB?
+
+TouchDB was recently renamed to Couchbase Lite, and here are the differences:
+
+* All classes/files have been renamed
+* Couchbase Lite is geared towards using Android Studio, with Eclipse support hopefully coming soon
+* Project structure has been re-organized to fit into the Android Studio way of doing things, especially the tests.
+* The PhoneGap plugin (LiteGap) uses Couchbase Lite as opposed to TouchDB
+* All new development from Couchbase is happening on Couchbase Lite 
+* A few bug fixes have happened on Couchbase Lite, with no plans to backport them to TouchDB
+
+Other than that, at this point there's not actually that much difference in the codebases.  However the codebases are expected to diverge.  It's currently unclear what will happen to TouchDB in terms of maintenance, at the moment there is no known "corporate sponsor" or active community behind it.
+
 #### Q: Which versions of Android are supported
 
 Android 3.0 Honeycomb (API level 11) and above.
