@@ -19,6 +19,22 @@ Android 3.0 Honeycomb (API level 11) and above.
 
 The fix for [Ektorp issue #88](https://github.com/helun/Ektorp/issues/88) recently caused this to get bumped from Android 2.2+.  
 
+#### Q: How can I build Couchbase-Lite projects with Eclipse using Maven artifacts?
+
+Since Eclipse + Maven plugin cannot handle .aar dependencies, and the Couchbase-Lite libraries are packaged as .aar's, there is no way to currently do this.  
+
+You would essentially need to create an Eclipse-based project to build Couchbase-Lite and generate Maven artifacts and upload them to your own Maven repository.
+
+#### Q: How can I build Couchbase-Lite projects with Eclipse using direct code dependency?
+
+This would involve creating an Eclipse-based project to build Couchbase-Lite, and then referencing that project from your own Eclipse projects.  Currently there are no docs for doing this.
+
+#### Q: Where are the Couchbase-Lite Maven artifacts hosted?  I don't see them in Maven Central.
+
+They are not in Maven Central yet, but we are planning to upload them into Maven Central at some point.
+
+The artifacts are currently hosted here: http://maven.hq.couchbase.com/nexus/content/repositories/releases/
+
 #### Q: What are all these different sub-projects for?
 
 A:  Couchbase Lite is designed to be modular, allowing the application developer to choose the pieces they need and distribute the smallest application possible.
