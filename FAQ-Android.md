@@ -2,7 +2,7 @@
 
 TouchDB was recently renamed to Couchbase Lite, and here are the differences:
 
-* All classes/files have been renamed
+* All classes/files have been renamed TDObject -> CBLObject
 * Couchbase Lite is geared towards using Android Studio, with Eclipse support hopefully coming soon
 * Project structure has been re-organized to fit into the Android Studio way of doing things, especially the tests.
 * The PhoneGap plugin ([LiteGap](https://github.com/couchbaselabs/LiteGap)) uses Couchbase Lite as opposed to TouchDB
