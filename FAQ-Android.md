@@ -1,3 +1,9 @@
+#### Q: Which versions of Android are supported
+
+Android 3.0 Honeycomb (API level 11) and above.
+
+The fix for [Ektorp issue #88](https://github.com/helun/Ektorp/issues/88) recently caused this to get bumped from Android 2.2+.  
+
 #### Q: What are all these different sub-projects for?
 
 A:  Couchbase Lite is designed to be modular, allowing the application developer to choose the pieces they need and distribute the smallest application possible.
