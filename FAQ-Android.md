@@ -9,7 +9,9 @@ TouchDB was recently renamed to Couchbase Lite, and here are the differences:
 * All new development from Couchbase is happening on Couchbase Lite 
 * A few bug fixes have happened on Couchbase Lite, with no plans to backport them to TouchDB
 
-Other than that, at this point there's not actually that much difference in the codebases.  However the codebases are expected to diverge.  It's currently unclear what will happen to TouchDB in terms of maintenance, at the moment there is no known "corporate sponsor" or active community behind it.
+Other than that, at this point there's not actually that much difference in the codebases.  However the codebases are expected to diverge.  
+
+It's currently unclear what will happen to TouchDB in terms of maintenance, at the moment there is no known "corporate sponsor" or active community behind it.
 
 #### Q: Which versions of Android are supported
 
