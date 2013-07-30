@@ -6,10 +6,10 @@ TouchDB was recently renamed to Couchbase Lite, and here are the differences:
 * Couchbase Lite is geared towards using Android Studio, with Eclipse support hopefully coming soon
 * Project structure has been re-organized to fit into the Android Studio way of doing things, especially the tests.
 * The PhoneGap plugin ([LiteGap](https://github.com/couchbaselabs/LiteGap)) uses Couchbase Lite as opposed to TouchDB
-* All new development from Couchbase is happening on Couchbase Lite 
+* All new development from Couchbase is happening on Couchbase Lite
 * A few bug fixes have happened on Couchbase Lite, with no plans to backport them to TouchDB
 
-Other than that, at this point there's not actually that much difference in the codebases.  However the codebases are expected to diverge.  
+Other than that, at this point there's not actually that much difference in the codebases.  However the codebases are expected to diverge.
 
 It's currently unclear what will happen to TouchDB in terms of maintenance, at the moment there is no known "corporate sponsor" or active community behind it.
 
@@ -17,11 +17,11 @@ It's currently unclear what will happen to TouchDB in terms of maintenance, at t
 
 Android 3.0 Honeycomb (API level 11) and above.
 
-The fix for [Ektorp issue #88](https://github.com/helun/Ektorp/issues/88) recently caused this to get bumped from Android 2.2+.  
+The fix for [Ektorp issue #88](https://github.com/helun/Ektorp/issues/88) recently caused this to get bumped from Android 2.2+.
 
 #### Q: How can I build Couchbase-Lite projects with Eclipse using Maven artifacts?
 
-Since Eclipse + Maven plugin cannot handle .aar dependencies, and the Couchbase-Lite libraries are packaged as .aar's, there is no way to currently do this.  
+Since Eclipse + Maven plugin cannot handle .aar dependencies, and the Couchbase-Lite libraries are packaged as .aar's, there is no way to currently do this.
 
 You would essentially need to create an Eclipse-based project to build Couchbase-Lite and generate Maven artifacts and upload them to your own Maven repository.
 
@@ -42,7 +42,7 @@ A:  Couchbase Lite is designed to be modular, allowing the application developer
 * **CBLite** - This is the core of Couchbase Lite.  It is required for all Couchbase Lite applications.
 * **CBLiteEktorp** - This is an adapter that allows you to use the Ektorp API to talk to Couchbase Lite.  This is the recommended way for building a native Android application.  *Most* native applications should be using this module.
 * **CBLiteJavaScript** - This is a module which allows for compilation/execution of view map/reduce functions written in the JavaScript language.  Native applications typically do not require this module as they will implement map/reduce functions in Java.  This module enables CouchApp style applications which depend on JavaScript.  Use of this module adds approximately 1MB to your application.
-* **CBLiteListener** - This module allows you to start an HTTP server port connected to Couchbase Lite.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp style applications, and for running the original CouchDB test suite.
+* **CBLiteListener** - This module allows you to start an HTTP server port connected to Couchbase Lite.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp style applications in a [PhoneGap container](https://github.com/couchbaselabs/Couchbase-Lite-PhoneGap-Plugin).
 
 #### Q:  I have an app that has several different activities.  Should I create a couchDbConnector for every activity, or one should create a single couchDbConnector for the whole app?
 

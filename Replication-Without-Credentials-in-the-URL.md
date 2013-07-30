@@ -24,9 +24,9 @@ Here is an example:
                 BasicCredentialsProvider credsProvider = new BasicCredentialsProvider();
 
                 // store our credentials
-                AuthScope cloudantScope = new AuthScope("mschoch.cloudant.com", 5984);
-                Credentials cloudantCredentials = new UsernamePasswordCredentials("mschoch", "notMyPassword");
-                credsProvider.setCredentials(cloudantScope, cloudantCredentials);
+                AuthScope myScope = new AuthScope("sync.example.com", 5984);
+                Credentials myCredentials = new UsernamePasswordCredentials("mschoch", "notMyPassword");
+                credsProvider.setCredentials(myScope, myCredentials);
 
                 // set the credentials provider
                 httpClient.setCredentialsProvider(credsProvider);
@@ -67,7 +67,7 @@ Here is an example:
 
         // push this database to the test replication server
         ReplicationCommand pushCommand = new ReplicationCommand.Builder()
-            .source("https://mschoch.cloudant.com/ektorp_replication_test")
+            .source("https://sync.example.com/ektorp_replication_test")
             .target("testdb")
             .continuous(false)
             .build();
@@ -78,4 +78,4 @@ Here is an example:
 ```
 
 Things to watch out for:
-* AuthScope cloudantScope = new AuthScope("mschoch.cloudant.com", 5984); Make sure the url specified here is not prefixed by "https://" while trying to work under SSL.
+* AuthScope myScope = new AuthScope("sync.example.com", 5984); Make sure the url specified here is not prefixed by "https://" while trying to work under SSL.
