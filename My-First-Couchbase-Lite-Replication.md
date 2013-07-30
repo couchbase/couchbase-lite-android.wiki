@@ -30,7 +30,7 @@ This guide will help you get started with Couchbase-Lite-Android and perform you
 
       // pull this database to the test replication server
       ReplicationCommand pullCommand = new ReplicationCommand.Builder()
-          .source("https://example.iriscouch.com/example_db")
+          .source("https://sync.example.com/example_db")
           .target("testdb")
           .continuous(true)
           .build();
