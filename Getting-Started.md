@@ -103,9 +103,8 @@ dependencies {
 
 ```groovy
 dependencies {
-    compile 'com.android.support:support-v4:13.0.0'
+    ... existing stuff...
     compile 'com.couchbase.cblite:CBLite:0.7'
-    compile 'com.couchbase.cblite:CBLiteEktorp:0.7.2'
 }
 ```
 
