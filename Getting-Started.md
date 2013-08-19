@@ -99,19 +99,11 @@ dependencies {
 
 *Note*: either follow these steps, or follow the steps under **Creating a new application using direct code dependency**, but *do not do both*.
 
-- Download [td_collator_so.jar](http://cl.ly/Pr1r/td_collator_so.jar) into your `libs` directory.  Example: 
-
-```bash
-$ cd $YourProjectName/libs
-$ wget http://cl.ly/Pr1r/td_collator_so.jar
-```
-
 - Use the following dependencies to the top-level of the `build.gradle file` (not under the buildscript section). If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
 
 ```groovy
 dependencies {
     compile 'com.android.support:support-v4:13.0.0'
-    compile fileTree(dir: 'libs', include: 'td_collator_so.jar')  // hack to add .so objects (bit.ly/17pUlJ1)
     compile 'com.couchbase.cblite:CBLite:0.7'
     compile 'com.couchbase.cblite:CBLiteEktorp:0.7.2'
 }
