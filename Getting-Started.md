@@ -13,7 +13,7 @@ Both methods are described below. There is a [screencast](http://www.youtube.com
 
 ## Common steps 
 
-- Open Android Studio, and in the "Welcome to Android Studio" screen, choose "New Project..".  Set the module name, package name, and project location to whatever makes sense for you.
+- Open Android Studio, and in the "Welcome to Android Studio" screen, choose "New Project..".  Set the module name, package name, and project location to whatever makes sense for you. The API level should be Android 3.0 Honeycomb (API level 11) or above.
 
 - Find the `build.gradle` file: if you named your project module as MyProject, you should see a directory called MyProject and a non-empty `build.gradle` file.  If your build.gradle file is empty, you are looking at the wrong one.
 
@@ -31,8 +31,11 @@ repositories {
 - Download [td_collator_so.jar](http://cl.ly/Pr1r/td_collator_so.jar) into your `libs` directory.  Example: 
 
 ```bash
+$ mkdir libs
 $ cd $YourProjectName/libs
 $ wget http://cl.ly/Pr1r/td_collator_so.jar
+or
+$ curl -OL http://cl.ly/Pr1r/td_collator_so.jar
 ```
 
 - Use the following dependencies to the top-level of the `build.gradle file` (not under the buildscript section). If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
@@ -115,7 +118,7 @@ dependencies {
 
 - Restart Android Studio so that it knows about the new dependencies and things like autocomplete work.
 
-- Add the following code snippet to your `onCreate` method:
+- Add the following code snippet to your `onCreate` method in `MainActivity.java`:
 
 ```java
 String filesDir = getFilesDir().getAbsolutePath();
