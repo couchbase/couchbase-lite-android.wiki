@@ -76,18 +76,16 @@ dependencies {
 * Edit settings.gradle:
 
 ```groovy
-include ':MyProject', ':CBLite', ':CBLiteEktorp'
+include ':MyProject', ':CBLite'
 project(':CBLite').projectDir = new File(settingsDir, '../couchbase-lite-android/CouchbaseLiteProject/CBLite')
-project(':CBLiteEktorp').projectDir = new File(settingsDir, '../couchbase-lite-android/CouchbaseLiteProject/CBLiteEktorp')
 ```
 
 * Open the MyProject/MyProject/build.gradle file and set your dependencies to:
 
 ```groovy
 dependencies {
-    compile 'com.android.support:support-v4:13.0.0'
+    ... existing stuff ...
     compile project(':CBLite')
-    compile project(':CBLiteEktorp')
 }
 ```
 
