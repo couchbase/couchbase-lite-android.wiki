@@ -47,6 +47,22 @@ dependencies {
 }
 ```
 
+## Creating a new application using Maven artifacts
+
+*Note*: either follow these steps, or follow the steps under **Creating a new application using direct code dependency**, but *do not do both*.
+
+- Use the following dependencies to the top-level of the `build.gradle file` (not under the buildscript section). If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
+
+```groovy
+dependencies {
+    ... existing stuff...
+    compile 'com.couchbase.cblite:CBLite:0.7'
+}
+```
+
+- Follow the steps under **Common steps, continued** below
+
+
 ## Creating a new application using direct code dependency
 
 *Note*: You only need to follow these steps if you are depending directly on the couchbase-lite code.  If you are using Maven artifacts, you can skip these steps and skip straight to *Common steps, continued*
@@ -96,20 +112,6 @@ dependencies {
 
 - Follow the steps in the [[Enable browsing debugging Couchbase Lite source code via Android Studio]]
 
-## Creating a new application using Maven artifacts
-
-*Note*: either follow these steps, or follow the steps under **Creating a new application using direct code dependency**, but *do not do both*.
-
-- Use the following dependencies to the top-level of the `build.gradle file` (not under the buildscript section). If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
-
-```groovy
-dependencies {
-    ... existing stuff...
-    compile 'com.couchbase.cblite:CBLite:0.7'
-}
-```
-
-- Follow the steps under **Common steps, continued** below
 
 
 ## Common steps, continued
