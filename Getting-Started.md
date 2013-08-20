@@ -69,7 +69,11 @@ dependencies {
 
 * `cd MyProject` 
 
-* `cd ..` followed by `git clone https://github.com/couchbase/couchbase-lite-android.git` to get the Couchbase-Lite code in the place expected by CouchChat.  Your directory structure should look like this:
+* `cd ..` to get to the parent directory of the *top level MyProject*
+
+* `git clone https://github.com/couchbase/couchbase-lite-android.git` to get the Couchbase-Lite code in the place expected by CouchChat.  
+
+Your directory structure on the filesystem should look like this:
 
 ```ascii
 .
@@ -90,7 +94,7 @@ dependencies {
     `-- README.md
 ```
 
-* `cd` back into YourProject
+* `cd` back into MyProject
 
 * Edit settings.gradle:
 
