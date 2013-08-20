@@ -4,7 +4,7 @@ The following are instructions on how to create an app from scratch which depend
 
 There are two ways to use Couchbase Lite in your project:
 
-* [Maven artifacts](#creating-a-new-application-using-maven-artifacts)
+* [Maven artifacts](Getting-Started#creating-a-new-application-using-maven-artifacts)
 * Direct code dependency
 
 Using Maven artifacts can be easier to get up and running quickly, however it is not as easy to debug or hack on Couchbase Lite, or pull the latest code from the master branch.  
