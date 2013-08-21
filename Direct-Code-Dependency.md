@@ -1,4 +1,3 @@
-
 ## Creating a new application using direct code dependency
 
 * `cd MyProject` 
@@ -46,7 +45,5 @@ dependencies {
 }
 ```
 
-- Follow the steps under **Common steps, continued** below
-
-- Follow the steps in the [[Enable browsing debugging Couchbase Lite source code via Android Studio]]
+- In order to get code navigation working, follow the steps in the [[Enable browsing debugging Couchbase Lite source code via Android Studio]]
 
