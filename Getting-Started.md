@@ -2,7 +2,6 @@ The following are instructions on how to create an app from scratch which depend
 
 There is a [screencast](http://www.youtube.com/watch?v=nfrBZ3KpHzo) available which walks through creating a project with direct code dependency.  Warning: the screencast is slightly out of date.
 
-
 ## Prerequisites
 
 * [Download Android Studio](http://developer.android.com/sdk/installing/studio.html) 
