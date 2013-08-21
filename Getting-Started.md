@@ -1,17 +1,15 @@
 The following are instructions on how to create an app from scratch which depends on Couchbase Lite.  If you just want to play with a demonstration app, you can download and run [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android).  
 
-## Decide which way to include Couchbase Lite
+There is a [screencast](http://www.youtube.com/watch?v=nfrBZ3KpHzo) available which walks through creating a project with direct code dependency.  Warning: the screencast is slightly out of date.
 
-There are two ways to use Couchbase Lite in your project:
 
-* [Maven artifacts](Getting-Started#creating-a-new-application-using-maven-artifacts)
-* [Direct code dependency](Getting-Started#creating-a-new-application-using-direct-code-dependency)
+## Prerequisites
 
-Using Maven artifacts can be easier to get up and running quickly, however it is not as easy to debug or hack on Couchbase Lite, or pull the latest code from the master branch.  
+* [Download Android Studio](http://developer.android.com/sdk/installing/studio.html) 
 
-Both methods are described below. There is a [screencast](http://www.youtube.com/watch?v=nfrBZ3KpHzo) available which walks through creating a project with direct code dependency.  Warning: the screencast is slightly out of date.
+* Under Tools / Android / Android SDK Manager and install "Extras/Google Repository" and "Extras/Android Support Repository" (future versions of Android Studio may make this step unnecessary)
 
-## Common steps 
+## Create project 
 
 - Open Android Studio, and in the "Welcome to Android Studio" screen, choose "New Project..".  Set the module name, package name, and project location to whatever makes sense for you. The API level should be Android 3.0 Honeycomb (API level 11) or above.
 
@@ -47,9 +45,7 @@ dependencies {
 }
 ```
 
-## Creating a new application using Maven artifacts
-
-*Note*: either follow these steps, or follow the steps under **Creating a new application using direct code dependency**, but *do not do both*.
+## Add Couchbase-Lite dependencies 
 
 - Use the following dependencies to the top-level of the `build.gradle file` (not under the buildscript section). If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
 
@@ -60,69 +56,15 @@ dependencies {
 }
 ```
 
-- Follow the steps under **Common steps, continued** below
+Note: While using Maven artifacts can be easier to get up and running quickly, it is not as easy to debug or hack on Couchbase Lite, or pull the latest code from the master branch.  If you plan on hacking on Couchbase Lite, you can instead include the dependencies via [Direct code dependency](Direct Code Dependency).
 
-
-## Creating a new application using direct code dependency
-
-*Note*: You only need to follow these steps if you are depending directly on the couchbase-lite code.  If you are using Maven artifacts, you can skip these steps and skip straight to *Common steps, continued*
-
-* `cd MyProject` 
-
-* `cd ..` to get to the parent directory of the *top level MyProject*
-
-* `git clone https://github.com/couchbase/couchbase-lite-android.git` to get the Couchbase-Lite code in the place expected by CouchChat.  
-
-Your directory structure on the filesystem should look like this:
-
-```ascii
-.
-|-- MyProject
-|   |-- MyProject
-|   |   |-- build.gradle
-|   |   |-- libs
-|   |   `-- ...
-|   |-- README.md
-|   |-- build.gradle
-|   |-- gradle
-|   |-- gradlew
-|   `-- settings.gradle
-`-- couchbase-lite-android
-    |-- CouchbaseLiteProject
-    |   |-- CBLite
-    |   |-- ...
-    `-- README.md
-```
-
-* `cd` back into MyProject
-
-* Edit settings.gradle:
-
-```groovy
-include ':MyProject', ':CBLite'
-project(':CBLite').projectDir = new File(settingsDir, '../couchbase-lite-android/CouchbaseLiteProject/CBLite')
-```
-
-* Open the MyProject/MyProject/build.gradle file and set your dependencies to:
-
-```groovy
-dependencies {
-    ... existing stuff ...
-    compile project(':CBLite')
-}
-```
-
-- Follow the steps under **Common steps, continued** below
-
-- Follow the steps in the [[Enable browsing debugging Couchbase Lite source code via Android Studio]]
-
-
-
-## Common steps, continued
+## Build the empty project
 
 - Run `$./gradlew clean && ./gradlew build` to make sure the code builds
 
 - Restart Android Studio so that it knows about the new dependencies and things like autocomplete work.
+
+## Add code and build
 
 - Add the following code snippet to your `onCreate` method in `MainActivity.java`:
 
