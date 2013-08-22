@@ -25,6 +25,8 @@ repositories {
 }
 ```
 
+**How do I find this directory? On my machine it was at `cd /Users/jchris/AndroidStudioProjects/YayAppProject `**
+
 - Download [td_collator_so.jar](http://cl.ly/Pr1r/td_collator_so.jar) into your `libs` directory.  Example: 
 
 ```bash
