@@ -8,7 +8,7 @@ Get into the right directory:
 $ cd MyProject 
 ```
 
-(_Note:_ this is the *parent* MyProject directory and it must contain the settings.gradle file)
+(Note: this is the *parent* MyProject directory and it must contain the settings.gradle file)
 
 Add required submodules:
 
