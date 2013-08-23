@@ -14,6 +14,9 @@ There is a [screencast](http://www.youtube.com/watch?v=nfrBZ3KpHzo) available wh
 
 - Find the `build.gradle` file: if you name your application HelloWorld and set the project location as "/path/to/HelloWorldProject" your build.gradle file will be in /path/to/HelloWorldProject/HelloWorld. The build.gradle file should be non-empty. If your build.gradle file is empty, you are looking at the wrong one.
 
+
+## Add Couchbase-Lite dependencies 
+
 - Add the repositories section to your build.gradle file so that it can resolve dependencies through Maven Central and the Couchbase Maven repo.
 
 ```java
@@ -22,42 +25,47 @@ repositories {
     maven {
         url "http://maven.hq.couchbase.com/nexus/content/repositories/releases/"
     }
+    mavenLocal()
 }
 ```
 
-**How do I find this directory? On my machine it was at `cd /Users/jchris/AndroidStudioProjects/YayAppProject `**
-
-- Download [td_collator_so.jar](http://cl.ly/Pr1r/td_collator_so.jar) into your `libs` directory.  Example: 
+- Create a libs directory in the `MyProject/MyProject` directory if it does not already exist. Example: 
 
 ```bash
+$ cd MyProject/MyProject
 $ mkdir libs
-$ cd $YourProjectName/libs
+$ cd libs
 $ wget http://cl.ly/Pr1r/td_collator_so.jar
 or
 $ curl -OL http://cl.ly/Pr1r/td_collator_so.jar
 ```
 
-- Use the following dependencies to the top-level of the `build.gradle` file (not under the buildscript section). If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
+- Download [td_collator_so.jar](http://cl.ly/Pr1r/td_collator_so.jar) into the newly created `libs` directory.  
+
+- Use the following dependencies to the top-level of the `build.gradle` file (not under the buildscript section).
 
 ```groovy
 dependencies {
     ...
     compile fileTree(dir: 'libs', include: 'td_collator_so.jar')  // hack to add .so objects (bit.ly/17pUlJ1)
-}
-```
-
-## Add Couchbase-Lite dependencies 
-
-- Use the following dependencies to the top-level of the `build.gradle file` (not under the buildscript section). If you have existing dependencies, then merge them in (except for the android support library, which should be replaced by the one below)
-
-```groovy
-dependencies {
-    ... existing stuff...
     compile 'com.couchbase.cblite:CBLite:0.7'
+
 }
 ```
 
-Note: While using Maven artifacts can be easier to get up and running quickly, it is not as easy to debug or hack on Couchbase Lite, or pull the latest code from the master branch.  If you plan on hacking on Couchbase Lite, you can instead include the dependencies via [Direct code dependency](Direct Code Dependency).
+Make sure that your dependency on the Android Support library looks like this:
+
+```
+    compile 'com.android.support:support-v4:13.0.+'
+```
+
+If not, change it to that.
+
+## Advanced users: Direct code dependency
+
+If you are a "casual user" and just starting to play with Couchbase Lite, *skip this section*.
+
+Otherwise, if you need to do debugging/hacking Couchbase Lite, instead of doing the steps above in *Add Couchbase-Lite dependencies*, include the dependencies via [Direct code dependency](Direct Code Dependency).
 
 ## Build the empty project
 
@@ -65,7 +73,7 @@ Note: While using Maven artifacts can be easier to get up and running quickly, i
 
 - Restart Android Studio so that it knows about the new dependencies and things like autocomplete work.
 
-## Add code and build
+## Add code and verify that it works
 
 - Add the following code snippet to your `onCreate` method in `MainActivity.java`:
 
@@ -84,4 +92,4 @@ Log.d("MainActivity", "Got this far, woohoo!");
 
 - You should see "Got this far, woohoo!" somewhere in the logcat, and the app should not crash.
 
-- That's it!  You are ready to start writing your first Couchbase-Lite app.  See [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android) for an example application which may also help.
+- That's it!  You are ready to start writing your first Couchbase-Lite app. 
