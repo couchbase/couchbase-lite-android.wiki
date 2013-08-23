@@ -1,4 +1,3 @@
-
 This guide is for developers who need to debug or hack on Couchbase Lite.  It documents how to include the Couchbase Lite code directly in a project, rather than using the Maven artifact dependencies.
 
 ## Add submodules
@@ -19,9 +18,7 @@ Add any optional submodules you need:
 
 ```bash
 $ git submodule add https://github.com/couchbase/couchbase-lite-android-listener.git CBLiteListener
-
 $ git submodule add https://github.com/couchbase/couchbase-lite-android-javascript.git CBLiteJavascript
-
 $ git submodule add https://github.com/couchbaselabs/couchbase-lite-android-ektorp.git CBLiteEktorp
 ```
 
