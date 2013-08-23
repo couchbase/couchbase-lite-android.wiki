@@ -1,40 +1,45 @@
-## Creating a new application using direct code dependency
+# Creating a new application using direct code dependency
 
-* `cd MyProject` 
+This guide is for developers who need to debug or hack on Couchbase Lite.
 
-* `cd ..` to get to the parent directory of the *top level MyProject*
+## Add submodules
 
-* `git clone https://github.com/couchbase/couchbase-lite-android.git` to get the Couchbase-Lite code in the place expected by CouchChat.  
+Get into the right directory:
 
-Your directory structure on the filesystem should look like this:
-
-```ascii
-.
-|-- MyProject
-|   |-- MyProject
-|   |   |-- build.gradle
-|   |   |-- libs
-|   |   `-- ...
-|   |-- README.md
-|   |-- build.gradle
-|   |-- gradle
-|   |-- gradlew
-|   `-- settings.gradle
-`-- couchbase-lite-android
-    |-- CouchbaseLiteProject
-    |   |-- CBLite
-    |   |-- ...
-    `-- README.md
+```
+$ cd MyProject (note: this directory must contain the settings.gradle file)
 ```
 
-* `cd` back into MyProject
+Add required submodules:
 
-* Edit settings.gradle:
+```
+$ git submodule add https://github.com/couchbase/couchbase-lite-android-core.git CBLite
+```
+
+Add any optional submodules you need:
+
+```
+$ git submodule add https://github.com/couchbase/couchbase-lite-android-listener.git CBLiteListener
+
+$ git submodule add https://github.com/couchbase/couchbase-lite-android-javascript.git CBLiteJavascript
+
+$ git submodule add https://github.com/couchbaselabs/couchbase-lite-android-ektorp.git CBLiteEktorp
+```
+
+You may need to do some extra steps to tell Android Studio about these new modules.
+
+## Update settings.gradle
+
+Edit settings.gradle as follows:
 
 ```groovy
 include ':MyProject', ':CBLite'
-project(':CBLite').projectDir = new File(settingsDir, '../couchbase-lite-android/CouchbaseLiteProject/CBLite')
 ```
+
+_Note_: if you included optional submodules, include those as well.
+
+
+## Update build.gradle
 
 * Open the MyProject/MyProject/build.gradle file and set your dependencies to:
 
@@ -44,6 +49,6 @@ dependencies {
     compile project(':CBLite')
 }
 ```
+_Note_: if you included optional submodules, include those as well.
 
-- In order to get code navigation working, follow the steps in the [[Enable browsing debugging Couchbase Lite source code via Android Studio]]
 

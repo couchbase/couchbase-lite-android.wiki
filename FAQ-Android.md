@@ -3,7 +3,7 @@
 TouchDB was recently renamed to Couchbase Lite, and here are the differences:
 
 * All classes/files have been renamed TDObject -> CBLObject
-* Couchbase Lite is geared towards using Android Studio, with Eclipse support hopefully coming soon
+* Couchbase Lite is geared towards using Android Studio
 * Project structure has been re-organized to fit into the Android Studio way of doing things, especially the tests.
 * The PhoneGap plugin ([LiteGap](https://github.com/couchbaselabs/LiteGap)) uses Couchbase Lite as opposed to TouchDB
 * All new development from Couchbase is happening on Couchbase Lite
@@ -41,10 +41,11 @@ The artifacts are currently hosted here: http://maven.hq.couchbase.com/nexus/con
 
 A:  Couchbase Lite is designed to be modular, allowing the application developer to choose the pieces they need and distribute the smallest application possible.
 
-* **CBLite** - This is the core of Couchbase Lite.  It is required for all Couchbase Lite applications.
-* **CBLiteEktorp** - This is an adapter that allows you to use the Ektorp API to talk to Couchbase Lite.  This is the recommended way for building a native Android application.  *Most* native applications should be using this module.
-* **CBLiteJavaScript** - This is a module which allows for compilation/execution of view map/reduce functions written in the JavaScript language.  Native applications typically do not require this module as they will implement map/reduce functions in Java.  This module enables CouchApp style applications which depend on JavaScript.  Use of this module adds approximately 1MB to your application.
-* **CBLiteListener** - This module allows you to start an HTTP server port connected to Couchbase Lite.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp style applications in a [PhoneGap container](https://github.com/couchbaselabs/Couchbase-Lite-PhoneGap-Plugin).
+* **[CBLite](https://github.com/couchbase/couchbase-lite-android-core)** - This is the core of Couchbase Lite.  It is required for all Couchbase Lite applications.
+* **[CBLiteJavaScript](https://github.com/couchbase/couchbase-lite-android-javascript)** - This is a module which allows for compilation/execution of view map/reduce functions written in the JavaScript language.  Native applications typically do not require this module as they will implement map/reduce functions in Java.  This module enables CouchApp style applications which depend on JavaScript.  Use of this module adds approximately 1MB to your application.
+* **[CBLiteListener](https://github.com/couchbase/couchbase-lite-android-listener)** - This module allows you to start an HTTP server port connected to Couchbase Lite.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp style applications in a [PhoneGap container](https://github.com/couchbaselabs/Couchbase-Lite-PhoneGap-Plugin).
+* **[CBLiteEktorp](https://github.com/couchbaselabs/couchbase-lite-android-ektorp)** - This is an adapter that allows you to use the Ektorp API to talk to Couchbase Lite.  This is an unofficial, unsupported module that has served as a placeholder until an official Native API is put in place.
+
 
 #### Q:  I have an app that has several different activities.  Should I create a couchDbConnector for every activity, or one should create a single couchDbConnector for the whole app?
 

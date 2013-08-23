@@ -1,6 +1,7 @@
-The following are instructions on how to create an app from scratch which depends on Couchbase Lite.  If you just want to play with a demonstration app, you can download and run [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android).  
+The following are instructions on how to create an app from scratch which depends on Couchbase Lite.  
 
-There is a [screencast](http://www.youtube.com/watch?v=nfrBZ3KpHzo) available which walks through creating a project with direct code dependency.  Warning: the screencast is slightly out of date.
+If you just want to play with a demonstration app, you can download and run [GrocerySync](https://github.com/couchbaselabs/GrocerySync-Android).  
+
 
 ## Prerequisites
 

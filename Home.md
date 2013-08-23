@@ -20,6 +20,3 @@
 
 [[Using Filtered Replication]]
 
-## Android Studio + Couchbase Lite
-
-[[Enable browsing debugging Couchbase Lite source code via Android Studio]]
