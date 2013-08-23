@@ -13,10 +13,9 @@ If you just want to play with a demonstration app, you can download and run [Gro
 
 - Open Android Studio, and in the "Welcome to Android Studio" screen, choose "New Project..".  Set the module name, package name, and project location to whatever makes sense for you. The API level should be Android 3.0 Honeycomb (API level 11) or above.
 
-- Find the `build.gradle` file: if you name your application HelloWorld and set the project location as "/path/to/HelloWorldProject" your build.gradle file will be in /path/to/HelloWorldProject/HelloWorld. The build.gradle file should be non-empty. If your build.gradle file is empty, you are looking at the wrong one.
-
-
 ## Add Couchbase-Lite dependencies 
+
+- Open the `build.gradle` file.  (_note:_ if you named your project module as MyProject, you should see a directory called MyProject and a non-empty `build.gradle` file.  If your build.gradle file is empty, you are looking at the wrong one.)
 
 - Add the repositories section to your build.gradle file so that it can resolve dependencies through Maven Central and the Couchbase Maven repo.
 
