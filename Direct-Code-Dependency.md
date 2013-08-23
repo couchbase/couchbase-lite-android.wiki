@@ -5,8 +5,10 @@ This guide is for developers who need to debug or hack on Couchbase Lite.  It do
 Get into the right directory:
 
 ```bash
-$ cd MyProject (note: this directory must contain the settings.gradle file)
+$ cd MyProject 
 ```
+
+(_Note:_ this is the *parent* MyProject directory and it must contain the settings.gradle file)
 
 Add required submodules:
 
@@ -46,5 +48,4 @@ dependencies {
 }
 ```
 _Note_: if you included optional submodules, include those as well.
-
 
