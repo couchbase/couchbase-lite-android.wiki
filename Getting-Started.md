@@ -12,7 +12,7 @@ There is a [screencast](http://www.youtube.com/watch?v=nfrBZ3KpHzo) available wh
 
 - Open Android Studio, and in the "Welcome to Android Studio" screen, choose "New Project..".  Set the module name, package name, and project location to whatever makes sense for you. The API level should be Android 3.0 Honeycomb (API level 11) or above.
 
-- Find the `build.gradle` file: if you named your project module as MyProject, you should see a directory called MyProject and a non-empty `build.gradle` file.  If your build.gradle file is empty, you are looking at the wrong one.
+- Find the `build.gradle` file: if you named your application HelloWorld and set the project location as "/path/to/HelloWorldProject" your build.gradle fle is in /path/to/HelloWorldProject/HelloWorld. The build.gradle file should be non-empty. If your build.gradle file is empty, you are looking at the wrong one.
 
 - Add the repositories section to your build.gradle file so that it can resolve dependencies through Maven Central and the Couchbase Maven repo.
 
