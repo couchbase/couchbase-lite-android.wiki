@@ -10,9 +10,15 @@ The plan is that all new development will happen in this repository, and the [To
 
 *Caveat*: There are a few classes and packages related to TDCollateJson that have not been renamed yet, due to a dependency on an .so file that is missing a makefile at the moment.  
 
-
 **File extension**: The sqlite file extension has not changed, it's still .touchdb.
 
 **URI prefix**: The uri prefix has been renamed from touchdb:// -> cblite://, however this should be opaque to the application anyway.
 
 **Github issues**: The current plan w/ regards to the github issues is to leave the current ones on the [TouchDB-Android](https://github.com/couchbaselabs/TouchDB-Android) github project, and any new issues should go into this project.
+
+## How to convert your project
+
+* Update your code to point to the new classnames
+
+* Add the td_collator_so.jar into the libs directory.  See [[Getting Started]] for details. 
+
