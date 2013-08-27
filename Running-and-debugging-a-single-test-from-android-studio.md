@@ -1,11 +1,10 @@
-
 Note: These instructions will work either with your own application unit tests, or the couchbase lite library code.  However in the case of the latter, you will need to depend on the couchbase lite code directly rather than using Maven artifacts.
 
 1) Go to Run / Edit Configurations
 
 2) Hit the Plus (+) button and choose Android Tests, and give it a name (eg, MyTest)
 
-3) In the module pulldown menu, choose the module in which your test lives.  In my case, it was a test in the "cblite" library, so I had to choose cblite.  (screenshot)[http://cl.ly/image/040x31051g2V]
+3) In the module pulldown menu, choose the module in which your test lives.  In my case, it was a test in the "cblite" library, so I had to choose cblite.  ([screenshot](http://cl.ly/image/040x31051g2V))
 
 4) In the "Test" section, choose the Class radio button
   
