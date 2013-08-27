@@ -20,3 +20,9 @@
 
 [[Using Filtered Replication]]
 
+## Android Studio power tips
+
+[[Debugging Tests kicked off from command line]]
+
+[[Running and debugging a single test from Android Studio]]
+
