@@ -48,7 +48,7 @@ $ curl -OL http://cl.ly/Pr1r/td_collator_so.jar
 dependencies {
     ...
     compile fileTree(dir: 'libs', include: 'td_collator_so.jar')  // hack to add .so objects (bit.ly/17pUlJ1)
-    compile 'com.couchbase.cblite:CBLite:0.7'
+    compile 'com.couchbase.cblite:CBLite:0.7.4'
 
 }
 ```
