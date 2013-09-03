@@ -7,11 +7,14 @@ If you just want to play with a demonstration app, you can download and run [Gro
 
 * [Download Android Studio](http://developer.android.com/sdk/installing/studio.html) 
 
-* Under Tools / Android / Android SDK Manager and install Android 4.2.2 (API 17) SDK Platform
+* Under Tools / Android / Android SDK Manager install the following:
 
-* Under Tools / Android / Android SDK Manager and install "Extras/Google Repository" and "Extras/Android Support Repository" (future versions of Android Studio may make this step unnecessary)
-
-
+ * Android 4.2.2 (API 17) SDK Platform
+ * Android SDK Tools
+ * Android SDK Platform-tools
+ * Android SDK Build-tools
+ * Extras/Google Repository 
+ * Extras/Android Support Repository
 
 ## Create project 
 
