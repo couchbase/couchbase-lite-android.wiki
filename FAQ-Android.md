@@ -21,6 +21,8 @@ The fix for [Ektorp issue #88](https://github.com/helun/Ektorp/issues/88) recent
 
 #### Q: How can I build Couchbase-Lite projects with Eclipse?
 
+Android Studio is the current recommended IDE, however if you are required to use Eclipse, here is some information that discusses the current situation with Eclipse compatibility.
+
 Since Eclipse + Maven plugin cannot handle .aar dependencies, and the Couchbase-Lite libraries are packaged as .aar's, there is no way to currently do this.
 
 You would essentially need to create an Eclipse-based project to build Couchbase-Lite and generate Maven artifacts and upload them to your own Maven repository.
