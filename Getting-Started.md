@@ -41,13 +41,16 @@ repositories {
 ```bash
 $ cd MyProject/MyProject
 $ mkdir libs
+```
+
+- Download [td_collator_so.jar](http://cl.ly/Pr1r/td_collator_so.jar) into the newly created `libs` directory.  
+
+```bash
 $ cd libs
 $ wget http://cl.ly/Pr1r/td_collator_so.jar
 or
 $ curl -OL http://cl.ly/Pr1r/td_collator_so.jar
 ```
-
-- Download [td_collator_so.jar](http://cl.ly/Pr1r/td_collator_so.jar) into the newly created `libs` directory.  
 
 - Use the following dependencies to the top-level of the `build.gradle` file (not under the buildscript section).
 
