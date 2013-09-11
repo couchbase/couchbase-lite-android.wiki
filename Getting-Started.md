@@ -77,11 +77,9 @@ If you are a "casual user" and just starting to play with Couchbase Lite, *skip 
 
 Otherwise, if you need to do debugging/hacking Couchbase Lite, instead of doing the steps above in *Add Couchbase-Lite dependencies*, include the dependencies via [Direct code dependency](Direct Code Dependency).
 
-## Build the empty project
+## Build the empty project via command line (optional)
 
 - Run `$./gradlew clean && ./gradlew build` to make sure the code builds
-
-- Restart Android Studio so that it knows about the new dependencies and things like autocomplete work.
 
 ## Add code and verify that it works
 
@@ -97,6 +95,8 @@ try {
 }
 Log.d("MainActivity", "Got this far, woohoo!");        
 ```
+
+- After pasting the code, Android Studio should prompt you to import new classes via Option-Enter.
 
 - Run the app via the Android Studio UI by hitting the "play" button.
 
