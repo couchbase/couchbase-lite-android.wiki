@@ -30,7 +30,7 @@ If you just want to play with a demonstration app, you can download and run [Gro
 repositories {
     mavenCentral()
     maven {
-        url "http://maven.hq.couchbase.com/nexus/content/repositories/releases/"
+        url "http://files.couchbase.com/maven2/"
     }
     mavenLocal()
 }
@@ -58,7 +58,7 @@ $ curl -OL http://cl.ly/Pr1r/td_collator_so.jar
 dependencies {
     ...
     compile fileTree(dir: 'libs', include: 'td_collator_so.jar')  // hack to add .so objects (bit.ly/17pUlJ1)
-    compile 'com.couchbase.cblite:CBLite:0.7.4'
+    compile 'com.couchbase.cblite:CBLite:1.0.0-beta'
 
 }
 ```
@@ -69,7 +69,7 @@ Make sure that your dependency on the Android Support library looks like this:
     compile 'com.android.support:support-v4:13.0.+'
 ```
 
-If not, change it to that.
+If not, change it to that.  (Note: since these instructions were written, a new version of the support library has been released - com.android.support:support-v4:18.0.0 - and that is known to work as well)
 
 ## Advanced users: Direct code dependency
 
