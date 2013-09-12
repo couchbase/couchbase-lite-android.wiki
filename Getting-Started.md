@@ -71,11 +71,14 @@ Make sure that your dependency on the Android Support library looks like this:
 
 If not, change it to that.  (Note: since these instructions were written, a new version of the support library has been released - com.android.support:support-v4:18.0.0 - and that is known to work as well)
 
-## Advanced users: Direct code dependency
+## Advanced users: Alternate ways of including dependencies (optional)
 
 If you are a "casual user" and just starting to play with Couchbase Lite, *skip this section*.
 
-Otherwise, if you need to do debugging/hacking Couchbase Lite, instead of doing the steps above in *Add Couchbase-Lite dependencies*, include the dependencies via [Direct code dependency](Direct Code Dependency).
+Here are a few alternate ways of including the Couchbase Lite dependencies in your project:
+
+* [Direct code dependency](Direct Code Dependency) - if you need to debug/hack Couchbase Lite
+* [Direct Jar dependency](Direct Jar Dependency) - if you cannot use the Maven artifacts for some reason
 
 ## Build the empty project via command line (optional)
 
