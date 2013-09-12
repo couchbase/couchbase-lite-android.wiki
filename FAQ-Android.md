@@ -23,21 +23,18 @@ The fix for [Ektorp issue #88](https://github.com/helun/Ektorp/issues/88) recent
 
 Android Studio is the current recommended IDE, however if you are required to use Eclipse, here is some information that discusses the current situation with Eclipse compatibility.
 
-Since Eclipse + Maven plugin cannot handle .aar dependencies, and the Couchbase-Lite libraries are packaged as .aar's, there is no way to currently do this.
+Since Eclipse + Maven plugin cannot handle .aar dependencies, and the Couchbase-Lite libraries are packaged as .aar's, there is no way to currently use the Maven dependencies.
 
-You would essentially need to create an Eclipse-based project to build Couchbase-Lite and generate Maven artifacts and upload them to your own Maven repository.
+The two alternatives for including dependencies are:
+
+* [Direct code dependency](Direct Code Dependency) 
+* [Direct Jar dependency](Direct Jar Dependency) 
 
 NOTE: It may be possible to export projects to Eclipse via the Gradle Eclipse plugin, which can create correct Eclipse projects just by adding `apply plugin: 'eclipse'` in each project's build.gradle file, and then from the root just run "gradle eclipse" and it will create the project files ready to import. 
-
-#### Q: How can I build Couchbase-Lite projects with Eclipse using direct code dependency?
-
-This would involve creating an Eclipse-based project to build Couchbase-Lite, and then referencing that project from your own Eclipse projects.  Currently there are no docs for doing this.
 
 #### Q: Where are the Couchbase-Lite Maven artifacts hosted?  I don't see them in Maven Central.
 
 They are not in Maven Central yet, but we are planning to upload them into Maven Central at some point.
-
-The artifacts are currently hosted here: http://maven.hq.couchbase.com/nexus/content/repositories/releases/
 
 #### Q: What are all these different sub-projects for?
 
