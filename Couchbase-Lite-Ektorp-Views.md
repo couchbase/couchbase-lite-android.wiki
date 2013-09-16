@@ -19,11 +19,7 @@ It may not be obvious at first how you can use Couchbase Lite Views (implemented
                 emitter.emit(null, document.get("_id"));
             }
         }
-    }, new CBLViewReduceBlock() {
-            public Object reduce(List<Object> keys, List<Object> values, boolean rereduce) {
-                    return null;
-            }
-    }, "1.0");
+    }, null, "1.0");
 ```
 4.  Now you can query this view using the normal Ektorp API:
 ```java
