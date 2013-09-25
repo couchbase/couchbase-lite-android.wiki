@@ -1,4 +1,3 @@
-
 ## Pre-requisites
 
 The tests require Sync Gateway to be installed and running.
@@ -13,7 +12,7 @@ The tests require Sync Gateway to be installed and running.
 {
         "log": ["CRUD", "REST+"],
         "databases": {
-                "cblite-test": {
+                "db": {
                         "server": "walrus:data",
                         "sync": `
 function(doc){
