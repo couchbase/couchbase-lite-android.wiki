@@ -4,7 +4,7 @@ The following does *not* apply to code which uses the ReST API via [CBLiteEktorp
 
 ### Overview (tl;dr)
 
-* Only the `CBLReplicator` performs operations asynchronously on it's own thread, everything else in the Native API currently happens synchronously.  
+* Only the `CBLReplicator` performs operations asynchronously on it's own thread, everything else in the Native API currently happens synchronously on the calling thread.  
 
 * Each `CBLReplicator` operating in *pull mode* creates a `CBLChangeTracker`, which creates and manages it's own thread.
 
