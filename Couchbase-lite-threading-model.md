@@ -34,7 +34,7 @@ The following does *not* apply to code which uses the ReST API via [CBLiteEktorp
 
 ### Application responsibility
 
-* None.  The library spawns the threads and ExecutorServices it needs internally.
+* None.  The library spawns the threads and ExecutorServices it needs internally.  As the Native API evolves, this is subject to change.
 
 ### Risks of resource overusage
 
