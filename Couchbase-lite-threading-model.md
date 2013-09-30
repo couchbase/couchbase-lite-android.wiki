@@ -9,7 +9,7 @@ The following does *not* apply to code which uses the ReST API via [CBLiteEktorp
 * Each `CBLReplicator` operating in *pull mode* creates a `CBLChangeTracker`, which creates and manages it's own thread.
 
 * There is one single threaded `ScheduledExecutorService` created globally that all `CBLReplicator's` share, which hosts the following work:
-    * When revisions are pulled from the _changes feed and determined to need further processing (for example to pull the latest revision and store locally), it will be put into a shared queue by the `CBLChangeTracker` and then processed by this worker.  (note: it is technically possible for some of that processing to happen on the `CBLChangeTracker` thread, see below for details)
+    * When revisions are pulled from the _changes feed and determined to need further processing (for example to pull the latest revision and store locally), it will be put into a shared queue by the `CBLChangeTracker` and then processed by this `ScheduledExecutorService`.  (note: it is technically possible for some of that processing to happen on the `CBLChangeTracker` thread, see below for details)
     * When an outgoing request is sent to the Sync Gateway, the response will be be processed by a `CBLRemoteRequestCompletionBlock`, and that processing will be happening on this `ScheduledExecutorService`.
 
 * Each `CBLReplicator` has its own `CachedThreadPool`, which creates threads on demand for outgoing requests to the Sync Gateway.
@@ -39,4 +39,3 @@ The following does *not* apply to code which uses the ReST API via [CBLiteEktorp
 ### Risks of resource overusage
 
 * The `CBLReplicator.remoteRequestExecutor` thread pool has no upper limit on the number of threads.  If the server was not servicing requests, and the replicator code continued to fire off requests, this could result in excess number of threads being created.
-
