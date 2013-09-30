@@ -17,7 +17,7 @@ The following does *not* apply to code which uses the ReST API via [CBLiteEktorp
 ### Runnable objects
 
 * `CBLChangeTracker` - whenever a pull replication is created, a new thread is started in the `CBLChangeTracker.start() method`.  The thread's run() loop does a longpoll on the Sync Gateway _changes feed.  It creates a `TDPulledRevision` for every change it gets, and puts in the the CBLBatcher's inbox.  The CBLBatcher's inbox can be serviced by two different threads depending on the load:
-    * The normal way: it will be serviced via one of the threads associated with the `ScheduledExecutorService` (which wraps a thread or threadpool) that is passed into the `CBLReplicator's` constructor.
+    * Typical case: it will be serviced via one of the threads associated with the `ScheduledExecutorService` (which wraps a thread or threadpool) that is passed into the `CBLReplicator's` constructor.
     * Special case: if objects are inserted faster than the `ScheduledExecutorService` can keep up, the CBLBatcher's inbox will be serviced by the `CBLChangeTracker's` thread itself.  Eg, the sequence of events here is CBLPuller.run() -> CBLPuller.changeTrackerReceivedChange() -> CBPuller.addToInbox() -> CBLBatcher.queueObject() -> CBLBatcher.flush() -> CBLBatcher.processNow() -> CBLBatchProcessor.process()
 
 * `CBLRemoteRequest` - this is mainly used in the context of the `CBLReplicator` communicating with the remote Sync Gateway.  `CBLRemoteRequest` objects are created and handed to the `CBLReplicator's` `remoteRequestExecutor` (described below), which is an `ExecutorService` thread pool of unlimited size and calls the `CBLRemoteRequest's` `run()` method to perform the actual work.
