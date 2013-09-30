@@ -3,12 +3,11 @@ This is the place to discuss development and contribution to Couchbase Lite for 
 
 ## Start Contributing
 
-The best resource for hello world is "the Couchbase mobile portal":http://mobile.couchbase.com
+The best resource for hello world is [the Couchbase mobile portal](http://mobile.couchbase.com)
 
-* [[Couchbase Lite In The Wild]] — a list of shipping apps
-* "Mailing list":https://groups.google.com/forum/#!forum/mobile-couchbase for getting started and feedback on your first patch
-* [[Sign the Contributor License Agreement]]
-
+* [Couchbase Lite In The Wild](https://github.com/couchbase/couchbase-lite-ios/wiki/Couchbase-Lite-In-The-Wild) — a list of apps
+* [Mailing list](https://groups.google.com/forum/#!forum/mobile-couchbase) for getting started and feedback on your first patch
+* [Sign the Contributor License Agreement](https://github.com/couchbase/couchbase-lite-ios/wiki/Sign-the-Contributor-License-Agreement)
 
 ## Android Studio power tips
 
