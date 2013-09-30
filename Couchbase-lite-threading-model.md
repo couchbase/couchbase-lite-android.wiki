@@ -36,6 +36,10 @@ The following does *not* apply to code which uses the ReST API via [CBLiteEktorp
 
 * None.  The library spawns the threads and ExecutorServices it needs internally.  As the Native API evolves, this is subject to change.
 
+### Known issues with threading
+
+* [Issue #110](https://github.com/couchbase/couchbase-lite-android/issues/110) - writes can be lost if they happen from multiple threads.
+
 ### Risks of resource overusage
 
 * The `CBLReplicator.remoteRequestExecutor` thread pool has no upper limit on the number of threads.  If the server was not servicing requests, and the replicator code continued to fire off requests, this could result in excess number of threads being created.
