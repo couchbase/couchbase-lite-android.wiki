@@ -22,7 +22,7 @@ The following does *not* apply to code which uses the ReST API via [CBLiteEktorp
 
 * `CBLRemoteRequest` - this is mainly used in the context of the `CBLReplicator` communicating with the remote Sync Gateway.  `CBLRemoteRequest` objects are created and handed to the `CBLReplicator's` `remoteRequestExecutor` (described below), which is an `ExecutorService` thread pool of unlimited size and calls the `CBLRemoteRequest's` `run()` method to perform the actual work.
 
-### ExecutorService implementations (eg, Thread Pools)
+### ExecutorService instances
 
 * The `CBLReplicator` object is passed in a `ScheduledExecutorService` in it's constructor, and is saved in a field called `workExecutor`.  The `ScheduledExecutorService` is originally created in the `CBLServer` constructor via `Executors.newSingleThreadScheduledExecutor()`, so all `CBLReplicator` instances share the same `ScheduledExecutorService`.  
 
