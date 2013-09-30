@@ -20,6 +20,10 @@
 
 [[Using Filtered Replication]]
 
+## Couchbase Lite under the hood
+
+[[Couchbase Lite Threading Model]]
+
 ## Android Studio power tips
 
 [[Debugging Tests kicked off from command line]]
