@@ -38,7 +38,7 @@ The following does *not* apply to code which uses the ReST API via [CBLiteEktorp
 
 ### Known issues with threading
 
-* [Issue #110](https://github.com/couchbase/couchbase-lite-android/issues/110) - writes can be lost if they happen from multiple threads.
+* [~~Issue #110~~](https://github.com/couchbase/couchbase-lite-android/issues/110) - writes can be lost if they happen from multiple threads.
 
 ### Risks of resource overusage
 
