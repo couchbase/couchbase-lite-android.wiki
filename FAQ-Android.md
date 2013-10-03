@@ -63,6 +63,11 @@ A:  The Jackson JSON parser supports an annotation `@JsonIgnoreProperties(ignore
 
 A:  Typically this happens when you're not using a 1.6 compiler.  Check your Java Compiler settings in Eclipse and choose a 1.6 compiler.
 
+#### Q: How can I be notified when a document is updated as a result of replicating against a remote server?
+
+A:  The CBLDatabase object implements Observable, so if you add an Observer you will get notifications in the form of a Map<String,Object> changeNotification, which will have `{"rev": $revIdOfNewlyAddedRevision, "seq": $seqNumberOfNewlyAddedRevision, "source": $urlOfReplicationIfApplicable}`
+
+
 #### Q: Why do I see these messages when I run my application `[2012-05-15 15:27:32 - Couchbase-Lite-Android] Could not find Couchbase-Lite-Android.apk!`
 
 A:  Remove the preset "Is Libary" from the projects (Projects->Properties->Android->Library) and run each of them (Run As->Android Application). Eclipse might prompt an error message saying there was not found an "Launcher activity" but it has synced the android application package. Do not forget to set the library as "Is Library" afterwards again or you will get another error message when using the packages for example with the TestApp.
