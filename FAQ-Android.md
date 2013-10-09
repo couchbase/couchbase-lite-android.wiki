@@ -67,6 +67,9 @@ A:  Typically this happens when you're not using a 1.6 compiler.  Check your Jav
 
 A:  The CBLDatabase object implements Observable, so if you add an Observer you will get notifications in the form of a Map<String,Object> changeNotification, which will have `{"rev": $revIdOfNewlyAddedRevision, "seq": $seqNumberOfNewlyAddedRevision, "source": $urlOfReplicationIfApplicable}`
 
+#### Q: Why is couchbase lite running in the emulator not able to connect to my sync gateway running on 127.0.0.1?
+
+A: It is running on a different network interface, so to connect to the "host" which launched the emulator, you must use the special ip address: 10.0.2.2.
 
 #### Q: Why do I see these messages when I run my application `[2012-05-15 15:27:32 - Couchbase-Lite-Android] Could not find Couchbase-Lite-Android.apk!`
 
