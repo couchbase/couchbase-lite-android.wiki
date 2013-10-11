@@ -45,6 +45,9 @@ A:  Couchbase Lite is designed to be modular, allowing the application developer
 * **[CBLiteListener](https://github.com/couchbase/couchbase-lite-android-listener)** - This module allows you to start an HTTP server port connected to Couchbase Lite.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp style applications in a [PhoneGap container](https://github.com/couchbaselabs/Couchbase-Lite-PhoneGap-Plugin).
 * **[CBLiteEktorp](https://github.com/couchbaselabs/couchbase-lite-android-ektorp)** - This is an adapter that allows you to use the Ektorp API to talk to Couchbase Lite.  This is an unofficial, unsupported module that has served as a placeholder until an official Native API is put in place.
 
+#### Q:  Which version of Ektorp is used?
+
+A: The [CBLiteEktorp](https://github.com/couchbaselabs/couchbase-lite-android-ektorp) uses a [forked version of Ektorp](https://github.com/couchbaselabs/Ektorp/tree/issue88_workaround) based on Ektorp 1.2.2.  
 
 #### Q:  I have an app that has several different activities.  Should I create a couchDbConnector for every activity, or one should create a single couchDbConnector for the whole app?
 
