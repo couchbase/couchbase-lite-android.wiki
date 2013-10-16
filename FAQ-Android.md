@@ -15,9 +15,7 @@ It's currently unclear what will happen to TouchDB in terms of maintenance, at t
 
 #### Q: Which versions of Android are supported
 
-Android 3.0 Honeycomb (API level 11) and above.
-
-The fix for [Ektorp issue #88](https://github.com/helun/Ektorp/issues/88) recently caused this to get bumped from Android 2.2+.
+Android 2.3 Gingerbread (API level 9) and above.
 
 #### Q: How can I build Couchbase-Lite projects with Eclipse?
 
