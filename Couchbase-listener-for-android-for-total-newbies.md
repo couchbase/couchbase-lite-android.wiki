@@ -1,4 +1,3 @@
-
 *The following was generously contributed by Yaron Goland on the Google Group.*
 
 If you are not a total newbie then please move along. Or, better yet, if you actually know something please respond with the corrections to the outrageous mistakes I'm sure exist below.
@@ -20,8 +19,8 @@ I tried to build the listener in Android Studio but that caused endless problems
  
 1. Navigate down to build\libs and pick the .aar file of your choice. I use couchbase-lite-android-listener-debug.aar. I made a copy of it and changed the extension to .zip. Inside I found three jar file, classes.jar (in the root) and under 'libs' I found servlet-api-2.4.jar and webserver.jar.
 2. I assume you have set up an Android Studio project to play with CouchDB following the instructions at http://docs.couchbase.com/couchbase-lite/cbl-android/.
-3. Copy the three jar files to the libs directory you put td_collator_so.jar (see step 7).
-4. Edit the build.gradle file for your CouchDB project (the one you built in step 7) and replace "compile fileTree(dir: 'libs', include: 'td_collator_so.jar')" with "compile fileTree(dir: 'libs', include: '*.jar')". This is arguably sleezy since it just sucks up anything in libs but that works for me. :)
+3. Copy the three jar files to the libs directory you put td_collator_so.jar (see step 2).
+4. Edit the build.gradle file for your CouchDB project (the one you built in step 2) and replace "compile fileTree(dir: 'libs', include: 'td_collator_so.jar')" with "compile fileTree(dir: 'libs', include: '*.jar')". This is arguably sleezy since it just sucks up anything in libs but that works for me. :)
 5. Go to Tools->Android->Sync Project With Gradle files. This caused everything to download for me and set up the links to the jars.
 
 Using the Listener is thankfully quite easy. Here is the code I currently use to start the listener up.
