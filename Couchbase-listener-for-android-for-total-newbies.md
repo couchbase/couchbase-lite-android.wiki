@@ -39,4 +39,4 @@ Using the Listener is thankfully quite easy. Here is the code I currently use to
 
 At this point, unless something went wrong, it's up and running and ready to accept requests!
  
-I've been trying to test it with Ektorp and that has been a miserable failure but I ran a bunch of tests using CURL over the Android bridge to the emulator and it ran like a champ.
+The Listener doesn't properly support Expect:100-Continue so just using Ektorp 'as is' will fail. However the fix is easy (if the cause of bad perf). See https://groups.google.com/forum/#!topic/mobile-couchbase/ht0kAw2QFpc for the details.
