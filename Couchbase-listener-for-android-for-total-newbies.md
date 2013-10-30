@@ -13,7 +13,8 @@ I tried to build the listener in Android Studio but that caused endless problems
 2. Go download Gradle 1.8
 3. Check the build.gradle file to make sure that "apply from: 'dependencies-test.gradle' is commented out and 'apply from: 'dependencies-archive.gradle' isn't commented. Now save.
 4. Open a cmd line and issue "set UPLOAD_VERSION_CBLITE=1.0.0-beta".
-5. Now cd into the directory for the Listener project that contains build.gradle and issue the equivalent (for your platform) of " c:\couchbase-lite-android-listener>c:\gradle-1.8\bin\gradle.bat build"
+5. If you don't already have it set then you need to issue "set ANDROID_HOME=.." On my machine it's "set ANDROID_HOME=c:\Program Files (x86)\android-studio-sdk" but your mileage may vary.
+6. Now cd into the directory for the Listener project that contains build.gradle and issue the equivalent (for your platform) of " c:\couchbase-lite-android-listener>c:\gradle-1.8\bin\gradle.bat build"
 
 # Build and go
  
