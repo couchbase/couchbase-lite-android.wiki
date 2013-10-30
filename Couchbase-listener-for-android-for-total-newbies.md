@@ -40,3 +40,6 @@ Using the Listener is thankfully quite easy. Here is the code I currently use to
 At this point, unless something went wrong, it's up and running and ready to accept requests!
  
 The Listener doesn't properly support Expect:100-Continue so just using Ektorp 'as is' will fail. However the fix is easy (if the cause of bad perf). See https://groups.google.com/forum/#!topic/mobile-couchbase/ht0kAw2QFpc for the details.
+
+# Why do we have to manually crack the .aar files?
+Because Android's Gradle support doesn't currently support local referring to local .aar files. What you have to do is either crack them or publish them into a Maven repository. This behavior is apparently intentional per https://code.google.com/p/android/issues/detail?id=55863. As noted in the bug there is a possible work around using a local Maven repository but the real work around is to get the Listener published to a public Maven repository.
