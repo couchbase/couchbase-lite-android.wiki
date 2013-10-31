@@ -72,6 +72,10 @@ A:  The CBLDatabase object implements Observable, so if you add an Observer you 
 
 A: It is running on a different network interface, so to connect to the "host" which launched the emulator, you must use the special ip address: 10.0.2.2.
 
+#### Q: How can I connect to a Sync Gateway via HTTPS which does not have an SSL cert signed by a root authority?
+
+A: The HttpClient used by Couchbase Lite has some pluggability support for the SSL certificate trust.  See this [pull request](https://github.com/couchbase/couchbase-lite-android-core/pull/9) for an example on how to do this.
+
 #### Q: Why do I see these messages when I run my application `[2012-05-15 15:27:32 - Couchbase-Lite-Android] Could not find Couchbase-Lite-Android.apk!`
 
 A:  Remove the preset "Is Libary" from the projects (Projects->Properties->Android->Library) and run each of them (Run As->Android Application). Eclipse might prompt an error message saying there was not found an "Launcher activity" but it has synced the android application package. Do not forget to set the library as "Is Library" afterwards again or you will get another error message when using the packages for example with the TestApp.
