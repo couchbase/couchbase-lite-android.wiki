@@ -10,6 +10,7 @@ The best resource for hello world is [the Couchbase mobile portal](http://mobile
 
 ## Power tips
 
+* [[Running Tests: workaround java.lang.IllegalArgumentException: already added: issue]]
 * [[Debugging Tests kicked off from command line]]
 * [[Running and debugging a single test from Android Studio]]
 * [[Couchbase Listener for Android for total newbies]]
