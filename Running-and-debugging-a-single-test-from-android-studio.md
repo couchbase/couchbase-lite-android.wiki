@@ -1,5 +1,7 @@
 Note: These instructions will work either with your own application unit tests, or the couchbase lite library code.  However in the case of the latter, you will need to depend on the couchbase lite code directly rather than using Maven artifacts.
 
+Note: You may need to use the workaround described in [[Running Tests: workaround "already added" error]] to make this fully work.
+
 1) Go to Run / Edit Configurations
 
 2) Hit the Plus (+) button and choose Android Tests, and give it a name (eg, MyTest)
