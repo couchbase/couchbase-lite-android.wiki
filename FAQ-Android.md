@@ -30,6 +30,8 @@ The two alternatives for including dependencies are:
 
 NOTE: It may be possible to export projects to Eclipse via the Gradle Eclipse plugin, which can create correct Eclipse projects just by adding `apply plugin: 'eclipse'` in each project's build.gradle file, and then from the root just run "gradle eclipse" and it will create the project files ready to import. 
 
+See [Building In Eclipse](https://github.com/donnfelker/android-bootstrap/tree/gradle-appcompat-wip?utm_content=bufferf4ea3&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer) in the Android Bootstrap README, which might have relevant information.
+
 #### Q: Where are the Couchbase-Lite Maven artifacts hosted?  I don't see them in Maven Central.
 
 They are not in Maven Central yet, but we are planning to upload them into Maven Central at some point.
