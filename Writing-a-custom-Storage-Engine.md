@@ -22,6 +22,6 @@ You can look at the following files for some direction:
 2. [TDCollateJSON.java](/couchbase/couchbase-lite-android-core/blob/master/src/main/java/com/couchbase/touchdb/TDCollateJSON.java)
 3. [com_couchbase_touchdb_TDCollateJSON.cpp](/couchbase/couchbase-lite-android-core/blob/master/jni/com_couchbase_touchdb_TDCollateJSON.cpp)
 
-# Run
+# Deploy
 
-When you run with the custom Storage Engine class, JSON Collator, and META-INF/services/com.couchbase.cblite.storage.SQLiteStorageEngine file included on the classpath Couchbase Lite will use this Storage Engine for all documents.
+When you run with the custom Storage Engine class, JSON Collator, and a properly configured META-INF/services/com.couchbase.cblite.storage.SQLiteStorageEngine file included on the classpath Couchbase Lite will use this Storage Engine for all data storage.
