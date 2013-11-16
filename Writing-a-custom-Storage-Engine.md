@@ -10,7 +10,7 @@ The Java version of Couchbase Lite allows plugging in a custom Storage Engine.  
 Custom Storage Engines are loaded using [java.util.ServiceLoader](http://docs.oracle.com/javase/7/docs/api/java/util/ServiceLoader.html) and are register as follows:
 
 1. Create the resource file META-INF/services/com.couchbase.cblite.storage.SQLiteStorageEngine
-2. Add a single line at the top of the file specifying the fully-qualified binary name of concrete Storage Engine class.
+2. Add a single line inside the file specifying the fully-qualified binary name of concrete Storage Engine class.
 
 # Write and/or Register a JSON Collator
 
