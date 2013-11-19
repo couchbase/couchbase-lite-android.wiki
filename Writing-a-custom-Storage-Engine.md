@@ -24,7 +24,7 @@ You can look at the following files for some direction:
 
 # Deploy
 
-When you run with the custom Storage Engine class, JSON Collator, and a properly configured META-INF/services/com.couchbase.cblite.storage.SQLiteStorageEngine file included on the classpath Couchbase Lite will use this Storage Engine for all data storage.
+When you run with the custom Storage Engine class, JSON Collator, and a properly configured META-INF/services/com.couchbase.cblite.storage.SQLiteStorageEngine file included on the classpath, Couchbase Lite will use this Storage Engine for all data storage.
 
 # Example Storage Engine
 
