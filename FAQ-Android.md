@@ -42,6 +42,12 @@ See [Building In Eclipse](https://github.com/donnfelker/android-bootstrap/tree/g
 
 They are not in Maven Central yet, but we are planning to upload them into Maven Central at some point.
 
+#### Q: Which backends can Couchbase Lite Android sync with?
+
+* Sync Gateway - this is the target backend sync platform for Couchbase Lite
+* Apache CouchDB - this is known to generally work, but receives less attention and bug fixes will happen at a lower priority.  
+* BigCouch (Cloudant) - this is also known to generally work, but has received even less attention and is more likely to have compatibility issues.
+
 #### Q: What are all these different sub-projects for?
 
 A:  Couchbase Lite is designed to be modular, allowing the application developer to choose the pieces they need and distribute the smallest application possible.
