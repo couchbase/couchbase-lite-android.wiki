@@ -34,7 +34,7 @@ See [Building In Eclipse](https://github.com/donnfelker/android-bootstrap/tree/g
 
 #### Q: Which version of Android Studio is supported?
 
-* If you are using the stable branch of Couchbase Lite, use the latest version in the stable channel (currently Android Studio 0.3.X)
+* If you are using the beta2 release or stable branch of Couchbase Lite, use the latest version in the stable channel (currently Android Studio 0.3.X)
 
 * If you are using the master branch of Couchbase Lite, use the latest version in the canary channel (currently Android Studio 0.4.3)
 
