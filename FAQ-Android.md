@@ -34,14 +34,9 @@ See [Building In Eclipse](https://github.com/donnfelker/android-bootstrap/tree/g
 
 #### Q: Which version of Android Studio is supported?
 
-Known to be working:
+* If you are using the stable branch of Couchbase Lite, use the latest version in the stable channel (currently Android Studio 0.3.X)
 
-* 0.3.7
-* 0.3.2 
-
-Not known to be working:
-
-* 0.4 [bug report on ADT-Dev list](https://groups.google.com/d/msg/adt-dev/bl5Rc4Szpzg/2WQDtNBUW0sJ)
+* If you are using the master branch of Couchbase Lite, use the latest version in the canary channel (currently Android Studio 0.4.3)
 
 #### Q: Where are the Couchbase-Lite Maven artifacts hosted?  I don't see them in Maven Central.
 
