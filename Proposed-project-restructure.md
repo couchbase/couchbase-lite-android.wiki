@@ -50,6 +50,8 @@ The following is true of all core repos:
 
 ## couchbase-lite-core-android
 
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-core-android.png)
+
 * Contains the code that interfaces to the Android API for:
   * SQLite libraries
   * Logging libraries
