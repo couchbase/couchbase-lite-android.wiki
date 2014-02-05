@@ -1,6 +1,5 @@
-# Motivation
 
-Many users want to use Couchbase Lite Android in a pure java scenario (eg, a non-Android scenario).
+Many users want to use Couchbase Lite Android in a pure java scenario (eg, a non-Android scenario), so the plan is to split the library into two parts and restructure the repositories accordingly.
 
 # Architecture 
 
