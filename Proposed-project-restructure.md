@@ -1,4 +1,3 @@
-
 # Motivation
 
 Many users want to use Couchbase Lite Android in a pure java scenario (eg, a non-Android scenario).
@@ -13,7 +12,7 @@ Note that:
 
 * Each box is a self contained git repo
 * Boxes that have nested boxes are including the nested repos as git submodules. (or maven artifacts)  
-* The maven artifact dependency hierarchy would closely mirror this, and the outermost boxes here wouldn't not have corresponding maven artifacts.
+* The maven artifact dependency hierarchy would closely mirror this, and only the repos that have *core* in their name would have corresponding maven artifact, whereas the outermost example repos would not.
 
 ![](http://cl.ly/image/3y0M143a1p1r/couchbase-lite-liteserv-android.png)
 
@@ -21,38 +20,41 @@ Note that:
 
 ![](http://cl.ly/image/1G3s1i3S1X2l/couchbase-lite-android-grocerysync.png)
 
-# Example Projects
+# Example Repos
 
-The following is true of all example projects:
+The following is true of all example repos:
 
+* Includes settings.gradle and build.gradle files for building
+* Importable into Android Studio or IntelliJ CE.
 * The dependencies can be included via either:
    * Git submodule direct code dependency
    * Maven artifact dependencies 
 
 ## couchbase-lite-liteserv-android
 
-* Wrapper/Example project which runs an Android App that is runs LiteServ.
+* Wrapper/Example which runs an Android App that is runs LiteServ.
 
 ## couchbase-lite-liteserv-java
 
-Wrapper/Example project which runs LiteServ on the command line.
+Wrapper/Example which runs LiteServ on the command line.
 
 ## couchbase-lite-android-grocerysync
 
 Example GrocerySync Android App 
 
-# Core Projects
+# Core Repos
 
-The following is true of all core projects:
+The following is true of all core repos:
 
-* Works as a standalone project:
+* Works standalone:
   * Lives in its git own repo
   * Has its own settings.gradle and build.gradle files 
+  * Importable into Android Studio or IntelliJ CE
   * Declares its own dependencies
 * The dependencies can be included via either:
    * Git submodule direct code dependency
    * Or maven artifact dependencies 
-* There will be a corresponding maven artifact for the project, which will depend on any nested projects.
+* There will be a corresponding maven artifact for the repo, which will depend on any nested repos.
 
 ## couchbase-lite-core-android
 
