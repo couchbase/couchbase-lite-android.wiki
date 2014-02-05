@@ -14,11 +14,11 @@ Note that:
 
 ### Android LiteServ
 
-![](http://cl.ly/image/3y0M143a1p1r/couchbase-lite-liteserv-android.png)
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android.png)
 
 ### Java LiteServ
 
-![](http://cl.ly/image/3F0y24450e1U/couchbase-lite-liteserv-java.png)
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java.png)
 
 ### Android GrocerySync
 
