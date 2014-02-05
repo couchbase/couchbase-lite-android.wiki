@@ -75,12 +75,16 @@ _Note: should this be renamed to couchbase-lite-core-jni_?
 
 ## couchbase-lite-core-java-javascript
 
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-core-java-javascript.png)
+
 * Allows you to write views in Javascript
 * This contains the glue code between the Mozilla Rhino JS engine and the Couchbase Lite core
 * Has dependencies on Mozilla Rhino
 * Can be used in either pure java or Android context
 
 ## couchbase-lite-core-java
+
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-core-java.png)
 
 * The code that is currently in [couchbase-lite-android-core](https://github.com/couchbase/couchbase-lite-android-core), with all of the Android specific code ripped out and moved to couchbase-lite-core-android
 * Can be used in either pure java or Android context
