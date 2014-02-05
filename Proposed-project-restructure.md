@@ -1,52 +1,40 @@
 Many users want to use Couchbase Lite Android in a pure java scenario (eg, a non-Android scenario), so the plan is to split the library into two parts and restructure the repositories accordingly.
 
-# Architecture 
-
 This architecture has been validated via the [stubworld](https://github.com/tleyden/stubworld-app-android) experiment.
 
-After the project re-structuring, there would be the following git repos available.  
+## Appliation Repos
 
-Note that:
+The following is true of all application repos:
 
-* Each box is a self contained git repo
-* Boxes that have nested boxes are including the nested repos as git submodules. (or maven artifacts)  
-* The maven artifact dependency hierarchy would closely mirror this, and only the repos that have *core* in their name would have a corresponding maven artifact, whereas the outermost example repos would not.
-
-### Android LiteServ
-
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android.png)
-
-### Java LiteServ
-
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java.png)
-
-### Android GrocerySync
-
-![](http://cl.ly/image/1G3s1i3S1X2l/couchbase-lite-android-grocerysync.png)
-
-# Example Repos
-
-The following is true of all example repos:
-
-* Includes settings.gradle and build.gradle files for building
-* Importable into Android Studio or IntelliJ CE.
+* Works standalone:
+  * Lives in its git own repo
+  * Has its own settings.gradle and build.gradle files 
+  * Importable into Android Studio or IntelliJ CE
+  * Declares its own dependencies
 * The dependencies can be included via either:
    * Git submodule direct code dependency
    * Maven artifact dependencies 
+* There will _not_ be a corresponding maven artifact for the repo, that is only true for core repos.
 
-## couchbase-lite-liteserv-android
+### Couchbase Lite Android
 
-* Wrapper/Example which runs an Android App that is runs LiteServ.
+Wrapper/Example which runs an Android App that runs LiteServ.
 
-## couchbase-lite-liteserv-java
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android.png)
+
+### Couchbase Lite Java
 
 Wrapper/Example which runs LiteServ on the command line.
 
-## couchbase-lite-android-grocerysync
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java.png)
+
+### Android GrocerySync Example
 
 Example GrocerySync Android App 
 
-# Core Repos
+![](http://cl.ly/image/1G3s1i3S1X2l/couchbase-lite-android-grocerysync.png)
+
+## Core Repos
 
 The following is true of all core repos:
 
