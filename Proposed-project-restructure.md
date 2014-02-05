@@ -1,0 +1,73 @@
+
+After the project re-structuring, there would be the following git repos:
+
+![](http://cl.ly/image/3y0M143a1p1r/couchbase-lite-liteserv-android.png)
+
+![](http://cl.ly/image/3F0y24450e1U/couchbase-lite-liteserv-java.png)
+
+![](http://cl.ly/image/1G3s1i3S1X2l/couchbase-lite-android-grocerysync.png)
+
+Here is a detailed description of each repo:
+
+# Wrapper Projects
+
+The following is true of all wrapper projects:
+
+* The dependencies can be included via either:
+   * Git submodule direct code dependency
+   * Or maven artifact dependencies 
+
+## couchbase-lite-liteserv-android
+
+* Wrapper/Example project which runs an Android App that is running LiteServ.
+
+## couchbase-lite-liteserv-java
+
+Wrapper/Example project which runs LiteServ on the command line.
+
+## couchbase-lite-android-grocerysync
+
+Example GrocerySync Android App 
+
+# Core Projects
+
+The following is true of all core projects:
+
+* Works as a standalone project:
+  * Lives in its own repo
+  * Has its own settings.gradle and build.gradle files 
+  * Declares its own dependencies
+* The dependencies can be included via either:
+   * Git submodule direct code dependency
+   * Or maven artifact dependencies 
+
+## couchbase-lite-core-android
+
+* Contains the code that interfaces to the Android API for:
+  * SQLite libraries
+  * Logging libraries
+
+## couchbase-lite-core-sqlite-jni
+
+* Contains the code that interfaces to a soon-to-be-published module which will contain a custom native bridge from Java->SQLite.
+
+_Note: should this be renamed to couchbase-lite-core-jni_?
+
+## couchbase-lite-core-java-listener
+
+* Allows you to talk to the Couchbase Lite REST API over HTTP
+* This contains the glue code between TJWS and the Couchbase Lite core
+* Has dependencies on TJWS
+* Can be used in either pure java or Android context
+
+## couchbase-lite-core-java-javascript
+
+* Allows you to write views in Javascript
+* This contains the glue code between the Mozilla Rhino JS engine and the Couchbase Lite core
+* Has dependencies on Mozilla Rhino
+* Can be used in either pure java or Android context
+
+## couchbase-lite-core-java
+
+* The code that is currently in https://github.com/couchbase/couchbase-lite-android-core, with all of the Android specific code ripped out and moved to couchbase-lite-core-android
+* Can be used in either pure java or Android context
