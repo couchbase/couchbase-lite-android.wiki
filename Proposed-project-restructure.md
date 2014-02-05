@@ -12,9 +12,9 @@ Note that:
 
 ![](http://cl.ly/image/1G3s1i3S1X2l/couchbase-lite-android-grocerysync.png)
 
-# Wrapper Projects
+# Example Projects
 
-The following is true of all wrapper projects:
+The following is true of all example projects:
 
 * The dependencies can be included via either:
    * Git submodule direct code dependency
@@ -43,6 +43,7 @@ The following is true of all core projects:
 * The dependencies can be included via either:
    * Git submodule direct code dependency
    * Or maven artifact dependencies 
+* There will be a corresponding maven artifact for the project, which will depend on any nested projects.
 
 ## couchbase-lite-core-android
 
