@@ -1,9 +1,8 @@
-
 Many users want to use Couchbase Lite Android in a pure java scenario (eg, a non-Android scenario), so the plan is to split the library into two parts and restructure the repositories accordingly.
 
 # Architecture 
 
-This architecture has been vetted via the [stubworld](https://github.com/tleyden/stubworld-app-android) experiment.
+This architecture has been validated via the [stubworld](https://github.com/tleyden/stubworld-app-android) experiment.
 
 After the project re-structuring, there would be the following git repos available.  
 
