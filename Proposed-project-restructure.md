@@ -12,15 +12,15 @@ Note that:
 * Boxes that have nested boxes are including the nested repos as git submodules. (or maven artifacts)  
 * The maven artifact dependency hierarchy would closely mirror this, and only the repos that have *core* in their name would have a corresponding maven artifact, whereas the outermost example repos would not.
 
-Android LiteServ
+### Android LiteServ
 
 ![](http://cl.ly/image/3y0M143a1p1r/couchbase-lite-liteserv-android.png)
 
-Java LiteServ
+### Java LiteServ
 
 ![](http://cl.ly/image/3F0y24450e1U/couchbase-lite-liteserv-java.png)
 
-Android GrocerySync
+### Android GrocerySync
 
 ![](http://cl.ly/image/1G3s1i3S1X2l/couchbase-lite-android-grocerysync.png)
 
