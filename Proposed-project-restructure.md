@@ -18,7 +18,7 @@ The following is true of all wrapper projects:
 
 ## couchbase-lite-liteserv-android
 
-* Wrapper/Example project which runs an Android App that is running LiteServ.
+* Wrapper/Example project which runs an Android App that is runs LiteServ.
 
 ## couchbase-lite-liteserv-java
 
