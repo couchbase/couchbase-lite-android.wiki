@@ -1,4 +1,10 @@
-After the project re-structuring, there would be the following git repos:
+After the project re-structuring, there would be the following git repos available.  
+
+Note that:
+
+* Each box is a self contained git repo
+* Boxes that have nested boxes are including the nested repos as git submodules. (or maven artifacts)  
+* The maven artifact dependency hierarchy would closely mirror this, and the outermost boxes here wouldn't not have corresponding maven artifacts.
 
 ![](http://cl.ly/image/3y0M143a1p1r/couchbase-lite-liteserv-android.png)
 
