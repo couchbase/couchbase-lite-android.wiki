@@ -33,7 +33,7 @@ Example GrocerySync Android App
 The following is true of all core projects:
 
 * Works as a standalone project:
-  * Lives in its own repo
+  * Lives in its git own repo
   * Has its own settings.gradle and build.gradle files 
   * Declares its own dependencies
 * The dependencies can be included via either:
