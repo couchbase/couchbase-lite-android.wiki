@@ -6,8 +6,6 @@ After the project re-structuring, there would be the following git repos:
 
 ![](http://cl.ly/image/1G3s1i3S1X2l/couchbase-lite-android-grocerysync.png)
 
-Here is a detailed description of each repo:
-
 # Wrapper Projects
 
 The following is true of all wrapper projects:
