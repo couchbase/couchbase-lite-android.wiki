@@ -10,7 +10,7 @@ Note that:
 
 * Each box is a self contained git repo
 * Boxes that have nested boxes are including the nested repos as git submodules. (or maven artifacts)  
-* The maven artifact dependency hierarchy would closely mirror this, and only the repos that have *core* in their name would have corresponding maven artifact, whereas the outermost example repos would not.
+* The maven artifact dependency hierarchy would closely mirror this, and only the repos that have *core* in their name would have a corresponding maven artifact, whereas the outermost example repos would not.
 
 ![](http://cl.ly/image/3y0M143a1p1r/couchbase-lite-liteserv-android.png)
 
