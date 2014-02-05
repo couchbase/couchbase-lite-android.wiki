@@ -58,11 +58,15 @@ The following is true of all core repos:
 
 ## couchbase-lite-core-sqlite-jni
 
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-core-sqlite-jni.png)
+
 * Contains the code that interfaces to a soon-to-be-published module which will contain a custom native bridge from Java->SQLite.
 
 _Note: should this be renamed to couchbase-lite-core-jni_?
 
 ## couchbase-lite-core-java-listener
+
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-core-java-listener.png)
 
 * Allows you to talk to the Couchbase Lite REST API over HTTP
 * This contains the glue code between TJWS and the Couchbase Lite core
