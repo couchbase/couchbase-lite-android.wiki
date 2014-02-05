@@ -1,4 +1,3 @@
-
 After the project re-structuring, there would be the following git repos:
 
 ![](http://cl.ly/image/3y0M143a1p1r/couchbase-lite-liteserv-android.png)
@@ -15,7 +14,7 @@ The following is true of all wrapper projects:
 
 * The dependencies can be included via either:
    * Git submodule direct code dependency
-   * Or maven artifact dependencies 
+   * Maven artifact dependencies 
 
 ## couchbase-lite-liteserv-android
 
