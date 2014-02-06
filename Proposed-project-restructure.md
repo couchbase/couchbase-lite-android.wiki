@@ -107,20 +107,10 @@ The following is true of all core repos:
 
 **After**: the android implementation of the java core, and just wraps the core code w/ android specific libs.  
 
-### Option 1 - Force Push
-
-* Create a brand new repo 
+* Copy Master -> NewMaster 
+* Delete all submodule links, etc
 * Move android specific code from couchbase-lite-android-core -- history will be lost, but only 3 classes.
-* Force push to master branch
-* Previous repo history will be erased
-* Issues will remain, though they probably belong in couchbase-lite-java-core
-
-### Option 2 - Delete everything else
-
-* Clone existing repo
-* Delete everything that is there
-* Move android specific code from couchbase-lite-android-core -- history will be lost, but only 3 classes.
-* Previous repo history will be retained, although it's pretty useless
+* Merge to Master (fast fwd merge)
 * Issues will remain, though they probably belong in couchbase-lite-java-core
 
 ## Jenkins changes
