@@ -20,13 +20,13 @@ The following is true of all application repos:
 
 Wrapper/Example which runs an Android App that runs LiteServ.
 
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android.png)
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android-liteserv.png)
 
 ### Couchbase Lite Java
 
 Wrapper/Example which runs LiteServ on the command line.
 
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java.png)
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java-liteserv.png)
 
 ### Android GrocerySync Example
 
