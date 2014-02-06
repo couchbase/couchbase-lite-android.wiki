@@ -2,7 +2,7 @@ Many users want to use Couchbase Lite Android in a pure java scenario (eg, a non
 
 This architecture has been validated via the [stubworld](https://github.com/tleyden/stubworld-app-android) experiment.
 
-## Appliation Repos
+## Application Repos
 
 The following is true of all application repos:
 
