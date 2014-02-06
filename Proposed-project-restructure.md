@@ -48,23 +48,23 @@ The following is true of all core repos:
    * Or maven artifact dependencies 
 * There will be a corresponding maven artifact for the repo, which will depend on any nested repos.
 
-## couchbase-lite-core-android
+## couchbase-lite-android
 
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-core-android.png)
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android.png)
 
+* Implementation of couchbase-lite-java-core that runs on Android
 * Contains the code that interfaces to the Android API for:
   * SQLite libraries
   * Logging libraries
 
-## couchbase-lite-core-sqlite-jni
+## couchbase-lite-java
 
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-core-sqlite-jni.png)
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java.png)
 
+* Implementation of couchbase-lite-java-core that runs on OS'es such as Linux, OSX, etc.
 * Contains the code that interfaces to a soon-to-be-published module which will contain a custom native bridge from Java->SQLite.
 
-_Note: should this be renamed to couchbase-lite-core-jni_?
-
-## couchbase-lite-core-java-listener
+## couchbase-lite-java-listener
 
 ![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java-listener.png)
 
@@ -73,7 +73,7 @@ _Note: should this be renamed to couchbase-lite-core-jni_?
 * Has dependencies on TJWS
 * Can be used in either pure java or Android context
 
-## couchbase-lite-core-java-javascript
+## couchbase-lite-java-javascript
 
 ![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java-javascript.png)
 
