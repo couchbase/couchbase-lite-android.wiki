@@ -103,7 +103,9 @@ The following is true of all core repos:
 
 ## couchbase-lite-android -> couchbase-lite-android 
 
-This one is a bit odd, because couchbase-lite-android used to be a "wrapper" repo that tied in all the modules and served as something of a project home, but now it's becoming the android implementation of the java core, and just wraps the core code w/ android specific libs.  
+**Before**: couchbase-lite-android used to be a "wrapper" repo that tied in all the modules and served as something of a project home
+
+**After**: the android implementation of the java core, and just wraps the core code w/ android specific libs.  
 
 ### Option 1 - Force Push
 
