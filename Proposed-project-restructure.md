@@ -32,7 +32,7 @@ Wrapper/Example which runs LiteServ on the command line.
 
 Example GrocerySync Android App 
 
-![](http://cl.ly/image/1G3s1i3S1X2l/couchbase-lite-android-grocerysync.png)
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android-grocerysync.png)
 
 ## Core Repos
 
