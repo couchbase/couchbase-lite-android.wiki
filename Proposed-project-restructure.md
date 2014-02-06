@@ -66,7 +66,7 @@ _Note: should this be renamed to couchbase-lite-core-jni_?
 
 ## couchbase-lite-core-java-listener
 
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-core-java-listener.png)
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java-listener.png)
 
 * Allows you to talk to the Couchbase Lite REST API over HTTP
 * This contains the glue code between TJWS and the Couchbase Lite core
@@ -75,7 +75,7 @@ _Note: should this be renamed to couchbase-lite-core-jni_?
 
 ## couchbase-lite-core-java-javascript
 
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-core-java-javascript.png)
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java-javascript.png)
 
 * Allows you to write views in Javascript
 * This contains the glue code between the Mozilla Rhino JS engine and the Couchbase Lite core
@@ -84,7 +84,7 @@ _Note: should this be renamed to couchbase-lite-core-jni_?
 
 ## couchbase-lite-core-java
 
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-core-java.png)
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java-core.png)
 
 * The code that is currently in [couchbase-lite-android-core](https://github.com/couchbase/couchbase-lite-android-core), with all of the Android specific code ripped out and moved to couchbase-lite-core-android
 * Can be used in either pure java or Android context
