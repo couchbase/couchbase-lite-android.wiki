@@ -123,8 +123,4 @@ This one is a bit odd, because couchbase-lite-android used to be a "wrapper" rep
 
 ## Jenkins changes
 
-* Will need to use couchbase-lite-android-liteserv
-* 
-
-
-* couchbase-lite-android is going from an empty "wrapper" project to the project which provides the android implementation of the core code
+* Will need to be changed to use couchbase-lite-android-liteserv project
