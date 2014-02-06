@@ -82,7 +82,7 @@ The following is true of all core repos:
 * Has dependencies on Mozilla Rhino
 * Can be used in either pure java or Android context
 
-## couchbase-lite-core-java
+## couchbase-lite-java-core
 
 ![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java-core.png)
 
