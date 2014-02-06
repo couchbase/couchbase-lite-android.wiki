@@ -16,13 +16,13 @@ The following is true of all application repos:
    * Maven artifact dependencies 
 * There will _not_ be a corresponding maven artifact for the repo, that is only true for core repos.
 
-### Couchbase Lite Android
+### Android LiteServ
 
 Wrapper/Example which runs an Android App that runs LiteServ.
 
 ![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android-liteserv.png)
 
-### Couchbase Lite Java
+### Java LiteServ
 
 Wrapper/Example which runs LiteServ on the command line.
 
