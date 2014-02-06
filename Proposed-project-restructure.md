@@ -89,3 +89,42 @@ The following is true of all core repos:
 * The code that is currently in [couchbase-lite-android-core](https://github.com/couchbase/couchbase-lite-android-core), with all of the Android specific code ripped out and moved to couchbase-lite-core-android
 * Can be used in either pure java or Android context
 * Not able to do anything on its own, since it has no storage engine implementation.
+
+# Restructuring - Tactical issues
+
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-restructure.png)
+
+## couchbase-lite-android-core -> couchbase-lite-java-core
+
+* Delete the android specific code from couchbase-lite-android-core
+* Rename the repo to couchbase-lite-java-core
+* Issues stay where they are
+* Git history preserved
+
+## couchbase-lite-android -> couchbase-lite-android 
+
+This one is a bit odd, because couchbase-lite-android used to be a "wrapper" repo that tied in all the modules and served as something of a project home, but now it's becoming the android implementation of the java core, and just wraps the core code w/ android specific libs.  
+
+### Option 1 - Force Push
+
+* Create a brand new repo 
+* Move android specific code from couchbase-lite-android-core -- history will be lost, but only 3 classes.
+* Force push to master branch
+* Previous repo history will be erased
+* Issues will remain, though they probably belong in couchbase-lite-java-core
+
+### Option 2 - Delete everything else
+
+* Clone existing repo
+* Delete everything that is there
+* Move android specific code from couchbase-lite-android-core -- history will be lost, but only 3 classes.
+* Previous repo history will be retained, although it's pretty useless
+* Issues will remain, though they probably belong in couchbase-lite-java-core
+
+## Jenkins changes
+
+* Will need to use couchbase-lite-android-liteserv
+* 
+
+
+* couchbase-lite-android is going from an empty "wrapper" project to the project which provides the android implementation of the core code
