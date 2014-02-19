@@ -21,4 +21,5 @@ The best resource for hello world is [the Couchbase mobile portal](http://mobile
 * [[Project structure]]
 * [[Couchbase Lite Threading Model]]
 * [[Moving from TouchDB to Couchbase Lite]] for people upgrading from the old version.
+* [[Replicator State Descriptions]]
 * [[FAQ Android]]
