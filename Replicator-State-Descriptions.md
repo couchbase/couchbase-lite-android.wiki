@@ -18,4 +18,3 @@ once another revision becomes available to push/pull | true | REPLICATION_ACTIVE
 replication fails due to network failure | true | REPLICATION_OFFLINE
 fatal error (e.g. `_revs_diff` fails) | false | REPLICATION_STOPPED
 
- 
