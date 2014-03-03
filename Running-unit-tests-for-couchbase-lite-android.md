@@ -1,4 +1,4 @@
-This document outlines the steps to run unit tests for couchbase-lite-android from Android Studio.  Currenlty some of the unit test cases still requires sync gateway to run.<br><br>
+This document outlines the steps to run unit tests for couchbase-lite-android from Android Studio.  Currently some of the unit test cases still requires sync gateway to run.<br><br>
  
 ### Clone from git
 In your working directory, do the following:<br>
