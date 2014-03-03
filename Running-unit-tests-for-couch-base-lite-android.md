@@ -44,4 +44,4 @@ See [Getting Started With Sync Gateway](http://docs.couchbase.com/sync-gateway/)
 1. Make sure your "Android Tests" target is selected in the pull-down to the left of the green arrow Run button.
 1. Press Run (green arrow icon on tool bar)
 1. Choose a running device/emulator
-1. Hit OK button to start running tests.  It takes over 30 minutes if you specify “All Tests” on Android studio.    You can also choose “single test” option.
+1. Hit OK button to start running tests.  
