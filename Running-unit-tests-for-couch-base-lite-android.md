@@ -32,7 +32,7 @@ to <br>
   1. Go to Run / Edit Configurations menu
   1. Click the + button and choose "Android Tests"
   1. Module: couchbase-lite-android
-  1. Test: all in module
+  1. Test: all in module (you can also create a target for running a single test case here)
 
 ### Install Sync Gateway
  
