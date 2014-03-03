@@ -24,7 +24,7 @@ to
 1. Create the test configuration file<br>
 `cd /<your working dir>/couchbase-lite-android-liteserv/libraries/couchbase-lite-android/src/instrumentTest/assets/test.properties`<br>
 `cp  test.properties local-test.properties` <br>
-If you are using GeneMotion, change the following line in local-test.properties from<br>
+If you are using the GenyMotion Emulator, change the following line in local-test.properties from<br>
 `replicationServer=10.0.2.2`<br>
 to <br>
 `replicationServer=10.0.3.2`<br>
