@@ -33,9 +33,14 @@ to <br>
   1. Click the + button and choose "Android Tests"
   1. Module: couchbase-lite-android
   1. Test: all in module
+
+### Install Sync Gateway
  
+See [Getting Started With Sync Gateway](http://docs.couchbase.com/sync-gateway/) 
+
+[Example config file](https://friendpaste.com/5Xkuwge1Qx1D6DoIdFiQfc).
+
 ### Run tests
-1. Install and start Sync Gateway.  See [Getting Started With Sync Gateway](http://docs.couchbase.com/sync-gateway/) 
 1. Build the project 
 1. Press Run (green arrow icon on tool bar)
 1. Choose a running device
