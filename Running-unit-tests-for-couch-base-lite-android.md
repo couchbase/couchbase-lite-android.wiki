@@ -28,6 +28,11 @@ If you are using the GenyMotion Emulator, change the following line in local-tes
 `replicationServer=10.0.2.2`<br>
 to <br>
 `replicationServer=10.0.3.2`<br>
+1. Add a new test configuration
+  1. Go to Run / Edit Configurations menu
+  1. Click the + button and choose "Android Tests"
+  1. Module: couchbase-lite-android
+  1. Test: all in module
  
 ### Run tests
 1. Install and start Sync Gateway.  See [Getting Started With Sync Gateway](http://docs.couchbase.com/sync-gateway/) 
