@@ -10,19 +10,19 @@ In your working directory, do the following:<br>
 ### Import into Android Studio
 1. Open Android Studio
 1. From File menu select import project
-1. Navigate to /<your working dir>/couchbase-lite-android-liteserv/build.gradle
+1. Navigate to /\<your working dir\>/couchbase-lite-android-liteserv/build.gradle
 1. Click OK to import the project
 
 ### Configuration 
 1. Configure Android Studio SDK directory<br>
-`cd \Users\li\src\couchbase-lite-android-liteserv`<br>
+`cd /Users/li/src/couchbase-lite-android-liteserv`<br>
 `cp local.properties.example local.properties`<br>
 change the following line in local.properties from<br> 
 `sdk.dir=/Applications/Android Studio.app/sdk`<br> 
 to       
 `sdk.dir=/Applications/Android\ Studio.app/sdk`
 1. Create the test configuration file<br>
-`cd /<your working dir>/couchbase-lite-android-liteserv/libraries/couchbase-lite-android/src/instrumentTest/assets/test.properties`<br>
+`cd /\<your working dir\>/couchbase-lite-android-liteserv/libraries/couchbase-lite-android/src/instrumentTest/assets/test.properties`<br>
 `cp  test.properties local-test.properties` <br>
 If you are using the GenyMotion Emulator, change the following line in local-test.properties from<br>
 `replicationServer=10.0.2.2`<br>
