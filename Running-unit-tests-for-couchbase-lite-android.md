@@ -15,7 +15,7 @@ In your working directory, do the following:<br>
 
 ### Configuration 
 1. Configure Android Studio SDK directory<br>
-`cd /Users/li/src/couchbase-lite-android-liteserv`<br>
+`cd /\<your working dir\>/couchbase-lite-android-liteserv`<br>
 `cp local.properties.example local.properties`<br>
 change the following line in local.properties from<br> 
 `sdk.dir=/Applications/Android Studio.app/sdk`<br> 
