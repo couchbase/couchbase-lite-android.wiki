@@ -117,3 +117,7 @@ A: Because Couchbase Lite defines views using native code, they must be provided
 #### Q: I cloned the GrocerySync App from GitHub and got the project references updated. Am I supposed to see a splash screen that says "Starting Couchbase-Mobile"?
 
 A:  No.  This indicates you are using the wrong source base.
+
+#### Q: How do I rebuild the JNI libs for the JSON and RevID native collators?
+
+See the [JNI README](https://github.com/couchbase/couchbase-lite-android/tree/master/src/main/jni)
