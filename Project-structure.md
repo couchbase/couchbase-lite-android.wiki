@@ -72,7 +72,7 @@ Github repo: https://github.com/couchbase/couchbase-lite-android
 * Implementation of couchbase-lite-java-core that runs on OS'es such as Linux, OSX, etc.
 * Contains the code that interfaces to a soon-to-be-published module which will contain a custom native bridge from Java->SQLite.
 
-Github repo: https://github.com/couchbaselabs/couchbase-lite-java
+Github repo: https://github.com/couchbase/couchbase-lite-java
 
 ## couchbase-lite-java-listener
 
