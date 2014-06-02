@@ -28,12 +28,6 @@ The [couchbase-lite-android-liteserv](https://github.com/couchbaselabs/couchbase
 
 ![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android-liteserv.png)
 
-### Java LiteServ
-
-The [couchbase-lite-java-liteserv](https://github.com/couchbaselabs/couchbase-lite-jvaa-liteserv) (aka "Java LiteServ") is a portable Java version of Android Liteserv.
-
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java-liteserv.png)
-
 ## Core Repos
 
 The Core Repos comprise the Couchbase Lite library, which is split into several modules.
