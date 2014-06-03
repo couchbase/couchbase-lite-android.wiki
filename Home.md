@@ -1,4 +1,4 @@
-This is the place to discuss development and contribution to Couchbase Lite for Android. You'll find pages about coding style and running the tests. There are also pages about experimental features (either things that are still in the design phase, or things that are checked in on a branch.) As the features become adopted into the product, their content will move to [official documentation](http://docs.couchbase.com/couchbase-lite/cbl-android/). So think of this wiki as the cutting edge for contributors.
+This is the place to discuss development and contribution to Couchbase Lite for Android. You'll find pages about coding style and running the tests. There are also pages about experimental features (either things that are still in the design phase, or things that are checked in on a branch.) As the features become adopted into the product, their content will move to [official documentation](http://developer.couchbase.com/mobile/develop/training/build-first-android-app/index.html). So think of this wiki as the cutting edge for contributors.
 
 ## Start Contributing
 
