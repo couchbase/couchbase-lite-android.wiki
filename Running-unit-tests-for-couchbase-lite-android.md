@@ -36,7 +36,7 @@ to <br>
 
 ### Install Sync Gateway
  
-See [Getting Started With Sync Gateway](http://docs.couchbase.com/sync-gateway/) 
+See [Getting Started With Sync Gateway](http://developer.couchbase.com/mobile/develop/guides/sync-gateway/index.html) 
 
 [Example config file](https://friendpaste.com/5Xkuwge1Qx1D6DoIdFiQfc).
 
