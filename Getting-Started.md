@@ -1,3 +1,2 @@
-The content of this wiki page has moved to [the official Couchbase Lite Android documentation](http://docs.couchbase.com/couchbase-lite/cbl-android/cbl-android-1.0b2/).
+The content of this wiki page has moved to [the official Couchbase Lite Android documentation](http://developer.couchbase.com/mobile/develop/training/build-first-android-app/index.html).
 
-If you would like to contribute changes to the documentation, please file a pull request against [this content in the documentation repository](https://github.com/couchbaselabs/docs-ng/tree/master/content/couchbase-lite/cbl-android).
