@@ -1,17 +1,3 @@
-#### Q: What is the difference between Couchbase Lite and TouchDB?
-
-TouchDB was recently renamed to Couchbase Lite, and here are the differences:
-
-* All classes/files have been renamed TDObject -> CBLObject
-* Couchbase Lite is geared towards using Android Studio
-* Project structure has been re-organized to fit into the Android Studio way of doing things, especially the tests.
-* The PhoneGap plugin ([LiteGap](https://github.com/couchbaselabs/LiteGap)) uses Couchbase Lite as opposed to TouchDB
-* All new development from Couchbase is happening on Couchbase Lite
-* A few bug fixes have happened on Couchbase Lite, with no plans to backport them to TouchDB
-
-Other than that, at this point there's not actually that much difference in the codebases.  However the codebases are expected to diverge.
-
-It's currently unclear what will happen to TouchDB in terms of maintenance, at the moment there is no known "corporate sponsor" or active community behind it.
 
 #### Q: Which versions of Android are supported
 
@@ -19,47 +5,13 @@ Android 2.3 Gingerbread (API level 9) and above.
 
 #### Q: How can I build Couchbase-Lite projects with Eclipse?
 
-Android Studio is the current recommended IDE, however if you are required to use Eclipse, here is some information that discusses the current situation with Eclipse compatibility.
-
-Since Eclipse + Maven plugin cannot handle .aar dependencies, and the Couchbase-Lite libraries are packaged as .aar's, there is no way to currently use the Maven dependencies.
-
-The two alternatives for including dependencies are:
-
-* [Direct code dependency](Direct Code Dependency) 
-* [Direct Jar dependency](Direct Jar Dependency) 
-
-NOTE: It may be possible to export projects to Eclipse via the Gradle Eclipse plugin, which can create correct Eclipse projects just by adding `apply plugin: 'eclipse'` in each project's build.gradle file, and then from the root just run "gradle eclipse" and it will create the project files ready to import. 
-
-See [Building In Eclipse](https://github.com/donnfelker/android-bootstrap/tree/gradle-appcompat-wip?utm_content=bufferf4ea3&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer) in the Android Bootstrap README, which might have relevant information.
-
-#### Q: Which version of Android Studio is supported?
-
-* If you are using the beta2 release or stable branch of Couchbase Lite, use the latest version in the stable channel (currently Android Studio 0.3.X)
-
-* If you are using the master branch of Couchbase Lite, use the latest version in the canary channel (currently Android Studio 0.4.3)
-
-#### Q: Where are the Couchbase-Lite Maven artifacts hosted?  I don't see them in Maven Central.
-
-They are not in Maven Central yet, but we are planning to upload them into Maven Central at some point.
+See [Getting started with Eclipse](http://developer.couchbase.com/mobile/develop/training/build-first-android-app/get-started-eclipse/index.html)
 
 #### Q: Which backends can Couchbase Lite Android sync with?
 
 * Sync Gateway - this is the target backend sync platform for Couchbase Lite
 * Apache CouchDB - this is known to generally work, but receives less attention and bug fixes will happen at a lower priority.  
 * BigCouch (Cloudant) - this is also known to generally work, but has received even less attention and is more likely to have compatibility issues.
-
-#### Q: What are all these different sub-projects for?
-
-A:  Couchbase Lite is designed to be modular, allowing the application developer to choose the pieces they need and distribute the smallest application possible.
-
-* **[CBLite](https://github.com/couchbase/couchbase-lite-android-core)** - This is the core of Couchbase Lite.  It is required for all Couchbase Lite applications.
-* **[CBLiteJavaScript](https://github.com/couchbase/couchbase-lite-android-javascript)** - This is a module which allows for compilation/execution of view map/reduce functions written in the JavaScript language.  Native applications typically do not require this module as they will implement map/reduce functions in Java.  This module enables CouchApp style applications which depend on JavaScript.  Use of this module adds approximately 1MB to your application.
-* **[CBLiteListener](https://github.com/couchbase/couchbase-lite-android-listener)** - This module allows you to start an HTTP server port connected to Couchbase Lite.  Native applications typically don't need this module unless they also wish to support peer-to-peer replication.  The module is also useful for CouchApp style applications in a [PhoneGap container](https://github.com/couchbaselabs/Couchbase-Lite-PhoneGap-Plugin).
-* **[CBLiteEktorp](https://github.com/couchbaselabs/couchbase-lite-android-ektorp)** - This is an adapter that allows you to use the Ektorp API to talk to Couchbase Lite.  This is an unofficial, unsupported module that has served as a placeholder until an official Native API is put in place.
-
-#### Q:  Which version of Ektorp is used?
-
-A: The [CBLiteEktorp](https://github.com/couchbaselabs/couchbase-lite-android-ektorp) uses a [forked version of Ektorp](https://github.com/couchbaselabs/Ektorp/tree/issue88_workaround) based on Ektorp 1.2.2.  
 
 #### Q:  I have an app that has several different activities.  Should I create a couchDbConnector for every activity, or one should create a single couchDbConnector for the whole app?
 
