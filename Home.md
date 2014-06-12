@@ -16,6 +16,7 @@ The best resource for hello world is [the Couchbase mobile portal](http://mobile
 * [[Running and debugging a single test from Android Studio]]
 * [[Couchbase Listener for Android for total newbies]]
 * [[Running Functional Tests]]
+* [[Replication Traces]]
 
 ## Couchbase Lite under the hood
 
