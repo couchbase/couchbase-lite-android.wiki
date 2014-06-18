@@ -10,4 +10,4 @@ In order to speed up debugging, here are some `ngrep` traces of interaction betw
 
 ### Push replication
 
-* [Push replication, with attachments](https://gist.github.com/tleyden/58aab5b044983b0a0f8d)
+* [Push replication, with attachments](https://gist.github.com/tleyden/f7e1b60a2a9324a34842)
