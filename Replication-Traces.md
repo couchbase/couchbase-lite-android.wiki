@@ -11,3 +11,7 @@ In order to speed up debugging, here are some `ngrep` traces of interaction betw
 ### Push replication
 
 * [Push replication, with attachments](https://gist.github.com/tleyden/f7e1b60a2a9324a34842)
+
+### Bulk Pull Replication
+
+* [Bulk Pull replication - CouchDB style with _all_docs](https://gist.github.com/tleyden/05899e4a1dde173d84ae)
