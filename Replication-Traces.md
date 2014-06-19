@@ -14,4 +14,4 @@ In order to speed up debugging, here are some `ngrep` traces of interaction betw
 
 ### Bulk Pull Replication
 
-* [Bulk Pull replication - CouchDB style with _all_docs](https://gist.github.com/tleyden/05899e4a1dde173d84ae)
+* [Bulk Pull replication - Sync GW style with _bulk_get](https://gist.github.com/tleyden/05899e4a1dde173d84ae)
