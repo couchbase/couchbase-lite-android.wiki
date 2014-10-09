@@ -1,33 +1,5 @@
 Couchbase Lite Android is structured to work on both Android and non-Android (aka "Portable Java") platforms.  In other words, you can run Couchbase Lite on Linux or Windows.
 
-## Application Repos
-
-These are the outermost repos of the project, which are meant to serve as examples for people building applications on top of Couchbase Lite.
-
-The following is true of all application repos:
-
-* Works standalone:
-  * Lives in its git own repo
-  * Has its own settings.gradle and build.gradle files 
-  * Importable into Android Studio or IntelliJ CE
-  * Declares its own dependencies
-* The dependencies can be included via either:
-   * Git submodule direct code dependency 
-   * Maven artifact dependencies 
-* There will _not_ be a corresponding maven artifact for the repo, that is only true for core repos.
-
-### Android GrocerySync Example
-
-A typical Couchbase Lite application will look like [Grocery Sync](https://github.com/couchbaselabs/GrocerySync-Android).
-
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android-grocerysync.png)
-
-### Android LiteServ
-
-The [couchbase-lite-android-liteserv](https://github.com/couchbaselabs/couchbase-lite-android-liteserv) (aka "Android LiteServ") is a demonstration of an app that wraps Couchbase Lite with a REST Api.  It includes the TJWS webserver to do this.
-
-![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android-liteserv.png)
-
 ## Core Repos
 
 The Core Repos comprise the Couchbase Lite library, which is split into several modules.
@@ -95,3 +67,31 @@ Github repo: https://github.com/couchbase/couchbase-lite-java-listener
 * Can be used in either pure java or Android context
 
 Github repo: https://github.com/couchbase/couchbase-lite-java-javascript
+
+## Application Repos
+
+These are the outermost repos of the project, which are meant to serve as examples for people building applications on top of Couchbase Lite.
+
+The following is true of all application repos:
+
+* Works standalone:
+  * Lives in its git own repo
+  * Has its own settings.gradle and build.gradle files 
+  * Importable into Android Studio or IntelliJ CE
+  * Declares its own dependencies
+* The dependencies can be included via either:
+   * Git submodule direct code dependency 
+   * Maven artifact dependencies 
+* There will _not_ be a corresponding maven artifact for the repo, that is only true for core repos.
+
+### Android GrocerySync Example
+
+A typical Couchbase Lite application will look like [Grocery Sync](https://github.com/couchbaselabs/GrocerySync-Android).
+
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android-grocerysync.png)
+
+### Android LiteServ
+
+The [couchbase-lite-android-liteserv](https://github.com/couchbaselabs/couchbase-lite-android-liteserv) (aka "Android LiteServ") is a demonstration of an app that wraps Couchbase Lite with a REST Api.  It includes the TJWS webserver to do this.
+
+![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-android-liteserv.png)
