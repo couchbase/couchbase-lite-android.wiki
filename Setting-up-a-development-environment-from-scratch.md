@@ -1,7 +1,7 @@
 This explains how to setup a Coucchbase Lite development environment from scratch.  The [official docs](http://developer.couchbase.com/mobile/develop/training/build-first-android-app/get-started-studio/index.html) have a less up-to-date version of nearly the same thing.
 
-* Download [Android Studio](https://developer.android.com/sdk/installing/studio.html)
-  * Note: you can try the latest version, but the known working versions are listed in the [Android Studio Compatibility Table](https://github.com/couchbase/couchbase-lite-android#android-studio-compatibility-table).
+* Download latest beta release of [Android Studio](https://developer.android.com/sdk/installing/studio.html) (big blue button)
+  * Note: after you run it, it will want to update itself to the bleeding edge version -- you can try it, but you may run into issues.  The known working versions are listed in the [Android Studio Compatibility Table](https://github.com/couchbase/couchbase-lite-android#android-studio-compatibility-table).
 
 * Run Android Studio and go to Configure / SDK Manager and make sure the following are installed:
   * Tools
