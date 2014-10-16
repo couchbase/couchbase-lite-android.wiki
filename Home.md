@@ -6,7 +6,7 @@ This is the place to discuss development and contribution to Couchbase Lite for 
 * [Couchbase Lite In The Wild](https://github.com/couchbase/couchbase-lite-ios/wiki/Couchbase-Lite-In-The-Wild) — a list of apps
 * [Sign the Contributor License Agreement](https://github.com/couchbase/couchbase-lite-ios/wiki/Sign-the-Contributor-License-Agreement)
 
-## Getting a developer environment setup
+## Development Getting Started 
 
 * [[Setting up a development environment from scratch]]
 
