@@ -13,8 +13,6 @@ This is the place to discuss development and contribution to Couchbase Lite for 
 ## Running Tests
 
 * [[Running unit tests for couchbase lite android]]
-* [[Debugging Tests kicked off from command line]]
-* [[Running and debugging a single test from Android Studio]]
 * [[Running Functional Tests]]
 
 ## Power tips
