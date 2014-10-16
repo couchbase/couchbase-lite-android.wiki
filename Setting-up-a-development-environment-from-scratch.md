@@ -14,6 +14,6 @@
      * Android Support Repository
      * Android Support Library
 
-* Install Genymotion and integrate with Android Studio -- [blog article](http://tleyden.github.io/blog/2013/11/22/android-studio-plus-genymotion-emulator/)
+* [Install Genymotion and integrate with Android Studio](http://tleyden.github.io/blog/2013/11/22/android-studio-plus-genymotion-emulator/)
     * This step is **optional**, however you will get much faster performance with the Genymotion Emulator.
 
