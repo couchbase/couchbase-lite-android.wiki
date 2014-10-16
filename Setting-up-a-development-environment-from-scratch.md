@@ -20,6 +20,6 @@ This explains how to setup a Coucchbase Lite development environment from scratc
     * This step is **optional**, however you will get much faster performance with the Genymotion Emulator.
 
 * Clone [ToDoLite-Android](https://github.com/couchbaselabs/ToDoLite-Android)
-    * Follow README instructions to clone and import into Android Studio.
+    * Follow [README](https://github.com/couchbaselabs/ToDoLite-Android/blob/master/README.md) instructions to clone and import into Android Studio.
     * With ToDoLite you'll have the ability to edit the Couchbase Lite core library, run unit tests, and send PR's.
     * If you want the REST API, clone the [couchbase-lite-android-liteserv](https://github.com/couchbase/couchbase-lite-android-liteserv) project instead.
