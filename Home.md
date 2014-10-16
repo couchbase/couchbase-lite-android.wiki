@@ -12,7 +12,6 @@ The best resource for hello world is [the Couchbase mobile portal](http://mobile
 
 * [[Setting up a development environment from scratch]]
 * [[Running unit tests for couchbase lite android]]
-* [[Running Tests: workaround "already added" error]]
 * [[Debugging Tests kicked off from command line]]
 * [[Running and debugging a single test from Android Studio]]
 * [[Couchbase Listener for Android for total newbies]]
