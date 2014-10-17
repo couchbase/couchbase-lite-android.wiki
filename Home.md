@@ -9,6 +9,7 @@ This is the place to discuss development and contribution to Couchbase Lite for 
 ## Developer Getting Started 
 
 * [[Setting up a development environment from scratch]]
+* [[Add Couchbase Lite to your project as a submodule]]
 
 ## Running Tests
 
