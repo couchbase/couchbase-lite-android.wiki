@@ -10,3 +10,14 @@
 1. $ git submodule add https://github.com/couchbase/couchbase-lite-android.git libraries/couchbase-lite-android
 1. $ git submodule add https://github.com/couchbase/couchbase-lite-java-core.git libraries/couchbase-lite-java-core
 1. Edit settings.gradle to add `':libraries:couchbase-lite-android', ':libraries:couchbase-lite-java-core'`
+1. Open `<project_root>/app/build.gradle` and add:
+
+```
+compile project(':libraries:couchbase-lite-android')
+compile project(':libraries:couchbase-lite-java-core')
+``` 
+1. Run Tools / Android / Sync Project with Gradle files
+
+## Example
+
+https://github.com/tleyden/office-radar-android/commit/2e1b361e045148d874f823f1124ffe7d6271f2d6
