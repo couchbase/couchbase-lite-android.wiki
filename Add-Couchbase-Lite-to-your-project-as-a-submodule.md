@@ -20,4 +20,4 @@ compile project(':libraries:couchbase-lite-java-core')
 
 ## Example
 
-https://github.com/tleyden/office-radar-android/commit/2e1b361e045148d874f823f1124ffe7d6271f2d6
+See [this commit](https://github.com/tleyden/office-radar-android/commit/2e1b361e045148d874f823f1124ffe7d6271f2d6) from the office-radar-android sample project.
