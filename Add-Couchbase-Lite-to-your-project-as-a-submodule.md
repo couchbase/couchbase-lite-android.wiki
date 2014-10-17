@@ -1,8 +1,7 @@
-
 ## Pre-requisites
 
 1. Your project should build under Android Studio / Gradle
-1. Make sure your `gradle/wrapper/gradle-wrapper.properties` file has `distributionUrl=http\://services.gradle.org/distributions/gradle-1.11-all.zip` (**1.11** - other versions may not work)  
+1. Make sure your `gradle/wrapper/gradle-wrapper.properties` file has `distributionUrl=http\://.../gradle-1.11-all.zip` (use **1.11** - other versions may not work)  
 
 ## Steps
 
