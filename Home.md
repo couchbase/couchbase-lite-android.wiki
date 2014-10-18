@@ -1,10 +1,5 @@
 This is the place to discuss development and contribution to Couchbase Lite for Android. You'll find pages about coding style and running the tests. There are also pages about experimental features (either things that are still in the design phase, or things that are checked in on a branch.) As the features become adopted into the product, their content will move to [official documentation](http://developer.couchbase.com/mobile/develop/training/build-first-android-app/index.html). So think of this wiki as the cutting edge for contributors.
 
-## Community
-
-* [Mailing list](https://groups.google.com/forum/#!forum/mobile-couchbase) for getting started and feedback on your first patch
-* [Couchbase Lite In The Wild](https://github.com/couchbase/couchbase-lite-ios/wiki/Couchbase-Lite-In-The-Wild) — a list of apps
-* [Sign the Contributor License Agreement](https://github.com/couchbase/couchbase-lite-ios/wiki/Sign-the-Contributor-License-Agreement)
 
 ## Developer Getting Started 
 
@@ -21,6 +16,11 @@ This is the place to discuss development and contribution to Couchbase Lite for 
 * [[Couchbase Listener for Android for total newbies]]
 * [[Replication Traces]]
 
+## Tools
+
+* [CouchbaseLiteViewer](https://github.com/couchbaselabs/CouchbaseLiteViewer) - OSX app to view Couchbase Lite SQLite databases.
+* [Android dbinspector](https://github.com/infinum/android_dbinspector) - Android activity to view Couchbase Lite SQLite databases.
+
 ## Couchbase Lite under the hood
 
 * [[Project structure]]
@@ -28,3 +28,9 @@ This is the place to discuss development and contribution to Couchbase Lite for 
 * [[Moving from TouchDB to Couchbase Lite]] for people upgrading from the old version.
 * [[Replicator State Descriptions]]
 * [[FAQ Android]]
+
+## Community
+
+* [Mailing list](https://groups.google.com/forum/#!forum/mobile-couchbase) for getting started and feedback on your first patch
+* [Couchbase Lite In The Wild](https://github.com/couchbase/couchbase-lite-ios/wiki/Couchbase-Lite-In-The-Wild) — a list of apps
+* [Sign the Contributor License Agreement](https://github.com/couchbase/couchbase-lite-ios/wiki/Sign-the-Contributor-License-Agreement)
