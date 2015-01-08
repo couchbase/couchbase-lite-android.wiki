@@ -13,6 +13,13 @@ See [Getting started with Eclipse](http://developer.couchbase.com/mobile/develop
 * Apache CouchDB - this is known to generally work, but receives less attention and bug fixes will happen at a lower priority.  
 * BigCouch (Cloudant) - this is also known to generally work, but has received even less attention and is more likely to have compatibility issues.
 
+#### Q: Does it come with an ORM?
+
+No, this is planned, but work has not been started yet.  
+
+* [Related discussion thread](https://forums.couchbase.com/t/is-there-any-orm-for-android/2501)
+* [Community contributed ORM in incubation](https://github.com/BraisGabin/couchbase-lite-orm)
+
 #### Q:  I have an app that has several different activities.  Should I create a couchDbConnector for every activity, or one should create a single couchDbConnector for the whole app?
 
 A: Create the couchDbConnector once in the application, and have the different activities reference it via:
