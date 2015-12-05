@@ -30,7 +30,17 @@ git submodule update --init --recursive
     compile project(':libraries:couchbase-lite-java-native:sqlite-default')
     //compile project(':libraries:couchbase-lite-java-forestdb') // if you plan to use forestdb as store, please remove "//" and comment out previous line
 ``` 
-4) Run Tools / Android / Sync Project with Gradle files
+4) Open `<project_root>/app/build.gradle` and add in `android{}`:
+```
+    // workaround for "duplicate files during packaging of APK" issue
+    // see https://groups.google.com/d/msg/adt-dev/bl5Rc4Szpzg/wC8cylTWuIEJ
+    packagingOptions {
+        exclude 'META-INF/ASL2.0'
+        exclude 'META-INF/LICENSE'
+        exclude 'META-INF/NOTICE'
+    }
+```
+5) Run Tools / Android / Sync Project with Gradle files
 
 ## Example
 
