@@ -8,7 +8,8 @@ This is the place to discuss development and contribution to Couchbase Lite for 
 ## Running Tests
 
 * [[Running unit tests for couchbase lite android]]
-* [[Running Functional Tests]]
+* ~~[[Running Functional Tests]]~~
+* [[Running Android Functional Test]] (12/17/2015 updated)
 
 ## Power tips
 
