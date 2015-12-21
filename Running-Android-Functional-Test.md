@@ -1,6 +1,10 @@
 ### Functional Test repository
 - [Sync Gateway REST API Functional Tests](https://github.com/couchbaselabs/sync-gateway-tests)
 
+### Prerequisites
+- NodeJS (v0.10.36) - https://nodejs.org/dist/v0.10.36/node-v0.10.36.pkg
+Other version could cause the problem
+
 ### How to run Android functional test on local computer
 
 ##### 1) Setup Sync Gateway (Git clone master branch version of Sync Gateway and build it.)
@@ -26,6 +30,7 @@ Start LiteServ with 8081 for port and "" for username and password, Port forward
 adb shell am start -a android.intent.action.MAIN -n com.couchbase.liteservandroid/com.couchbase.liteservandroid.MainActivity --ei listen_port 8081 --es username \"\" --es password \"\"
 adb forward tcp:8081 tcp:8081
 ```
+NOTE: LiteServ should be closed when start the test. If LiteServ is running, it cause test failure.
 
 ##### 3) Setup Environment Variables
 - Added following env variables in .bash_profile and call `source .bash_profile`
