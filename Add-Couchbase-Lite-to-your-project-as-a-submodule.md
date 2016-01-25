@@ -42,6 +42,16 @@ git submodule update --init --recursive
 ```
 5) Run Tools / Android / Sync Project with Gradle files
 
+**Note about Android NDK**
+
+When building the project, you may receive the following error message in the Android Studio console:
+```
+A problem occurred starting process 'command 'null/ndk-build''
+```
+To fix it, you must ensure that:
+- NDK Android is installed (see [instructions](http://developer.android.com/ndk/guides/setup.html))
+- In `local.properties` of the project, specify the path to the NDK libraries (for example `ndk.dir=/Users/johndoe/android-ndk-r10e`)
+
 ## Example
 
 See [this commit](https://github.com/tleyden/office-radar-android/commit/2e1b361e045148d874f823f1124ffe7d6271f2d6) from the office-radar-android sample project.
