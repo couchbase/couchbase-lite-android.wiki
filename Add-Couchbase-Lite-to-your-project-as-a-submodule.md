@@ -1,3 +1,8 @@
+## When to use submodules
+
+- Easier debugging: with the release version, you can step through the code with breakpoints. But if you'd like to modify the code then you will need to build from source and this guide explains how.
+- Provide a fix/latest release: the [android-liteserv](https://github.com/couchbase/couchbase-lite-android-liteserv) repo is a practical Android application that includes the different components (Storage Types and Listener). By default, [build.gradle](https://github.com/couchbase/couchbase-lite-android-liteserv/blob/master/couchbase-lite-android-liteserv/build.gradle#L34-L37) pulls the specified version from the Couchbase Maven repo. The latest builds can be found on the [CI Server](http://latestbuilds.hq.couchbase.com/couchbase-lite-android/) and you can simply replace the version number. If the version you're after isn't available on the CI server, then you should build from source using submodules and this guide explains how.
+
 ## Pre-requisites
 
 1. Your project should build under Android Studio / Gradle
