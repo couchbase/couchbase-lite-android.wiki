@@ -24,7 +24,6 @@ git submodule update --init --recursive
         ':libraries:couchbase-lite-android',
         ':libraries:couchbase-lite-java-core',
         ':libraries:couchbase-lite-java-forestdb',
-        ':libraries:couchbase-lite-java-native:sqlite-default',
         ':libraries:couchbase-lite-java-native:sqlite-custom',
         ':libraries:couchbase-lite-java-native:sqlcipher'
 ```
@@ -32,7 +31,7 @@ git submodule update --init --recursive
 ```
     compile project(':libraries:couchbase-lite-android')
     compile project(':libraries:couchbase-lite-java-core')
-    compile project(':libraries:couchbase-lite-java-native:sqlite-default')
+    compile project(':libraries:couchbase-lite-java-native:sqlite-custom')
     //compile project(':libraries:couchbase-lite-java-forestdb') // if you plan to use forestdb as store, please remove "//" and comment out previous line
 ``` 
 4) Open `<project_root>/app/build.gradle` and add in `android{}`:
