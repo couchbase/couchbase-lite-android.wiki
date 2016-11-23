@@ -39,6 +39,4 @@ We (couchbase engineers) tested this solution internally. Hope this solve your S
 
 Note: Suitable timeout value for your application and runtime environment is different from our sample. Please figure out appropriate timeout value for your application.
 
-Cheers!
-
 
