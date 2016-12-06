@@ -29,7 +29,7 @@ public class CustomSSLAcceptor extends SSLAcceptor {
 Once you overwrite the SSLAcceptor class with your implementation, you need to call it instead of TJWS default SSLAcceptor class.
 ```java
 Properties listenerProperties = new Properties();
-listenerProperties.setProperty(Serve.ARG_ACCEPTOR_CLASS, "com.com.couchbase.lite.CustomSSLAcceptor");
+listenerProperties.setProperty(Serve.ARG_ACCEPTOR_CLASS, "com.couchbase.lite.CustomSSLAcceptor");
 ...
 ...
 LiteListener listener = new LiteListener(manager, suggesterPort, new Credentials("", ""), listenerProperties);
