@@ -10,7 +10,7 @@ The `SSLAcceptor` class works fine for regular network environments. However und
 
 One approach to avoid the 5 minute hang state during the handshake is to customize the timeout value. To do this, you need to overwrite the `accept()` method of the `SSLAcceptor` class, and set an appropriate timeout value for your application and runtime environment. Following is sample code to set a timeout value for 30 seconds.
 ```java
-package com.com.couchbase.lite;
+package com.couchbase.lite;
 
 import java.io.IOException;
 import java.net.Socket;
