@@ -13,8 +13,8 @@
 * [ ] Figure out best project structure for both CBL Android and Java
   * Problems of CBL Android/Java v1.x is too many submodules and separated git repositories for CBL Android and Java.
   * For 2.x, One git repository should contain both CBL Android and Java projects, and one submodule dependency to LiteCore. LiteCore could have nested submodules.
-* [ ] Port LiteCore native C4Test unit tests to LiteCore Java
-* [ ] Implement LiteCore JNI binding based on existing cbforest codes
+* [ ] Port LiteCore native C4Test unit tests to LiteCore Java [LiteCore Ticket](https://github.com/couchbase/couchbase-lite-core/issues/43)
+* [ ] Implement LiteCore JNI binding based on existing cbforest codes [LiteCore Ticket](https://github.com/couchbase/couchbase-lite-core/issues/58)
 * [ ] Define 2.0 Java API interface from the spec. [couchbase-lite-apiv2](https://github.com/couchbaselabs/couchbase-lite-apiv2)
 * [ ] API should have JavaDoc friendly comments and write Gradle scripts to generate JavaDoc from API.
 * [ ] Figure out best way to isolate API and internal implementation 
