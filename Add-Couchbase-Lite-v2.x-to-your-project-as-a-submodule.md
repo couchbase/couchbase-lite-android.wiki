@@ -26,3 +26,15 @@ Note: This is just to avoid the build error. So you could remove `bintrary` rela
 ```
 compile project(':libs:couchbase-lite-android:android:CouchbaseLite')
 ```
+
+5) Run Tools / Android / Sync Project with Gradle files
+
+**Note about Android NDK**
+
+When building the project, you may receive the following error message in the Android Studio console:
+```
+A problem occurred starting process 'command 'null/ndk-build''
+```
+To fix it, you must ensure that:
+- NDK Android is installed (see [instructions](http://developer.android.com/ndk/guides/setup.html))
+- In `local.properties` of the project, specify the path to the NDK libraries (for example `ndk.dir=/Users/johndoe/android-ndk-r10e`)
