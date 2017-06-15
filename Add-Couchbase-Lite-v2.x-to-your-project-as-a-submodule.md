@@ -37,4 +37,4 @@ A problem occurred starting process 'command 'null/ndk-build''
 ```
 To fix it, you must ensure that:
 - NDK Android is installed (see [instructions](http://developer.android.com/ndk/guides/setup.html))
-- In `local.properties` of the project, specify the path to the NDK libraries (for example `ndk.dir=/Users/johndoe/android-ndk-r10e`)
+- In `local.properties` of the project, specify the path to the NDK libraries (for example `ndk.dir=/Users/hideki/java/android-ndk-r14b`)
