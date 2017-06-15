@@ -43,5 +43,5 @@ This is the place to discuss development and contribution to Couchbase Lite for 
 
 # 2.x
 ## Developer Getting Started 
-* [[[2.0]-CBL-Android-Java-2.0-development]]
+* [[Couchbase Lite v2.x Release notes]]
 * [[Add Couchbase Lite v2.x to your project as a submodule]]
