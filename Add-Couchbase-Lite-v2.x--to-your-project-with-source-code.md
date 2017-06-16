@@ -1,12 +1,13 @@
 
 ## Steps
 
-1) Set submodules
+1) Clone couchbase-lite-android
 ```
 cd <project_root>
 mkdir -p libs
-git submodule add https://github.com/couchbase/couchbase-lite-android.git libs/couchbase-lite-android
-cd libs/couchbase-lite-android/
+cd libs
+git clone https://github.com/couchbase/couchbase-lite-android.git
+cd couchbase-lite-android/
 git checkout feature/2.0
 git pull
 ```
