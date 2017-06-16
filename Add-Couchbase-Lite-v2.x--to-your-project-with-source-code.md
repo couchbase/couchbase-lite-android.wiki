@@ -9,7 +9,7 @@ cd libs
 git clone https://github.com/couchbase/couchbase-lite-android.git
 cd couchbase-lite-android/
 git checkout feature/2.0
-git pull
+git submodule update --init --recursive
 ```
 
 2) Open settings.gradle (<project_root>/settings.gradle) and add 
