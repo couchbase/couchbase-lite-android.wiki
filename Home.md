@@ -43,5 +43,5 @@ This is the place to discuss development and contribution to Couchbase Lite for 
 
 # 2.x
 ## Developer Getting Started 
-* [[Couchbase Lite v2.x Release notes]]
-* [Add Couchbase Lite v2.x to your project with source code](Add-Couchbase-Lite-v2.x--to-your-project-with-source-code)
+* [Couchbase Lite v2.x Release notes](https://developer.couchbase.com/documentation/mobile/2.0/references/couchbase-lite/release-notes/index.html?language=java)
+* [Add Couchbase Lite v2.x to your project with source code](https://developer.couchbase.com/documentation/mobile/2.0/guides/couchbase-lite/tech-notes/index.html?language=java)
