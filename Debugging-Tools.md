@@ -5,5 +5,8 @@
 1. Double click the database file and it should open in the CouchbaseLiteViewer
 
 
-### Inspecting the database and replicators inside application (debug while running)
-1. To implement in your application have a look on this [https://github.com/pkjvit/couchbase-lite-android-console](https://github.com/pkjvit/couchbase-lite-android-console)
+### Inspecting the syncing inside the application (debug while running)
+1. To implement in your application have a look on this [couchbase-lite-android-console](https://github.com/pkjvit/couchbase-lite-android-console)
+
+### Inspecting the database inside the application (debug while running)
+1. To implement in your application have a look on this [couchbase-lite-android-viewer](https://github.com/pkjvit/couchbase-lite-android-viewer)
