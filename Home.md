@@ -22,7 +22,9 @@ This is the place to discuss development and contribution to Couchbase Lite for 
 
 * [CouchbaseLiteViewer](https://github.com/couchbaselabs/CouchbaseLiteViewer) - OSX app to view Couchbase Lite SQLite databases.
 * [Android dbinspector](https://github.com/infinum/android_dbinspector) - Android activity to view Couchbase Lite SQLite databases.
-* [CouchbaseLiteConsole](https://github.com/pkjvit/couchbase-lite-android-console) - Android activity to view all database information with their running replication status.
+* [CouchbaseLiteConsole](https://github.com/pkjvit/couchbase-lite-android-console) - Android activity to view all database information with their running replication status to debug syncing.
+* [CouchbaseLiteViewerAndroid](https://github.com/pkjvit/couchbase-lite-android-viewer) - Android activity to view all databases, tables and query on them to debug database.
+
 
 ## Continuous integration
 
