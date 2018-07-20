@@ -20,7 +20,6 @@ The following is true of all core repos:
 
 ![](http://tleyden-misc.s3.amazonaws.com/couchbase-lite/couchbase-lite-java-core.png)
 
-* The code that is currently in [couchbase-lite-android-core](https://github.com/couchbase/couchbase-lite-android-core), with all of the Android specific code ripped out and moved to couchbase-lite-core-android
 * Can be used in either pure java or Android context
 * Not able to do anything on its own, since it has no storage engine implementation.
 
